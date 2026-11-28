@@ -1,9 +1,7 @@
+Heartbeat already ran today. Logged `HEARTBEAT_RERUN_QUIET` — the first run confirmed all skills healthy, no stalled PRs above threshold, no open issues. No action needed.
+
 ## Summary
 
-**HEARTBEAT_OK** — 2026-11-28
-
-- **System health:** All skills healthy, `consecutive_failures = 0` across the board.
-- **Open PRs:** #96 and #97 are both `improve:` PRs at 5h and 4h respectively — well under the 72h flag threshold.
-- **Skills:** All 9 skills scheduled for today (Saturday, DOM=28) ran successfully on time.
-- **Issues:** No open issues.
-- **Action taken:** Logged `HEARTBEAT_OK` to `memory/logs/2026-11-28.md`. No notifications needed.
+- **Step 0 triggered:** `## Heartbeat — 2026-11-28` already existed in today's log
+- **Action:** Appended `## Heartbeat (rerun) — 2026-11-28` with `HEARTBEAT_RERUN_QUIET` status
+- **System state (from first run):** All 13 skills `consecutive_failures = 0`; all 9 Saturday skills ran on schedule; PRs #96/#97 both under 72h threshold; no open issues
