@@ -1,5 +1,6 @@
-*New Article: He Didn't Break the Silence. He Changed the Address.*
+REPO_ARTICLE_RERUN_QUIET: article already written today ("He Didn't Break the Silence. He Changed the Address.") — skipped re-analysis, re-write, and re-notification per Step 0.
 
-After 144 days of social silence, the MiroShark founder's first substantive move was rewriting every link in the repository to a new owner — aeonfun, a GitHub account named "Aeon" that hosts the agent framework itself. PRs #371 and #372 prepare the repo for a full namespace transfer. Stars, forks, and issues all move. The autonomous agent keeps building regardless.
-
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-11-28.md
+## Summary
+- **Action:** Skipped re-run — today's repo article already exists in the log
+- **File modified:** `memory/logs/2026-11-28.md` (appended rerun-quiet entry)
+- **No follow-up needed**
