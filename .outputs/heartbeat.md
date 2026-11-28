@@ -1,7 +1,9 @@
-**HEARTBEAT_RERUN_QUIET** — Heartbeat already ran today. The first run confirmed all 13 skills healthy (0 consecutive failures), flagged stalled PRs #93 and #94 (both >72h, UNKNOWN merge state), and sent a notification. Logged the rerun entry and stopped.
-
 ## Summary
 
-- **Action:** Detected existing `## Heartbeat — 2026-11-27` entry in today's log — triggered Step 0 rerun-quiet path
-- **Files modified:** `memory/logs/2026-11-27.md` — appended `## Heartbeat (rerun)` entry
-- **Status:** No new analysis needed; system healthy per earlier run; PRs #93/#94 stalled, self-improve scheduled Nov 28 will attempt forced merge
+**HEARTBEAT_OK** — 2026-11-28
+
+- **System health:** All skills healthy, `consecutive_failures = 0` across the board.
+- **Open PRs:** #96 and #97 are both `improve:` PRs at 5h and 4h respectively — well under the 72h flag threshold.
+- **Skills:** All 9 skills scheduled for today (Saturday, DOM=28) ran successfully on time.
+- **Issues:** No open issues.
+- **Action taken:** Logged `HEARTBEAT_OK` to `memory/logs/2026-11-28.md`. No notifications needed.
