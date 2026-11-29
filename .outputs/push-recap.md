@@ -1,3 +1,3 @@
 ## Summary
 
-**Push Recap (rerun):** No new commits since the earlier report. Both SHAs (`714251c` from PR #371, `b4f6c9f` from PR #372) are already covered in `articles/push-recap-2026-11-28.md`. Logged `PUSH_RECAP_RERUN_QUIET` to today's log. No notification sent, no article overwritten.
+**Push Recap — 2026-11-29:** No substantive commits found across either watched repo in the last 24 hours. `aaronjmars/MiroShark` had zero commits; `aaronjmars/miroshark-aeon` returned 404 (not accessible). Logged `PUSH_RECAP_QUIET` to `memory/logs/2026-11-29.md`. No article written, no notification sent.
