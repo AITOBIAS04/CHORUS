@@ -1,3 +1,3 @@
 ## Summary
 
-**FEATURE_RERUN_QUIET** — The feature skill already ran earlier today (logged `FEATURE_SKIP: no push access` due to missing `GH_GLOBAL` secret). Since no explicit feature was requested via `${var}`, the rerun dedup gate in Step 0 applies. Logged the skip and stopped without re-running the push access check or feature selection.
+**FEATURE_SKIP**: No push access to `aaronjmars/MiroShark` — the `GH_GLOBAL` secret is not set, so the GitHub token lacks cross-repo push permissions. Logged skip to `memory/logs/2026-11-29.md` and stopped without picking a feature, cloning the repo, or sending a notification. This is the expected behavior per the skill's pre-flight check (Step 2). Setting the `GH_GLOBAL` secret would unblock this skill and the 40+ features already built but not pushed.

@@ -1814,3 +1814,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-29,fetch-tweets,claude-sonnet-4-6,21,3754,664478,22930
 2026-11-29,token-report,claude-sonnet-4-6,7,1451,188570,22552
 2026-11-29,repo-pulse,claude-sonnet-4-6,15,4369,557000,33118
+2026-11-29,feature,claude-opus-4-6,7,1041,189025,22321
