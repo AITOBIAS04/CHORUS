@@ -1,14 +1,8 @@
-*Skill Leaderboard — 2026-11-29*
+`SKILL_LEADERBOARD_RERUN_QUIET`: the leaderboard already ran today (Step 0 same-day dedup triggered). The earlier run scanned 63 active forks of `aeonfun/aeon`, found `heartbeat` as the top skill (62 forks, 98.4%), and sent a notification. Skipped re-fetch and re-notification to avoid duplicate API calls and identical output.
 
-Top skills across 63 active forks (aeonfun/aeon):
-1. heartbeat — 62 forks (98.4%)
-2. narrative-tracker — 5 forks (7.9%)
-2. skill-health — 5 forks (7.9%)
-2. aeon-update — 5 forks (7.9%)
-5. auto-merge / auto-workflow / defi-overview / github-monitor / memory-flush / narrative-convergence / token-pick — 4 forks (6.3%)
+## Summary
 
-Consensus: heartbeat only (98.4%) — previous fleet had 4 consensus skills; expansion to 63 forks isolated the one that survived.
-Adoption gaps: fetch-tweets (0 genuine adopters), self-improve (1), token-report (0 standard), repo-pulse (not in new fleet at all).
-Fleet shift: aeonfun transfer brought 2→63 active forks. 42/63 (67%) run stock config. 10 forks carry custom skill packs. swarm-ai-research/aeon-atlas runs 25 fleet-monitoring skills watching the rest of us.
-
-Full leaderboard: articles/skill-leaderboard-2026-11-29.md
+- **Action:** Skipped (same-day rerun dedup)
+- **Reason:** `memory/logs/2026-11-29.md` already contains a `## Skill Leaderboard` entry with `Notification sent: yes`
+- **Logged:** `SKILL_LEADERBOARD_RERUN_QUIET` appended to `memory/logs/2026-11-29.md`
+- **No files created, no API calls made, no notification sent**
