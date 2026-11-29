@@ -1,12 +1,8 @@
-$MiroShark Daily — 2026-11-29
+**TOKEN_REPORT_RERUN_QUIET** — a token-report with `Notification sent: yes` already exists in today's log (2026-11-29). Skipped re-fetch, article overwrite, and re-notification per Step 0's same-day dedup rule. The earlier run's report stands.
 
-Price: $0.000000982 (+1.07% 24h)
-Liquidity: $63.1K (WETH) | 24h Vol: $1,207
-Buys/Sells: 6/8
-7d: -8.4% | 30d: -47.2% | FDV: $98.2K (day 9 sub-$100K)
+## Summary
 
-mmETH pool ($2.4M LP) returned to API — absent Nov 28 appears to have been a GeckoTerminal glitch; reserve unchanged.
-
-Nov 30 external PR deadline: tomorrow. 1,494/1,500 stars, 8 days to Dec 7.
-
-Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
+- **Action:** Detected same-day rerun — today's log already has a completed token-report entry
+- **Logged:** `TOKEN_REPORT_RERUN_QUIET` appended to `memory/logs/2026-11-29.md`
+- **No data fetched, no article written, no notification sent**
+- **Earlier report:** $MIROSHARK at $0.000000981574 (+1.07% 24h), FDV $98.2K, LP ~$2.47M, 145-day silence
