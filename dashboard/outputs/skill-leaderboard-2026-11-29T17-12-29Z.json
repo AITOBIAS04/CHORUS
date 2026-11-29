@@ -1,0 +1,279 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Leaderboard — 2026-11-29"
+      },
+      "children": [
+        "context",
+        "top_skills_section",
+        "sep1",
+        "insights_section",
+        "sep2",
+        "reference_section"
+      ]
+    },
+    "context": {
+      "type": "Text",
+      "props": {
+        "text": "Top skills across 63 active forks (aeonfun/aeon):",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "top_skills_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "skills_table"
+      ]
+    },
+    "skills_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Skill",
+          "Forks",
+          "Adoption"
+        ],
+        "rows": [
+          [
+            "1",
+            "heartbeat",
+            "62",
+            "98.4%"
+          ],
+          [
+            "2",
+            "narrative-tracker",
+            "5",
+            "7.9%"
+          ],
+          [
+            "2",
+            "skill-health",
+            "5",
+            "7.9%"
+          ],
+          [
+            "2",
+            "aeon-update",
+            "5",
+            "7.9%"
+          ],
+          [
+            "5",
+            "auto-merge",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "auto-workflow",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "defi-overview",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "github-monitor",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "memory-flush",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "narrative-convergence",
+            "4",
+            "6.3%"
+          ],
+          [
+            "5",
+            "token-pick",
+            "4",
+            "6.3%"
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "insights_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "insights_title",
+        "consensus_block",
+        "adoption_block",
+        "fleet_block"
+      ]
+    },
+    "insights_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Key Insights",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "consensus_block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "consensus_title",
+        "consensus_text"
+      ]
+    },
+    "consensus_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Consensus",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "consensus_text": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat only (98.4%) — previous fleet had 4 consensus skills; expansion to 63 forks isolated the one that survived.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "adoption_block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "adoption_title",
+        "adoption_text"
+      ]
+    },
+    "adoption_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Adoption Gaps",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "adoption_text": {
+      "type": "Text",
+      "props": {
+        "text": "fetch-tweets (0 genuine adopters), self-improve (1), token-report (0 standard), repo-pulse (not in new fleet at all).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "fleet_block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "fleet_title",
+        "fleet_transfer",
+        "fleet_config",
+        "fleet_custom"
+      ]
+    },
+    "fleet_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Fleet Shift",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "fleet_transfer": {
+      "type": "Text",
+      "props": {
+        "text": "aeonfun transfer brought 2→63 active forks.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "fleet_config": {
+      "type": "Stat",
+      "props": {
+        "label": "Stock Config",
+        "value": "42/63 (67%)"
+      },
+      "children": []
+    },
+    "fleet_custom": {
+      "type": "Text",
+      "props": {
+        "text": "10 forks carry custom skill packs. swarm-ai-research/aeon-atlas runs 25 fleet-monitoring skills watching the rest of us.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "reference_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ref_title",
+        "leaderboard_link"
+      ]
+    },
+    "ref_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Full Leaderboard",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "leaderboard_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "skill-leaderboard-2026-11-29.md",
+        "href": "articles/skill-leaderboard-2026-11-29.md"
+      },
+      "children": []
+    }
+  }
+}
