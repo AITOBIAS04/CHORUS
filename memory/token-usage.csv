@@ -1818,3 +1818,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-29,repo-pulse,claude-sonnet-4-6,8,1696,241913,32131
 2026-11-29,feature,claude-opus-4-6,5,765,114005,21029
 2026-11-29,push-recap,claude-opus-4-6,9,2576,289610,27317
+2026-11-29,repo-article,claude-opus-4-6,17,9515,802293,58047

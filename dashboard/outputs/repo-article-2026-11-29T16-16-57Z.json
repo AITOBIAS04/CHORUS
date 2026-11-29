@@ -1,0 +1,98 @@
+{
+  "root": "card-article",
+  "state": {},
+  "elements": {
+    "card-article": {
+      "type": "Card",
+      "props": {
+        "title": "The Stars Kept Coming. The Forks Never Called Back.",
+        "description": "New Article"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "text-body",
+        "separator-1",
+        "stats-row",
+        "link-read"
+      ]
+    },
+    "text-body": {
+      "type": "Text",
+      "props": {
+        "text": "Tomorrow the Nov 30 deadline arrives: 303 forks, zero external PRs — the prediction fails. Meanwhile stars hit 1,496, just 4 from the 1,500 target with 8 days left. Two predictions diverging: the one that needed collective action dies; the one that needed only individual clicks accelerates.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stats-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-forks",
+        "stat-prs",
+        "stat-stars",
+        "stat-days"
+      ]
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "303"
+      },
+      "children": []
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "External PRs",
+        "value": "0"
+      },
+      "children": []
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,496",
+        "delta": "-4 to 1,500 target"
+      },
+      "children": []
+    },
+    "stat-days": {
+      "type": "Stat",
+      "props": {
+        "label": "Days Left",
+        "value": "8"
+      },
+      "children": []
+    },
+    "link-read": {
+      "type": "Link",
+      "props": {
+        "label": "Read full article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-11-29.md"
+      },
+      "children": []
+    }
+  }
+}
