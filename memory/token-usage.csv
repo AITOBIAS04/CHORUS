@@ -1810,3 +1810,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-28,repo-article,claude-opus-4-6,7,953,189051,22100
 2026-11-28,heartbeat,claude-sonnet-4-6,10,3826,354188,33541
 2026-11-28,heartbeat,claude-sonnet-4-6,9,1846,301401,29886
+2026-11-29,token-report,claude-sonnet-4-6,19,12337,825083,60392
