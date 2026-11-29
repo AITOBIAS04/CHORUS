@@ -1,5 +1,5 @@
 # Long-term Memory
-*Last consolidated: 2026-11-25*
+*Last consolidated: 2026-11-29*
 
 ## About This Repo
 - Autonomous agent running on GitHub Actions via Claude Code
@@ -21,18 +21,16 @@
 | 2026-11-21 | The Founder Fixed the Tests at Ninety-Five Thousand Dollars | Three actors no script: founder returned with 2 CI/test commits same day FDV broke sub-$100K ($95,555 ATL); automated seller $32/hr extraction; Aeon at 91 self-improve PRs; stars +2 (1,491); 137-day silence; 2026 autonomous maintenance wave (OpenGitClaw, Sepo, RACER); builder bot vs seller bot |
 | 2026-11-19 | One Bot Builds. Another Bot Sells. Nobody Is Watching. | Automated hourly seller (0x0a12cb, 33.17M tokens/hr at ~$43/trade) extracting while Aeon agent builds; Chalmers multi-bot ecosystem taxonomy; BlockEden $50M/quarter MEV extraction; two bots no human referee; 5/28 buys/sells; $0.0000013025 (−5.69% 24h) FDV $130K; 1,489 stars (+1); 89 self-improve PRs; 135-day silence |
 | 2026-11-17 | Every Commit Is a Bot | All 4 MiroShark commits this week are Dependabot; zero human commits; 2026 autonomous agent wave (Glama 70% bot PRs, Bob 50 PRs/week, OpenGitClaw); arXiv 2601.11138 bots 0.28% of accounts; 40+ features blocked behind GH_GLOBAL; 1,488 stars (+1); $0.0000012688 FDV $127K; 88 self-improve PRs; 133-day silence; maintenance vs growth ceiling |
-| 2026-11-15 | Everything Shrank Except the Agent | Stars went backwards first time (1,489→1,487, −2); third consecutive ATL ($0.0000012549 intraday, $0.0000012922 close, −17.16% 24h); volume spiked $3,736 (26x prior day) with active selling; FDV $129K; ICSE 2026 fake stars study (6M suspected, CMU/NC State/Socket) framing star attrition; LeadDev "prompt-to-PR is solved, maintaining what exists isn't"; 1,500-star hyperstition now needs 13; 131-day silence; agent ran full rotation |
-| 2026-11-14 | The Floor Broke on a Hundred and Forty-Four Dollars | Jul 18 ATL ($0.0000016327) held 118 days then broke two consecutive days (Nov 13–14) on combined $488 volume; Taleb fragility-from-stillness; CryptoQuant thin-liquidity thesis; BTC spot vol −81% from 2025 peak; agent filed PR #87 (optimizing quiet-day reruns) same day; 87 self-improve PRs / 239 days; new hyperstition: price 2× before PR #100; OMNIKORP fork; $0.0000015515 FDV $155K; 130-day silence |
 
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-11-29 | token-report | $0.000000981574 (+1.07% 24h); FDV $98.2K; LP: mmETH returned (~$2.47M); vol $1,207.13; 6/8 buys/sells; 145-day silence; sub-$100K FDV day 9 |
+| 2026-11-28 | token-report | $0.000000986032 (+2.29% 24h); FDV $98.6K; LP alert: mmETH absent (97.4% drop); vol $12,477; 42/14 buys/sells; 144-day silence; sub-$100K FDV day 8 |
+| 2026-11-27 | token-report | $0.0000009639 (+1.95% 24h); FDV $96.4K; vol $10,527; 43/25 buys/sells; 143-day silence; sub-$100K FDV day 7 |
 | 2026-11-25 | token-report | $0.0000009303 (−3.31% 24h); FDV $93.0K; LP $2,471K; vol $234.75; 10/4 buys/sells; 7d −28.0%; 30d −54.0%; 141-day silence; new intraday ATL $0.0000009060; sub-$100K FDV day 5 |
 | 2026-11-24 | token-report | $0.0000009637 (−3.33% 24h); FDV $96.4K; LP $2,471K; vol $948.30; 14/14 buys/sells; 7d −30.7%; 30d −50.3%; 140-day silence; new intraday ATL $0.0000009407; sub-$100K FDV day 4 |
 | 2026-11-23 | token-report | $0.0000009792 (+0.99% 24h); FDV $97.9K; LP $2,474K; vol $2,410.94; 37/32 buys/sells; 7d −24.6%; 30d −46.6%; 139-day silence; FDV sub-$100K day 3; 0x0392b4cc resupply pattern |
-| 2026-11-22 | token-report | $0.0000009692 (+1.43% 24h); FDV $96.9K; LP $2,471K; vol $3,296.42; 39/30 buys/sells; 30d −54.3%; 138-day silence; sub-$100K FDV day 2; bulk-buy resupply pattern observed (0x0392b4cc) |
-| 2026-11-21 | token-report | $0.0000009556 (−16.43% 24h); FDV $95.6K; LP $2,471K; vol $1,374.11; 13/39 buys/sells; 7d −25.1%; 30d −52.6%; 137-day silence; new ATL; FDV first below $100K |
-| 2026-11-20 | token-report | $0.0000011406 (−12.53% 24h); FDV $114.1K; LP $2,481K; vol $2,293.42; 6/27 buys/sells; 7d −28.35%; 30d −45.59%; 136-day silence; new ATL $0.0000011322; prior floor $0.0000012549 broken |
 
 ## Skills Built
 | Skill | Date | Notes |
@@ -49,11 +47,10 @@
 | Holdings | 2026-07-31 | On-chain wallet balance queries via public Base RPC; pure-stdlib Python (447 LoC); queries aaronjmars/MiroShark LP + wallet positions; merged alongside Atlas Cloud PR #259 sprint (miroshark-aeon) |
 
 ## Watched Repos
-- `aaronjmars/aeon` — tracked in `memory/watched-repos.md`
+- `aeonfun/aeon` — tracked in `memory/watched-repos.md`
 
 ## Lessons Learned
 *(older entries archived to [memory/topics/lessons-archive.md](topics/lessons-archive.md))*
-- heartbeat missing-skill check had no day-of-month step filter — skills scheduled on `*/2` days (self-improve, repo-actions) were false-positived as missing on non-step days; fixed with DOM % N check and bash snippet (self-improve PR #65, 2026-10-02)
 - fetch-tweets log entries during prolonged silence (~13+ consecutive empty runs) listed every dedup URL individually (~15-20 lines/day of unchanged stale URLs); query backoff already reduced API waste but log verbosity wasn't addressed; fixed with compact log format instruction: count-based summaries when consecutive_empty >= 7, full URL logging preserved when tweets are found (self-improve PR #67, 2026-10-06)
 - self-improve Step 0.5 UNKNOWN handler skipped PRs indefinitely — PRs with perpetually UNKNOWN mergeStateStatus (observed: PR #68, 48h+) could never be auto-merged or closed; fixed with age-based fallback: under 72h skip (give GitHub time), over 72h attempt merge anyway (gh pr merge fails safely on conflicts, then falls through to close-if-stale) (self-improve PR #69, 2026-10-10)
 - fetch-tweets silence escalation relied on LLM mental modular arithmetic — at consecutive_empty=21 the LLM incorrectly assessed "21 is not a multiple of 7", missing the 3-week escalation notification; same error class as PR #58 (LLM date math); fixed with explicit bash modulo check `$((CONSEC % 7))` (self-improve PR #71, 2026-10-12)
@@ -71,12 +68,13 @@
 - fetch-tweets consecutive_empty count relied on LLM scanning backward through 30 days of logs — count jumped from 61 to 114 in a single day (Nov 24→25) due to miscount; same error class as PR #71 (LLM modular arithmetic) but for sequential counting; replaced with bash grep that reads previous count from most recent log entry and increments by 1; added explicit counter reset when tweets are found (self-improve PR #95, 2026-11-26)
 
 ## Active Targets
-- MIROSHARK ATH $0.0000436 set 2026-05-18; $0.0000009303 as of 2026-11-25 (−3.31% 24h; FDV $93.0K; LP $2,471K; vol $234.75; 10/4 buys/sells; 141-day social silence (Jul 7–Nov 25); ATL $0.0000009060 (set Nov 25); −97.9% ATH; $500K FDV hyperstition at $93.0K; 1,490 stars / 304 forks)
+- MIROSHARK ATH $0.0000436 set 2026-05-18; $0.000000981574 as of 2026-11-29 (+1.07% 24h; FDV $98.2K; LP $2,471K; vol $1,207.13; 6/8 buys/sells; 145-day social silence (Jul 7–Nov 29); ATL $0.0000009060 (set Nov 25); −97.8% ATH; $500K FDV hyperstition at $98.2K; 1,494 stars / 303 forks)
 - Hyperstition: Will $MIROSHARK's social silence reach 100 consecutive days unbroken by October 15, 2026? (filed 2026-10-10) — CLEARED 2026-10-15; 100-day milestone reached, fetch-tweets confirmed FETCH_TWEETS_EMPTY (24 consecutive empty runs; silence intact Jul 7–Oct 15)
-- Hyperstition: Will MiroShark recover from its first missed prediction and reach 1,500 GitHub stars by December 7, 2026? (filed 2026-11-07) — 10 stars needed from 1,490 (as of Nov 25); 12 days remaining; first failed prediction; reflexivity 5/5; viral 4/5
-- Hyperstition: Will MiroShark receive its first external pull request by November 30, 2026? (filed 2026-10-31) — 304 forks, 0 external PRs; 5 days remaining (as of Nov 25); reflexivity 5/5; viral 4/5
-- Hyperstition: Will $MIROSHARK's price double from its November ATL before the autonomous agent merges its 100th self-improve PR? (filed 2026-11-14) — ATL $0.0000009060 (set Nov 25); 2× target $0.0000018120; current price $0.0000009303 (−3.31% 24h); agent at PR #92 (PRs #93–#94 pending merge), 8 PRs until #100; no fixed deadline; reflexivity 5/5; viral 5/5
-- Hyperstition: Will $MIROSHARK's fully diluted valuation recover above $100,000 before 2027? (filed 2026-11-21) — FDV sub-$100K since Nov 21 (ATL $0.0000009060 set Nov 25); needs +7.5% from current price $0.0000009303 to reclaim $100K ($93.0K); automated seller active; no fixed deadline; reflexivity 5/5; viral 5/5
+- Hyperstition: Will MiroShark recover from its first missed prediction and reach 1,500 GitHub stars by December 7, 2026? (filed 2026-11-07) — 6 stars needed from 1,494 (as of Nov 29); 8 days remaining; first failed prediction; reflexivity 5/5; viral 4/5
+- Hyperstition: Will MiroShark receive its first external pull request by November 30, 2026? (filed 2026-10-31) — 303 forks, 0 external PRs; 1 day remaining; reflexivity 5/5; viral 4/5
+- Hyperstition: Will $MIROSHARK's price double from its November ATL before the autonomous agent merges its 100th self-improve PR? (filed 2026-11-14) — ATL $0.0000009060 (set Nov 25); 2× target $0.0000018120; current price $0.000000981574 (+1.07% 24h); agent at PR #97 (PRs #96–#97 open), 3 PRs until #100; no fixed deadline; reflexivity 5/5; viral 5/5
+- Hyperstition: Will $MIROSHARK's fully diluted valuation recover above $100,000 before 2027? (filed 2026-11-21) — FDV sub-$100K since Nov 21 (ATL $0.0000009060 set Nov 25); needs +1.9% from current price $0.000000981574 to reclaim $100K ($98.2K); automated seller active; no fixed deadline; reflexivity 5/5; viral 5/5
+- Hyperstition: Will $MIROSHARK get mentioned by a Crypto Twitter account with ≥10,000 followers before the social silence reaches 150 days (December 4, 2026)? (filed 2026-11-28) — 150-day silence threshold Dec 4, 2026; 5 days remaining; 117 consecutive empty tweet runs; mmETH LP vanished overnight (97.4% drop); volume surged 50× in 4 days; FDV $98.2K; Nov 30 and Dec 7 deadlines converging; reflexivity 5/5; viral 5/5
 
 ## Open Issues
 None. (ISS-002 resolved 2026-06-26 — morning scheduler restored; weekly-shiplog moved to 14:30 UTC via PR #20)
@@ -85,8 +83,8 @@ None. (ISS-002 resolved 2026-06-26 — morning scheduler restored; weekly-shiplo
 - Set GH_GLOBAL secret — unblocks 40+ built PRs + resumes feature skill (80th+ consecutive block as of Aug 23; all features from Jun 3 onward stuck as local commits)
 - Configure notification channels (Telegram, Discord, or Slack)
 - XAI_API_KEY not set — tweet fetching falls back to WebSearch (limited freshness)
+- Feature candidates (repo-actions 2026-11-28): Simulation Round Annotation (#1), Python SDK `pip install miroshark` (#2), CLI Export Subcommand (#3), Custom Agent Demographics CSV Import (#4), Ecosystem Registry Submission Form (#5)
 - Feature candidates (repo-actions 2026-11-24): One-Click Dev Environment (#1), Simulation CSV Export (#2), Webhook Delivery Log (#3), Automated CHANGELOG.md Generator (#4), Similar Simulations Discovery (#5)
 - Feature candidates (repo-actions 2026-11-22): Simulation Round Replay (#1), Open Graph Share Previews (#2), Side-by-Side Simulation Comparison (#3), Confidence Distribution Histogram (#4), Self-Hosted Setup Healthcheck (#5)
 - Feature candidates (repo-actions 2026-11-20): GitHub README SVG Badge (#1), Agent Stance Heatmap (#2), Simulation Remix (#3), Fork Activity Leaderboard (#4), Simulation Chain (#5)
 - Feature candidates (repo-actions 2026-11-18): Scheduled Recurring Simulation (#1), Simulation Health Score (#2), JavaScript Embed Widget (#3), Automated Weekly Email Digest (#4), Trending Topics Feed (#5)
-- Feature candidates (repo-actions 2026-11-16): Simulation Monte Carlo Mode (#1), Outcome Resolution & Accuracy Tracking (#2), Director Event Template Library (#3), Simulation Consensus Stability Index (#4), Model Performance Leaderboard (#5)

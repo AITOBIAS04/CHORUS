@@ -124,3 +124,7 @@
 
 - Heartbeat dispatch preflight used `gh workflow run aeon.yml` as the permissions probe — a live dispatch that would create duplicate runs when `actions: write` is restored; replaced with non-triggering API check using invalid ref (`__permission_probe__`) where 403 = no access, 422 = access confirmed (self-improve PR #61, 2026-09-26)
 - memory-flush Active Targets handling improved across four PRs: deadline detection from embedded text to avoid expired entries accumulating (#63, 2026-09-28); 60-day CLEARED archival rule to prevent old milestones accumulating (#77, 2026-10-24); embedded metric refresh sub-step for star counts, days remaining, and price (#82, 2026-11-04); resolution sub-step to evaluate and mark CLEARED/FAILED at deadline plus send notification (#83, 2026-11-06) [consolidated 2026-11-08]
+
+## Archived 2026-11-29
+
+- heartbeat missing-skill check had no day-of-month step filter — skills scheduled on `*/2` days (self-improve, repo-actions) were false-positived as missing on non-step days; fixed with DOM % N check and bash snippet (self-improve PR #65, 2026-10-02)
