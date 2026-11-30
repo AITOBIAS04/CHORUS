@@ -1827,3 +1827,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-29,heartbeat,claude-sonnet-4-6,9,3791,309207,28970
 2026-11-29,memory-flush,claude-sonnet-4-6,7,1292,207036,25778
 2026-11-29,heartbeat,claude-sonnet-4-6,9,1512,286171,22084
+2026-11-30,token-report,claude-sonnet-4-6,14,10178,458073,43961
