@@ -1,0 +1,138 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "project-lens",
+        "description": "New Article"
+      },
+      "children": [
+        "heading-title",
+        "text-intro",
+        "sep1",
+        "stack-projects",
+        "sep2",
+        "stack-stats",
+        "text-conclusion",
+        "storylink-article"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Three Hundred Forks in the Year Nobody Could Stop Contributing",
+        "level": "h2"
+      }
+    },
+    "text-intro": {
+      "type": "Text",
+      "props": {
+        "text": "In 2026, open source maintainers are drowning in AI-generated pull requests",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-projects": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-godot",
+        "text-curl",
+        "text-jazzband",
+        "text-github"
+      ]
+    },
+    "text-godot": {
+      "type": "Text",
+      "props": {
+        "text": "Godot: \"draining and demoralizing\"",
+        "variant": "body"
+      }
+    },
+    "text-curl": {
+      "type": "Text",
+      "props": {
+        "text": "curl: ended its bug bounty",
+        "variant": "body"
+      }
+    },
+    "text-jazzband": {
+      "type": "Text",
+      "props": {
+        "text": "Jazzband: shut down entirely",
+        "variant": "body"
+      }
+    },
+    "text-github": {
+      "type": "Text",
+      "props": {
+        "text": "GitHub: shipped PR kill switches",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks",
+        "stat-contributions"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark Stars",
+        "value": "1,496"
+      }
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark Forks",
+        "value": "303"
+      }
+    },
+    "stat-contributions": {
+      "type": "Stat",
+      "props": {
+        "label": "External Contributions",
+        "value": "0"
+      }
+    },
+    "text-conclusion": {
+      "type": "Text",
+      "props": {
+        "text": "The Eternal September arrived everywhere except the projects that needed it most.",
+        "variant": "muted"
+      }
+    },
+    "storylink-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Three Hundred Forks in the Year Nobody Could Stop Contributing",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-11-30.md",
+        "source": "project-lens"
+      }
+    }
+  }
+}
