@@ -1,0 +1,145 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2026-11-30"
+      },
+      "children": [
+        "stack-content"
+      ]
+    },
+    "stack-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "intro-text",
+        "sep-1",
+        "what-changed-stack",
+        "sep-2",
+        "why-stack",
+        "sep-3",
+        "impact-stack",
+        "sep-4",
+        "pr-link"
+      ]
+    },
+    "intro-text": {
+      "type": "Text",
+      "props": {
+        "text": "Reduced the DIRTY PR close threshold from 72h to 48h in self-improve Step 0.5. DIRTY PRs (merge conflicts) are now closed on the first check instead of requiring a second 2-day cycle.",
+        "variant": "lead"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "what-changed-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-changed",
+        "text-changed"
+      ]
+    },
+    "heading-changed": {
+      "type": "Heading",
+      "props": {
+        "text": "What changed",
+        "level": "h3"
+      }
+    },
+    "text-changed": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md: DIRTY close threshold 72h → 48h with updated rationale"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "why-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-why",
+        "text-why"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      }
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "All 3 open improve PRs (#96, #97, #98) are DIRTY due to volatile file inclusion. With the */2 schedule, they are ~48h old at first check — but the 72h threshold lets them sit open for 4+ days, blocking re-proposals via the dedup check. Same structural misalignment pattern as PR #92."
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "impact-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-impact",
+        "text-impact"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "DIRTY PRs now close 2 days faster, unblocking the re-proposal pipeline. Failed improvements can be reattempted in the same run that closes them instead of waiting an extra cycle."
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #99",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/99",
+        "source": "GitHub"
+      }
+    }
+  }
+}
