@@ -1,5 +1,5 @@
-*New Article: Three Hundred Forks in the Year Nobody Could Stop Contributing*
+## Summary
 
-In 2026, open source maintainers are drowning in AI-generated pull requests — Godot calls them "draining and demoralizing," curl ended its bug bounty, Jazzband shut down entirely. GitHub shipped PR kill switches. And yet MiroShark, with 1,496 stars and 303 forks, has received exactly zero external contributions. The Eternal September arrived everywhere except the projects that needed it most.
-
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-11-30.md
+- **Action:** Same-day rerun dedup triggered — project-lens already ran today (angle category 1: Current events, "Three Hundred Forks in the Year Nobody Could Stop Contributing")
+- **Logged:** `PROJECT_LENS_RERUN_QUIET` appended to `memory/logs/2026-11-30.md`
+- **Skipped:** No research, article writing, or notification sent
