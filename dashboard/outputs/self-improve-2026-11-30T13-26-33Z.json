@@ -1,0 +1,253 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2026-11-30"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "summary-text",
+        "sep-1",
+        "section-problem",
+        "sep-2",
+        "section-why",
+        "sep-3",
+        "section-changes",
+        "sep-4",
+        "section-impact",
+        "sep-5",
+        "pr-section"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Feature skill switched from opus to sonnet and gained a persistent block counter.",
+        "variant": "lead"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-problem": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-problem",
+        "problem-text",
+        "grid-problem-stats"
+      ]
+    },
+    "heading-problem": {
+      "type": "Heading",
+      "props": {
+        "text": "The Problem",
+        "level": "h2"
+      }
+    },
+    "problem-text": {
+      "type": "Text",
+      "props": {
+        "text": "The feature skill runs daily but has been blocked for 100+ consecutive days (GH_GLOBAL secret not set). Each run still consumed ~300K cache read tokens on opus — the most expensive model — to perform a single API call, get \"false\", and exit. With double-dispatch, that is 730+ wasted opus sessions per year."
+      }
+    },
+    "grid-problem-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-cache",
+        "stat-sessions",
+        "stat-blocked"
+      ]
+    },
+    "stat-cache": {
+      "type": "Stat",
+      "props": {
+        "label": "Cache read tokens per run",
+        "value": "~300K"
+      }
+    },
+    "stat-sessions": {
+      "type": "Stat",
+      "props": {
+        "label": "Wasted opus sessions/year",
+        "value": "730+"
+      }
+    },
+    "stat-blocked": {
+      "type": "Stat",
+      "props": {
+        "label": "Consecutive blocked days",
+        "value": "100+"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-why",
+        "why-text",
+        "stat-quality"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      }
+    },
+    "why-text": {
+      "type": "Text",
+      "props": {
+        "text": "Token usage data (memory/token-usage.csv) showed the feature skill using 300K+ cache_read tokens per run at opus pricing for zero useful output. No other skill had this cost/output imbalance."
+      }
+    },
+    "stat-quality": {
+      "type": "Stat",
+      "props": {
+        "label": "Quality score",
+        "value": "2",
+        "delta": "lowest of all active skills"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-changes",
+        "change-1",
+        "change-2"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h2"
+      }
+    },
+    "change-1": {
+      "type": "Text",
+      "props": {
+        "text": "aeon.yml: model override from opus to sonnet (~5x cost reduction per run)"
+      }
+    },
+    "change-2": {
+      "type": "Text",
+      "props": {
+        "text": "skills/feature/SKILL.md: bash-based consecutive-blocked counter in Step 2 (follows fetch-tweets PR #95 pattern — grep previous count, increment by 1, include in log)"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-impact",
+        "impact-text",
+        "stat-reduction"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h2"
+      }
+    },
+    "impact-text": {
+      "type": "Text",
+      "props": {
+        "text": "The counter provides heartbeat/article context for the persistent GH_GLOBAL block duration."
+      }
+    },
+    "stat-reduction": {
+      "type": "Stat",
+      "props": {
+        "label": "Cost reduction per run",
+        "value": "~80%",
+        "trend": "down"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "pr-label",
+        "pr-link"
+      ]
+    },
+    "pr-label": {
+      "type": "Text",
+      "props": {
+        "text": "PR:",
+        "variant": "muted"
+      }
+    },
+    "pr-link": {
+      "type": "Link",
+      "props": {
+        "label": "github.com/AITOBIAS04/CHORUS/pull/98",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/98"
+      }
+    }
+  }
+}
