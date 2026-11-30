@@ -19,7 +19,19 @@ Today is ${today}. Your task is to build a new feature for the **watched repo** 
    ```bash
    gh api repos/owner/repo --jq '.permissions.push // false'
    ```
-   If the result is `false`, log "FEATURE_SKIP: no push access to owner/repo (GH_GLOBAL secret not set)" to `memory/logs/${today}.md` and **stop here — do NOT pick a feature, clone the repo, or send any notification.** This avoids wasting an expensive Claude run when the token lacks cross-repo push permissions.
+   If the result is `false`, compute the consecutive-blocked counter using bash (do NOT count manually — LLM counting is error-prone, per PR #95):
+   ```bash
+   # Read previous consecutive_blocked count from most recent log entry
+   PREV_BLOCKED=$(grep -h 'FEATURE_SKIP.*consecutive_blocked:' memory/logs/*.md 2>/dev/null | tail -1 | grep -oP 'consecutive_blocked: \K[0-9]+' || echo "0")
+   CONSEC_BLOCKED=$((PREV_BLOCKED + 1))
+   ```
+   Log to `memory/logs/${today}.md`:
+   ```
+   FEATURE_SKIP: no push access to owner/repo (GH_GLOBAL secret not set); consecutive_blocked: $CONSEC_BLOCKED
+   ```
+   **Stop here — do NOT pick a feature, clone the repo, or send any notification.** This avoids wasting a Claude run when the token lacks cross-repo push permissions.
+
+   When the skill eventually succeeds (push access returns `true`), the counter resets implicitly — the next FEATURE_SKIP (if any) starts fresh from the most recent log entry.
 
 3. **Pick what to build** (in this priority order):
    a. If `${var}` is set, build that.

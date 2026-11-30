@@ -25,7 +25,7 @@ skills:
   hyperstitions-ideas: { enabled: true, schedule: "0 10 * * 6" }
 
   # --- Build (Daily) ---
-  feature: { enabled: true, schedule: "0 11 * * *" }
+  feature: { enabled: true, schedule: "0 11 * * *", model: "claude-sonnet-4-6" }
 
   # === HOUSEKEEPING ===
   heartbeat: { enabled: true, schedule: "0 19 * * *", model: "claude-sonnet-4-6" }
