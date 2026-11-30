@@ -1,0 +1,243 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Weekly Shiplog — 2026-11-30"
+      },
+      "children": [
+        "opening-text",
+        "sep1",
+        "shipped-section",
+        "sep2",
+        "failed-section",
+        "sep3",
+        "on-track-section",
+        "sep4",
+        "stats-section",
+        "sep5",
+        "link-full"
+      ]
+    },
+    "opening-text": {
+      "type": "Text",
+      "props": {
+        "text": "The address changed, the prediction failed, the stars kept climbing.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "shipped-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "shipped-heading",
+        "shipped-stack"
+      ]
+    },
+    "shipped-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Shipped",
+        "level": "h2"
+      }
+    },
+    "shipped-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ship1",
+        "ship2",
+        "ship3"
+      ]
+    },
+    "ship1": {
+      "type": "Text",
+      "props": {
+        "text": "Repo ownership migration to aeonfun — 24 files rewritten across 4 languages, backend, frontend, Docker configs (PRs #371, #372)",
+        "variant": "body"
+      }
+    },
+    "ship2": {
+      "type": "Text",
+      "props": {
+        "text": "Agent fixed its 3rd LLM arithmetic bug — consecutive counting replaced with bash grep (PR #95)",
+        "variant": "body"
+      }
+    },
+    "ship3": {
+      "type": "Text",
+      "props": {
+        "text": "3 self-improve PRs merged (#91, #92, #95); agent now at PR #98, two from #100",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "failed-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "failed-heading",
+        "failed-alert"
+      ]
+    },
+    "failed-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Failed",
+        "level": "h2"
+      }
+    },
+    "failed-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Nov 30 external PR hyperstition expired",
+        "message": "303 forks, 0 contributions",
+        "type": "warning"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "on-track-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "on-track-heading",
+        "on-track-stack"
+      ]
+    },
+    "on-track-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "On track",
+        "level": "h2"
+      }
+    },
+    "on-track-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stars-stat",
+        "stars-progress"
+      ]
+    },
+    "stars-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,496",
+        "delta": "+7 this week",
+        "trend": "up"
+      }
+    },
+    "stars-progress": {
+      "type": "Progress",
+      "props": {
+        "value": 1496,
+        "max": 1500,
+        "label": "toward 1,500 target (Dec 7 deadline)"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stats-heading",
+        "stats-grid"
+      ]
+    },
+    "stats-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stats",
+        "level": "h2"
+      }
+    },
+    "stats-grid": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-commits",
+        "stat-prs",
+        "stat-lines"
+      ]
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Substantive commits",
+        "value": "6"
+      }
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "PRs merged",
+        "value": "7"
+      }
+    },
+    "stat-lines": {
+      "type": "Text",
+      "props": {
+        "text": "+205 / −308 lines",
+        "variant": "caption"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full": {
+      "type": "Link",
+      "props": {
+        "label": "Full update",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-11-30.md"
+      }
+    }
+  }
+}

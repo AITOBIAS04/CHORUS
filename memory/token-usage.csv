@@ -1835,3 +1835,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-30,repo-pulse,claude-sonnet-4-6,8,1974,237279,30699
 2026-11-30,feature,claude-opus-4-6,5,923,113554,20961
 2026-11-30,repo-actions,claude-sonnet-4-6,18,14830,756963,46268
+2026-11-30,weekly-shiplog,claude-opus-4-6,17,10910,929361,70963

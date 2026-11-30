@@ -1,11 +1,14 @@
-*Weekly Shiplog — 2026-11-23*
+*Weekly Shiplog — 2026-11-30*
 
-The founder returned with a 3-day CI sprint while the token hit all-time lows.
+The address changed, the prediction failed, the stars kept climbing.
 
 Shipped:
-- CI hardening: randomized test ordering caught a hidden Config state leak; timeouts cut from 15min to 2-3min per job
-- Docker overhaul: continuous image publishing from main, Blacksmith→GitHub runners, Dependabot grouping simplified
-- Agent self-improve: 3 PRs merged (#87-89), 3 filed (#90-92) — now at PR #92
+- Repo ownership migration to aeonfun — 24 files rewritten across 4 languages, backend, frontend, Docker configs (PRs #371, #372)
+- Agent fixed its 3rd LLM arithmetic bug — consecutive counting replaced with bash grep (PR #95)
+- 3 self-improve PRs merged (#91, #92, #95); agent now at PR #98, two from #100
 
-Stats: 5 substantive commits, 12 PRs merged across 3 repos, +120/-34 lines
-Full update: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-11-23.md
+Failed: Nov 30 external PR hyperstition expired — 303 forks, 0 contributions.
+On track: 1,496 stars, 4 from 1,500 target (Dec 7 deadline, +7 this week).
+
+Stats: 6 substantive commits, 7 PRs merged, +205/-308 lines
+Full update: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-11-30.md
