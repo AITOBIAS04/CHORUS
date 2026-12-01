@@ -1,6 +1,5 @@
-REPO_ARTICLE_RERUN_QUIET: article already written today ("The Stars Kept Coming. The Forks Never Called Back.") — skipped re-analysis, overwrite, and notification.
+*New Article: Twenty-Seven Commits Next Door. Zero on the Repo Everyone Watches.*
 
-## Summary
-- **Action:** Detected existing Repo Article entry in today's log; skipped re-run per Step 0 dedup rule
-- **Files modified:** `memory/logs/2026-11-29.md` (appended rerun quiet entry)
-- **Follow-up:** None needed
+MiroShark is two stars from its 1,500 prediction target — but its 304 forks have never sent a single PR. Meanwhile, the same owner's aeon framework logged 27 commits and 5 external contributors this week. The fork paradox: passive engagement rises while active contribution flatlines.
+
+Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-01.md

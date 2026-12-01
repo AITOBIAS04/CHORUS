@@ -1,0 +1,178 @@
+{
+  "root": "card-article",
+  "state": {},
+  "elements": {
+    "card-article": {
+      "type": "Card",
+      "props": {
+        "title": "repo-article",
+        "description": "Twenty-Seven Commits Next Door. Zero on the Repo Everyone Watches."
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-title",
+        "section-miroshark",
+        "sep1",
+        "section-aeon",
+        "sep2",
+        "text-insight",
+        "sep3",
+        "link-article"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Twenty-Seven Commits Next Door. Zero on the Repo Everyone Watches.",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "section-miroshark": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-miroshark",
+        "grid-miroshark-stats"
+      ]
+    },
+    "text-miroshark": {
+      "type": "Text",
+      "props": {
+        "text": "MiroShark is two stars from its 1,500 prediction target — but its 304 forks have never sent a single PR."
+      },
+      "children": []
+    },
+    "grid-miroshark-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks",
+        "stat-prs"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars to target",
+        "value": "2"
+      },
+      "children": []
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "304"
+      },
+      "children": []
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "PRs from forks",
+        "value": "0"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-aeon": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-aeon",
+        "grid-aeon-stats"
+      ]
+    },
+    "text-aeon": {
+      "type": "Text",
+      "props": {
+        "text": "Meanwhile, the same owner's aeon framework logged 27 commits and 5 external contributors this week."
+      },
+      "children": []
+    },
+    "grid-aeon-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-commits",
+        "stat-contributors"
+      ]
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Commits this week",
+        "value": "27"
+      },
+      "children": []
+    },
+    "stat-contributors": {
+      "type": "Stat",
+      "props": {
+        "label": "External contributors this week",
+        "value": "5"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-insight": {
+      "type": "Text",
+      "props": {
+        "text": "The fork paradox: passive engagement rises while active contribution flatlines.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read the full article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-01.md",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
