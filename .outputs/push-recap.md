@@ -1,3 +1,7 @@
 ## Summary
 
-**Push Recap (rerun)** — no new commits found. Both MiroShark SHAs (`9b104b2`, `e9f494e`) were already reported in today's earlier push recap article. miroshark-aeon remains 404. Logged `PUSH_RECAP_RERUN_QUIET` to `memory/logs/2026-11-30.md`. No notification sent, no article overwritten.
+- **Skill:** push-recap
+- **Repos scanned:** aaronjmars/MiroShark (0 commits in 24h), aaronjmars/miroshark-aeon (404 — not accessible)
+- **Result:** PUSH_RECAP_QUIET — no substantive commits across any watched repo
+- **Logged:** memory/logs/2026-12-01.md
+- **Notification sent:** no (quiet day — no article written, no notification dispatched)
