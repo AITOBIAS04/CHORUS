@@ -1,0 +1,340 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas",
+        "description": "2026-12-02"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "text-intro",
+        "separator-1",
+        "idea-1",
+        "idea-2",
+        "idea-3",
+        "idea-4",
+        "idea-5",
+        "separator-2",
+        "link-details"
+      ]
+    },
+    "text-intro": {
+      "type": "Text",
+      "props": {
+        "text": "Generated from analysis of aaronjmars/MiroShark (1,498 stars · 304 forks · 0 open issues) — 5 ideas an autonomous agent could build today.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "idea-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-1-heading",
+        "idea-1-badges",
+        "idea-1-desc"
+      ]
+    },
+    "idea-1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. GitHub Actions Marketplace Action",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "idea-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-1a",
+        "badge-1b"
+      ]
+    },
+    "badge-1a": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration/Growth",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-1b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "idea-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "A reusable miroshark-action for the GitHub Marketplace — runs a simulation in CI and posts the result as a PR comment, opening a discovery vector outside the GitHub star funnel.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "idea-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-2-heading",
+        "idea-2-badges",
+        "idea-2-desc"
+      ]
+    },
+    "idea-2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Simulation Tags & Collections",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "idea-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-2a",
+        "badge-2b"
+      ]
+    },
+    "badge-2a": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-2b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "idea-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Tag published simulations with up to 5 keywords; filter the gallery by tag; GET /api/tags returns a tag cloud. First organizational layer for simulation libraries.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "idea-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-3-heading",
+        "idea-3-badges",
+        "idea-3-desc"
+      ]
+    },
+    "idea-3-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Outbound Simulation Completion Webhook",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "idea-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-3a",
+        "badge-3b"
+      ]
+    },
+    "badge-3a": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-3b": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "idea-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "POST /api/hooks registers a callback URL; MiroShark fires an HMAC-signed payload when any simulation completes. Enables Zapier, Make, n8n automations without polling.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "idea-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-4-heading",
+        "idea-4-badges",
+        "idea-4-desc"
+      ]
+    },
+    "idea-4-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "4. CLI Watch Mode",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "idea-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-4a",
+        "badge-4b"
+      ]
+    },
+    "badge-4a": {
+      "type": "Badge",
+      "props": {
+        "text": "DX improvement",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-4b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "idea-4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "miroshark watch <sim_id> streams live round-by-round progress to the terminal with a progress bar and stance distribution, updating in place via ANSI codes.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "idea-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-5-heading",
+        "idea-5-badges",
+        "idea-5-desc"
+      ]
+    },
+    "idea-5-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "5. Public Gallery RSS/Atom Feed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "idea-5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-5a",
+        "badge-5b"
+      ]
+    },
+    "badge-5a": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration/Growth",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-5b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "idea-5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/feed.xml (Atom 1.0) + GET /api/feed.json (JSON Feed 1.1) of all published simulations — auto-discovered by browsers, subscribable by Feedly, triggerable by n8n/Zapier.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "link-details": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-02.md",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
