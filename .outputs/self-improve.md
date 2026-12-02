@@ -1,12 +1,15 @@
-*Agent Self-Improvement — 2026-11-30*
+*Agent Self-Improvement — 2026-12-02*
 
-Reduced the DIRTY PR close threshold from 72h to 48h in self-improve Step 0.5. DIRTY PRs (merge conflicts) are now closed on the first check instead of requiring a second 2-day cycle.
+Replaced the text-only volatile-file safety net with an enforcing script. The agent now calls scripts/safe-commit.sh instead of a 4-step manual git sequence to exclude volatile files from self-improve PRs.
 
-Why: All 3 open improve PRs (#96, #97, #98) are DIRTY due to volatile file inclusion. With the */2 schedule, they are ~48h old at first check — but the 72h threshold lets them sit open for 4+ days, blocking re-proposals via the dedup check. Same structural misalignment pattern as PR #92.
+Why: PRs #96, #97, and #98 all included volatile files (memory/, .outputs/, dashboard/outputs/, token-usage.csv) despite the safety net instruction added in PR #91. All three went DIRTY immediately, blocking re-proposal for 48h+ each — 3 consecutive failures in one week. The LLM consistently skips the multi-step git reset + verify sequence.
 
 What changed:
-- skills/self-improve/SKILL.md: DIRTY close threshold 72h → 48h with updated rationale
+- scripts/safe-commit.sh (new): Wrapper that unstages volatile paths, verifies nothing volatile remains, and aborts with non-zero exit if any slip through — enforced by bash, not by LLM instruction-following
+- skills/self-improve/SKILL.md: Step 4 now calls the script instead of the 4-step manual sequence
 
-Impact: DIRTY PRs now close 2 days faster, unblocking the re-proposal pipeline. Failed improvements can be reattempted in the same run that closes them instead of waiting an extra cycle.
+Also merged PR #99 and closed 3 DIRTY PRs (#96, #97, #98). PR #100 is the milestone 100th self-improve PR.
 
-PR: https://github.com/AITOBIAS04/CHORUS/pull/99
+Impact: Future self-improve PRs should stay CLEAN and mergeable instead of going DIRTY within hours. Eliminates the recurring 48h+ dead zone from volatile file inclusion.
+
+PR: https://github.com/AITOBIAS04/CHORUS/pull/100

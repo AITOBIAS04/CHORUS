@@ -1,0 +1,208 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2026-12-02"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-change",
+        "text-change-desc",
+        "sep-1",
+        "heading-why",
+        "stack-problem",
+        "sep-2",
+        "heading-what",
+        "stack-changes",
+        "sep-3",
+        "heading-merged",
+        "text-merged",
+        "sep-4",
+        "heading-impact",
+        "text-impact",
+        "sep-5",
+        "text-pr",
+        "link-pr"
+      ]
+    },
+    "heading-change": {
+      "type": "Heading",
+      "props": {
+        "text": "Main Change",
+        "level": "h2"
+      }
+    },
+    "text-change-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Replaced the text-only volatile-file safety net with an enforcing script. The agent now calls scripts/safe-commit.sh instead of a 4-step manual git sequence to exclude volatile files from self-improve PRs.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h2"
+      }
+    },
+    "stack-problem": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-problem-1",
+        "text-problem-2",
+        "text-problem-3",
+        "text-problem-4"
+      ]
+    },
+    "text-problem-1": {
+      "type": "Text",
+      "props": {
+        "text": "PRs #96, #97, and #98 all included volatile files (memory/, .outputs/, dashboard/outputs/, token-usage.csv) despite the safety net instruction added in PR #91.",
+        "variant": "body"
+      }
+    },
+    "text-problem-2": {
+      "type": "Text",
+      "props": {
+        "text": "All three went DIRTY immediately, blocking re-proposal for 48h+ each.",
+        "variant": "body"
+      }
+    },
+    "text-problem-3": {
+      "type": "Text",
+      "props": {
+        "text": "3 consecutive failures in one week.",
+        "variant": "body"
+      }
+    },
+    "text-problem-4": {
+      "type": "Text",
+      "props": {
+        "text": "The LLM consistently skips the multi-step git reset + verify sequence.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-what": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h2"
+      }
+    },
+    "stack-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-script",
+        "text-skill-md"
+      ]
+    },
+    "text-script": {
+      "type": "Text",
+      "props": {
+        "text": "scripts/safe-commit.sh (new): Wrapper that unstages volatile paths, verifies nothing volatile remains, and aborts with non-zero exit if any slip through — enforced by bash, not by LLM instruction-following",
+        "variant": "body"
+      }
+    },
+    "text-skill-md": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md: Step 4 now calls the script instead of the 4-step manual sequence",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-merged": {
+      "type": "Heading",
+      "props": {
+        "text": "PRs Processed",
+        "level": "h2"
+      }
+    },
+    "text-merged": {
+      "type": "Text",
+      "props": {
+        "text": "Merged PR #99 and closed 3 DIRTY PRs (#96, #97, #98). PR #100 is the milestone 100th self-improve PR.",
+        "variant": "body"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h2"
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Future self-improve PRs should stay CLEAN and mergeable instead of going DIRTY within hours. Eliminates the recurring 48h+ dead zone from volatile file inclusion.",
+        "variant": "body"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-pr": {
+      "type": "Text",
+      "props": {
+        "text": "PR:",
+        "variant": "body"
+      }
+    },
+    "link-pr": {
+      "type": "Link",
+      "props": {
+        "label": "https://github.com/AITOBIAS04/CHORUS/pull/100",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/100"
+      }
+    }
+  }
+}
