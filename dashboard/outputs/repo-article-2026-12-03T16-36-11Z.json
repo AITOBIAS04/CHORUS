@@ -1,0 +1,82 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "repo-article"
+      },
+      "children": [
+        "heading",
+        "content",
+        "stats",
+        "link"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Everything Is One Away",
+        "level": "h2"
+      }
+    },
+    "content": {
+      "type": "Text",
+      "props": {
+        "text": "MiroShark sits at 1,499 stars — one from its Dec 7 prediction target. Tomorrow the social silence hits 150 days, expiring the CT-mention hyperstition. Meanwhile the token crashed 24% to $0.000000742 (FDV $74.2K). Three deadlines converge in four days with nobody pushing."
+      }
+    },
+    "stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-stars",
+        "stat-price",
+        "stat-fdv",
+        "stat-countdown"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark Stars",
+        "value": "1,499"
+      }
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Token Price",
+        "value": "$0.000000742",
+        "delta": "-24%",
+        "trend": "down"
+      }
+    },
+    "stat-fdv": {
+      "type": "Stat",
+      "props": {
+        "label": "FDV",
+        "value": "$74.2K"
+      }
+    },
+    "stat-countdown": {
+      "type": "Stat",
+      "props": {
+        "label": "Days to Deadline",
+        "value": "4"
+      }
+    },
+    "link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read Full Article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-03.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
