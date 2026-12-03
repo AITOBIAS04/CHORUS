@@ -1,0 +1,186 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-03",
+        "description": "aeonfun/aeon — 3 substantive commits by Aaron Elijah Mars"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section1-heading",
+        "section1-text",
+        "sep1",
+        "section2-heading",
+        "section2-text",
+        "sep2",
+        "section3-heading",
+        "section3-text",
+        "sep3",
+        "section4-heading",
+        "section4-items",
+        "sep4",
+        "stats-stack",
+        "sep5",
+        "link-recap"
+      ]
+    },
+    "section1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "OpenRouter Session ID Tracking",
+        "level": "h2"
+      }
+    },
+    "section1-text": {
+      "type": "Text",
+      "props": {
+        "text": "Every OpenRouter request now sends x-session-id (aeon:<skill>:<run id> in Actions, aeon:local outside). Analytics can now split Aeon traffic from forks sharing the same app attribution. The or_attr_session_id() function sanitizes input, caps at 256 chars, and falls back gracefully. Forks override via OPENROUTER_SESSION_ID."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dependency Security Fixes",
+        "level": "h2"
+      }
+    },
+    "section2-text": {
+      "type": "Text",
+      "props": {
+        "text": "Cleared all 6 open Dependabot alerts in one batch PR — minimatch 11.0.10 in dashboard + webhook, terser 5.51.4 and ws 8.23.1 (override) in remotion. The ws bump fixes GHSA-37g9-w4hg-h9qr; the override pattern was necessary because @remotion/renderer pins ws 8.21.0."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section3-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Documentation Sync",
+        "level": "h2"
+      }
+    },
+    "section3-text": {
+      "type": "Text",
+      "props": {
+        "text": "CHANGELOG updated to reference PRs #1409–#1419, including the session tag feature, plugin/marketplace description updates, and the Dependabot batch."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section4-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h2"
+      }
+    },
+    "section4-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item1",
+        "item2",
+        "item3"
+      ]
+    },
+    "item1": {
+      "type": "Text",
+      "props": {
+        "text": "New or_attr_session_id() in harness-adapter/lib/openrouter-attribution.sh (+22 lines) — core session tracking logic"
+      }
+    },
+    "item2": {
+      "type": "Text",
+      "props": {
+        "text": "ws override in skills/remotion/project/package.json — workaround for pinned transitive dep"
+      }
+    },
+    "item3": {
+      "type": "Text",
+      "props": {
+        "text": "4 test files updated with comprehensive session-id assertions (fallback, override, sanitization, cap)"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat1",
+        "stat2",
+        "stat3"
+      ]
+    },
+    "stat1": {
+      "type": "Stat",
+      "props": {
+        "label": "Files changed",
+        "value": "16"
+      }
+    },
+    "stat2": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines added",
+        "value": "+101"
+      }
+    },
+    "stat3": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines removed",
+        "value": "-41"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-recap": {
+      "type": "Link",
+      "props": {
+        "label": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-03.md"
+      }
+    }
+  }
+}
