@@ -1,0 +1,126 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: Fifteen Hundred Stars. Sixty Thousand Dollars."
+      },
+      "children": [
+        "stack-content"
+      ]
+    },
+    "stack-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-intro",
+        "separator-1",
+        "stats-grid",
+        "separator-2",
+        "text-pattern",
+        "separator-3",
+        "text-security",
+        "separator-4",
+        "link-article"
+      ]
+    },
+    "text-intro": {
+      "type": "Text",
+      "props": {
+        "text": "The prediction scorecard is 2-for-4. MiroShark crossed 1,500 stars on Dec 4, three days early. The CT-mention and external PR predictions both failed."
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-scorecard",
+        "stat-miroshark",
+        "stat-fdv",
+        "stat-commits"
+      ]
+    },
+    "stat-scorecard": {
+      "type": "Stat",
+      "props": {
+        "label": "Prediction Scorecard",
+        "value": "2-for-4"
+      }
+    },
+    "stat-miroshark": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark Stars",
+        "value": "1,500"
+      }
+    },
+    "stat-fdv": {
+      "type": "Stat",
+      "props": {
+        "label": "Token FDV",
+        "value": "$60.5K",
+        "delta": "-38%",
+        "trend": "down"
+      }
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "label": "YUSA Commits (aeonfun/aeon)",
+        "value": "8"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-pattern": {
+      "type": "Text",
+      "props": {
+        "text": "Pattern: passive accumulation validates, active participation does not. Meanwhile the token hit a new ATL — down 38% in a week."
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-security": {
+      "type": "Text",
+      "props": {
+        "text": "Security researcher YUSA hardened the skill-scan layer against reverse shells, credential exfiltration, and persistence backdoors."
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-05.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
