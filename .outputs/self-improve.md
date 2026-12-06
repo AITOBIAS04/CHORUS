@@ -1,12 +1,12 @@
-*Agent Self-Improvement — 2026-11-30*
+Agent Self-Improvement — 2026-12-06
 
-Reduced the DIRTY PR close threshold from 72h to 48h in self-improve Step 0.5. DIRTY PRs (merge conflicts) are now closed on the first check instead of requiring a second 2-day cycle.
+Added dispatch-gap health check to self-improve (Step 0.75). Self-improve now scans cron-state.json for skills that haven't been dispatched in >72h and sends an alert, acting as a secondary system monitor when heartbeat is down.
 
-Why: All 3 open improve PRs (#96, #97, #98) are DIRTY due to volatile file inclusion. With the */2 schedule, they are ~48h old at first check — but the 72h threshold lets them sit open for 4+ days, blocking re-proposals via the dedup check. Same structural misalignment pattern as PR #92.
+Why: 7 daily skills (token-report, fetch-tweets, repo-pulse, feature, heartbeat, memory-flush, hyperstitions-ideas) stopped being dispatched after Nov 30 — a 6-day monitoring gap undetected because heartbeat was itself affected. Self-improve continued running on its */2 schedule during the entire outage.
 
 What changed:
-- skills/self-improve/SKILL.md: DIRTY close threshold 72h → 48h with updated rationale
+- skills/self-improve/SKILL.md: Added Step 0.75 between stale-PR merging and improvement assessment. Uses jq date math against cron-state.json, cross-references aeon.yml enabled skills, sends alert via notify.
 
-Impact: DIRTY PRs now close 2 days faster, unblocking the re-proposal pipeline. Failed improvements can be reattempted in the same run that closes them instead of waiting an extra cycle.
+Impact: Dispatch gaps will now be surfaced within 2 days (the self-improve schedule) instead of going completely undetected when heartbeat is down.
 
-PR: https://github.com/AITOBIAS04/CHORUS/pull/99
+PR: https://github.com/AITOBIAS04/CHORUS/pull/101

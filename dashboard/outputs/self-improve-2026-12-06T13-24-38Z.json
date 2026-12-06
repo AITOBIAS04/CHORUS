@@ -1,0 +1,149 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement — 2026-12-06"
+      },
+      "children": [
+        "text-main",
+        "sep1",
+        "stack-why",
+        "sep2",
+        "stack-changes",
+        "sep3",
+        "stack-impact",
+        "sep4",
+        "pr-link"
+      ]
+    },
+    "text-main": {
+      "type": "Text",
+      "props": {
+        "text": "Added dispatch-gap health check to self-improve (Step 0.75). Self-improve now scans cron-state.json for skills that haven't been dispatched in >72h and sends an alert, acting as a secondary system monitor when heartbeat is down.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-why",
+        "text-why"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "7 daily skills (token-report, fetch-tweets, repo-pulse, feature, heartbeat, memory-flush, hyperstitions-ideas) stopped being dispatched after Nov 30 — a 6-day monitoring gap undetected because heartbeat was itself affected. Self-improve continued running on its */2 schedule during the entire outage.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-changes",
+        "text-changes"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What changed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-changes": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md: Added Step 0.75 between stale-PR merging and improvement assessment. Uses jq date math against cron-state.json, cross-references aeon.yml enabled skills, sends alert via notify.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-impact",
+        "text-impact"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Dispatch gaps will now be surfaced within 2 days (the self-improve schedule) instead of going completely undetected when heartbeat is down.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "View PR #101",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/101",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
