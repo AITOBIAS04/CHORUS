@@ -78,7 +78,36 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
 
    **If no gaps found:** Continue silently to Step 1.
 
-   **If gaps found:** Send a notification via `./notify`:
+   **If gaps found:**
+
+   **A. Auto-redispatch stale skills** — When heartbeat is down, self-improve is the only remaining skill that can restart stalled dispatching. Attempt to redispatch each stale skill (adapted from heartbeat's auto-trigger logic):
+
+   **Permissions preflight — check ONCE before any dispatch attempts:**
+   ```bash
+   OWNER_REPO=$(gh repo view --json nameWithOwner -q .nameWithOwner)
+   PROBE=$(gh api "repos/$OWNER_REPO/actions/workflows/aeon.yml/dispatches" \
+     -X POST -f ref=__permission_probe__ 2>&1 || true)
+   ```
+   - If `PROBE` contains `403` or `Resource not accessible`: **skip ALL dispatch attempts** — note "dispatch unavailable (actions: read only)" in the notification and log. Do NOT attempt individual dispatches.
+   - If `PROBE` contains `422` or `Unprocessable Entity`: write access confirmed (invalid ref but permissions sufficient). Proceed to dispatch.
+
+   **Dedup guard — check before dispatching each skill:**
+   ```bash
+   gh run list --workflow=aeon.yml --json displayTitle,status --jq \
+     '.[] | select(.status == "queued" or .status == "in_progress") | .displayTitle'
+   ```
+   If a skill is already `queued` or `in_progress`, skip it.
+
+   **Skip meta/housekeeping skills:** Do NOT redispatch `self-improve` (already running), `heartbeat`, `memory-flush`, `reflect`, `self-review`, or `cost-report`. These either run themselves or are low-priority housekeeping. Only redispatch content, monitoring, and reporting skills.
+
+   For each eligible stale skill that passes the dedup check:
+   ```bash
+   gh workflow run aeon.yml -f skill="SKILL_NAME"
+   ```
+
+   Track which skills were dispatched, skipped (already running), or failed.
+
+   **B. Send notification** via `./notify`:
    ```
    ⚠ Dispatch Gap — ${today}
 
@@ -86,11 +115,12 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
    - ${skill}: last dispatched ${date} (${hours}h ago)
    - ...
 
-   Heartbeat (primary monitor) may also be affected.
-   Action: Check GitHub Actions scheduler or re-dispatch manually via workflow_dispatch.
+   Heartbeat (primary monitor) is ${heartbeat_status}.
+   Auto-redispatch: ${dispatched_count} skills kicked, ${skipped_count} skipped (already running/meta), ${failed_count} failed.
+   ${dispatched_list}
    ```
 
-   Log `SELF_IMPROVE_DISPATCH_GAP: ${N} skills overdue >72h: [list]` to `memory/logs/${today}.md`. This alert is independent of the improvement PR flow — continue to Step 1 regardless. The alert fires on every self-improve run where gaps persist (max every 2 days) to ensure the operator is reminded until the dispatch issue is resolved.
+   Log `SELF_IMPROVE_DISPATCH_GAP: ${N} skills overdue >72h: [list]. Redispatched: [dispatched_list]` to `memory/logs/${today}.md`. This alert is independent of the improvement PR flow — continue to Step 1 regardless. The alert fires on every self-improve run where gaps persist (max every 2 days) to ensure the operator is reminded until the dispatch issue is resolved.
 
 1. **Assess what needs improving** (in this priority order):
    a. If `${var}` is set, work on that specific improvement.
