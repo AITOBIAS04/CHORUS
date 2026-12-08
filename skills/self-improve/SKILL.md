@@ -61,6 +61,37 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
    ```
    Without this, Steps 1–5 run against stale code: the assessment may propose improvements that were just merged, and the branch created in Step 4 may immediately conflict with the just-landed PRs.
 
+0.75. **Dispatch-gap health check** — Self-improve acts as a secondary system health monitor. If heartbeat (the primary monitor) is itself affected by a dispatch gap, self-improve is the fallback that surfaces the problem — it runs on a separate schedule (*/2) and has historically remained dispatched during outages that affected other skills.
+
+   Read `memory/cron-state.json` and cross-reference with enabled skills in `aeon.yml`. For each enabled skill with a cron schedule (skip `workflow_dispatch` and `reactive`), compute hours since `last_dispatch` using jq (do NOT compute date math manually — use jq's `now` and `fromdateiso8601`, consistent with Step 0.5 age computation):
+   ```bash
+   jq -r '
+     to_entries[]
+     | select(.value.last_dispatch)
+     | {skill: .key, hours: (((now - (.value.last_dispatch | fromdateiso8601)) / 3600) | floor)}
+     | select(.hours > 72)
+     | "\(.skill)\t\(.hours)h"
+   ' memory/cron-state.json
+   ```
+
+   Filter the results to only skills that are `enabled: true` in `aeon.yml` and whose `schedule` is a cron expression (not `workflow_dispatch` or `reactive`). Grep aeon.yml for each skill to confirm it's enabled.
+
+   **If no gaps found:** Continue silently to Step 1.
+
+   **If gaps found:** Send a notification via `./notify`:
+   ```
+   ⚠ Dispatch Gap — ${today}
+
+   ${N} scheduled skill(s) haven't been dispatched in >72h:
+   - ${skill}: last dispatched ${date} (${hours}h ago)
+   - ...
+
+   Heartbeat (primary monitor) may also be affected.
+   Action: Check GitHub Actions scheduler or re-dispatch manually via workflow_dispatch.
+   ```
+
+   Log `SELF_IMPROVE_DISPATCH_GAP: ${N} skills overdue >72h: [list]` to `memory/logs/${today}.md`. This alert is independent of the improvement PR flow — continue to Step 1 regardless. The alert fires on every self-improve run where gaps persist (max every 2 days) to ensure the operator is reminded until the dispatch issue is resolved.
+
 1. **Assess what needs improving** (in this priority order):
    a. If `${var}` is set, work on that specific improvement.
    b. Check `memory/logs/` from the last 24 hours — look for:
