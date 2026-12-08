@@ -1,3 +1,3 @@
 # Watched Repos
 - aaronjmars/MiroShark
-- aaronjmars/miroshark-aeon
+- aeonfun/aeon

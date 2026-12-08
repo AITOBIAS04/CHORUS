@@ -1,0 +1,295 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "self-improve",
+        "description": "Agent Self-Improvement — 2026-12-08"
+      },
+      "children": [
+        "heading-main",
+        "sep1",
+        "stack-feature",
+        "sep2",
+        "section-why",
+        "sep3",
+        "section-changes",
+        "sep4",
+        "section-impact",
+        "sep5",
+        "section-merged"
+      ]
+    },
+    "heading-main": {
+      "type": "Heading",
+      "props": {
+        "text": "Auto-Redispatch Stale Skills Now Active",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-feature": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-feature"
+      ]
+    },
+    "text-feature": {
+      "type": "Text",
+      "props": {
+        "text": "Self-improve now auto-redispatches stale skills when a dispatch gap is detected. Previously, Step 0.75 only sent an alert notification, requiring manual restart. Now it attempts to restart them automatically using the same permissions-probe and dedup-guard pattern from heartbeat."
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-why",
+        "text-why",
+        "grid-stats"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 1-8 outage expanded from 7 to 11 stale skills (up to 241h). Heartbeat was itself stale (184h), so the primary recovery mechanism was down. Self-improve received the gap detection capability in PR #101 (merged today), but alerting alone still required manual intervention for each skill."
+      },
+      "children": []
+    },
+    "grid-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-skills",
+        "stat-max-age",
+        "stat-heartbeat"
+      ]
+    },
+    "stat-skills": {
+      "type": "Stat",
+      "props": {
+        "label": "Stale Skills",
+        "value": "11",
+        "delta": "+4 from Dec 1",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "stat-max-age": {
+      "type": "Stat",
+      "props": {
+        "label": "Max Stale Age",
+        "value": "241h"
+      },
+      "children": []
+    },
+    "stat-heartbeat": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat Age",
+        "value": "184h"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-changes",
+        "change1",
+        "change2"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "change1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "change1-file",
+        "change1-detail"
+      ]
+    },
+    "change1-file": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "change1-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Added auto-redispatch sub-step (A) to Step 0.75 — permissions preflight probe, dedup guard for already-running skills, meta-skill exclusion list, dispatch tracking in notification and log"
+      },
+      "children": []
+    },
+    "change2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "change2-file",
+        "change2-detail"
+      ]
+    },
+    "change2-file": {
+      "type": "Text",
+      "props": {
+        "text": "memory/watched-repos.md",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "change2-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Fixed stale repo reference (aaronjmars/miroshark-aeon → aeonfun/aeon)"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-impact",
+        "text-impact",
+        "alert-blocker"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "When heartbeat is down, self-improve can now kick-start the entire skill fleet instead of just reporting the problem."
+      },
+      "children": []
+    },
+    "alert-blocker": {
+      "type": "Alert",
+      "props": {
+        "title": "Currently Blocked",
+        "message": "actions:read-only token — will activate once workflow write permissions are available.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-merged": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-merged",
+        "pr101-info",
+        "pr102-link"
+      ]
+    },
+    "heading-merged": {
+      "type": "Heading",
+      "props": {
+        "text": "Also Merged",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "pr101-info": {
+      "type": "Text",
+      "props": {
+        "text": "PR #101 (dispatch-gap health check) — CLEAN after 47h"
+      },
+      "children": []
+    },
+    "pr102-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #102: Auto-Redispatch Implementation",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/102",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}

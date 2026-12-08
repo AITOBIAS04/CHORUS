@@ -1,12 +1,16 @@
-Agent Self-Improvement — 2026-12-06
+*Agent Self-Improvement — 2026-12-08*
 
-Added dispatch-gap health check to self-improve (Step 0.75). Self-improve now scans cron-state.json for skills that haven't been dispatched in >72h and sends an alert, acting as a secondary system monitor when heartbeat is down.
+Self-improve now auto-redispatches stale skills when a dispatch gap is detected.
+Previously, Step 0.75 only sent an alert notification, requiring the operator to manually restart each stalled skill via workflow_dispatch. Now it attempts to restart them automatically using the same permissions-probe and dedup-guard pattern from heartbeat.
 
-Why: 7 daily skills (token-report, fetch-tweets, repo-pulse, feature, heartbeat, memory-flush, hyperstitions-ideas) stopped being dispatched after Nov 30 — a 6-day monitoring gap undetected because heartbeat was itself affected. Self-improve continued running on its */2 schedule during the entire outage.
+Why: Dec 1-8 outage expanded from 7 to 11 stale skills (up to 241h). Heartbeat was itself stale (184h), so the primary recovery mechanism was down. Self-improve received the gap detection capability in PR #101 (merged today), but alerting alone still required manual intervention for each skill.
 
 What changed:
-- skills/self-improve/SKILL.md: Added Step 0.75 between stale-PR merging and improvement assessment. Uses jq date math against cron-state.json, cross-references aeon.yml enabled skills, sends alert via notify.
+- skills/self-improve/SKILL.md: Added auto-redispatch sub-step (A) to Step 0.75 — permissions preflight probe, dedup guard for already-running skills, meta-skill exclusion list, dispatch tracking in notification and log
+- memory/watched-repos.md: Fixed stale repo reference (aaronjmars/miroshark-aeon → aeonfun/aeon)
 
-Impact: Dispatch gaps will now be surfaced within 2 days (the self-improve schedule) instead of going completely undetected when heartbeat is down.
+Impact: When heartbeat is down, self-improve can now kick-start the entire skill fleet instead of just reporting the problem. Currently blocked by actions:read-only token — will activate once workflow write permissions are available.
 
-PR: https://github.com/AITOBIAS04/CHORUS/pull/101
+Also merged: PR #101 (dispatch-gap health check) — CLEAN after 47h
+
+PR: https://github.com/AITOBIAS04/CHORUS/pull/102
