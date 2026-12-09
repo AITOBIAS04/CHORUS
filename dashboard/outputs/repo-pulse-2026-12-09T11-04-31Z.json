@@ -1,0 +1,176 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-09"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-container",
+        "sep1",
+        "repo2-container"
+      ]
+    },
+    "repo1-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-link",
+        "repo1-stats"
+      ]
+    },
+    "repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aaronjmars/MiroShark",
+        "href": "https://github.com/aaronjmars/MiroShark",
+        "source": "GitHub"
+      },
+      "children": []
+    },
+    "repo1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-r1-stars",
+        "stat-r1-forks"
+      ]
+    },
+    "stat-r1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,504",
+        "delta": "+8",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "stat-r1-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "306"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "repo2-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-link",
+        "repo2-badge",
+        "repo2-stats",
+        "sep2",
+        "newforks-section"
+      ]
+    },
+    "repo2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeonfun/aeon",
+        "href": "https://github.com/aeonfun/aeon",
+        "source": "GitHub"
+      },
+      "children": []
+    },
+    "repo2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "first run",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "repo2-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-r2-stars",
+        "stat-r2-forks"
+      ]
+    },
+    "stat-r2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "804"
+      },
+      "children": []
+    },
+    "stat-r2-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "335"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "newforks-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "newforks-heading",
+        "newfork-link"
+      ]
+    },
+    "newforks-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "New forks (aeonfun/aeon)",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "newfork-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "clausssy/aeon",
+        "href": "https://github.com/clausssy/aeon",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
