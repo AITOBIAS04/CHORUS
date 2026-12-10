@@ -1,0 +1,271 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas",
+        "description": "Generated from aaronjmars/MiroShark analysis — 2026-12-10"
+      },
+      "children": [
+        "metrics-stack",
+        "separator-1",
+        "actions-stack",
+        "separator-2",
+        "details-link"
+      ]
+    },
+    "metrics-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks",
+        "stat-prs",
+        "stat-target"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,505"
+      },
+      "children": []
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "307"
+      },
+      "children": []
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "Open PRs",
+        "value": "0"
+      },
+      "children": []
+    },
+    "stat-target": {
+      "type": "Stat",
+      "props": {
+        "label": "Star Target",
+        "value": "1,500 (hit Dec 5)"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "actions-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "action-1",
+        "action-2",
+        "action-3",
+        "action-4",
+        "action-5"
+      ]
+    },
+    "action-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-1-heading",
+        "action-1-badge",
+        "action-1-text"
+      ]
+    },
+    "action-1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Prometheus/OpenMetrics `/metrics` Endpoint",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration/DX • Small"
+      },
+      "children": []
+    },
+    "action-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "GET /metrics returning Prometheus-format counters for queue depth, sim counts, and storage — enables Grafana dashboards and alert rules without touching application logic."
+      },
+      "children": []
+    },
+    "action-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-2-heading",
+        "action-2-badge",
+        "action-2-text"
+      ]
+    },
+    "action-2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. CLI Shell Completions",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action-2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "DX • Small"
+      },
+      "children": []
+    },
+    "action-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "miroshark completions bash|zsh|fish outputs a tab-completion script generated from the existing argparse config — makes the CLI feel production-grade for the shell-first segment."
+      },
+      "children": []
+    },
+    "action-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-3-heading",
+        "action-3-badge",
+        "action-3-text"
+      ]
+    },
+    "action-3-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Simulation Confidence Leaderboard",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action-3-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature • Small"
+      },
+      "children": []
+    },
+    "action-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/leaderboard ranks all published simulations by confidence score with direction and quality filters — surfaces the platform's most decisive forecasts as a gallery discovery layer."
+      },
+      "children": []
+    },
+    "action-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-4-heading",
+        "action-4-badge",
+        "action-4-text"
+      ]
+    },
+    "action-4-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "4. Portable Markdown Report Export",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action-4-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature/DX • Small"
+      },
+      "children": []
+    },
+    "action-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/simulation/<id>/report.md generates a prose narrative report (executive summary, belief journey, key voices, methodology) paste-ready for Notion, Substack, GitHub Issues, or research appendixes."
+      },
+      "children": []
+    },
+    "action-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-5-heading",
+        "action-5-badge",
+        "action-5-text"
+      ]
+    },
+    "action-5-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "5. QR Code Share Link",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action-5-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature • Small"
+      },
+      "children": []
+    },
+    "action-5-text": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/simulation/<id>/qr.svg returns an SVG QR code for the simulation share URL — enables conference slides, printed materials, and physical distribution without requiring a browser or the founder to tweet."
+      },
+      "children": []
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "details-link": {
+      "type": "Link",
+      "props": {
+        "label": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-10.md"
+      },
+      "children": []
+    }
+  }
+}
