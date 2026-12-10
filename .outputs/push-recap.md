@@ -1,16 +1,17 @@
-*Push Recap — 2026-12-03*
-aeonfun/aeon — 3 substantive commits by Aaron Elijah Mars
+*Push Recap — 2026-12-10*
+aaronjmars/MiroShark — 1 commit by aaronjmars
+aeonfun/aeon — 3 commits by Aaron Elijah Mars, YUSA
 
-OpenRouter Session ID Tracking: Every OpenRouter request now sends x-session-id (aeon:<skill>:<run id> in Actions, aeon:local outside). Analytics can now split Aeon traffic from forks sharing the same app attribution. The or_attr_session_id() function sanitizes input, caps at 256 chars, and falls back gracefully. Forks override via OPENROUTER_SESSION_ID.
+Security Sweep (CodeQL): Closed 12+ critical and high alerts across the aeon dashboard. Rewrote URL construction (SSRF), path validation (path injection), and regex patterns (ReDoS) in github.ts, frontmatter.ts, builders.ts, competitor-monitor, and seo-audit. Added resolve()-based containment check so no local path can escape the repo checkout. 173 lines of new tests with hostile-input benchmarks.
 
-Dependency Security Fixes: Cleared all 6 open Dependabot alerts in one batch PR — minimatch 11.0.10 in dashboard + webhook, terser 5.51.4 and ws 8.23.1 (override) in remotion. The ws bump fixes GHSA-37g9-w4hg-h9qr; the override pattern was necessary because @remotion/renderer pins ws 8.21.0.
+Skill Scanner (LD_PRELOAD): YUSA added detection for dynamic-linker preload backdoors — writes to /etc/ld.so.preload (system-wide rootkit hook) and LD_PRELOAD assignments from staging paths (/tmp, /dev/shm, $HOME). System-library preloads (jemalloc, tcmalloc) grade MEDIUM instead of FAIL. 4 new test fixtures.
 
-Documentation Sync: CHANGELOG updated to reference PRs #1409–#1419, including the session tag feature, plugin/marketplace description updates, and the Dependabot batch.
+Dependabot Removed (MiroShark): Founder deleted the entire Dependabot config — no more automated PRs across any ecosystem. The repo that never got a human PR will now get no PRs at all.
 
 Key changes:
-- New or_attr_session_id() in harness-adapter/lib/openrouter-attribution.sh (+22 lines) — core session tracking logic
-- ws override in skills/remotion/project/package.json — workaround for pinned transitive dep
-- 4 test files updated with comprehensive session-id assertions (fallback, override, sanitization, cap)
+- localRepoPath() with resolve+startsWith containment replaces raw join() for all local filesystem ops
+- contentsUrl() with percent-encoded segments replaces string concatenation for all GitHub API calls
+- Cubic script-stripping regexes replaced with bounded forward-scan functions in competitor-monitor and seo-audit
 
-Stats: 16 files changed, +101/-41 lines
-Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-03.md
+Stats: 20 files changed, +576/-154 lines
+Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-10.md

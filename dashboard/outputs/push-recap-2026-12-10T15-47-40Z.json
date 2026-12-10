@@ -1,0 +1,318 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-10"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repos-section",
+        "sep-1",
+        "security-section",
+        "sep-2",
+        "skill-scanner-section",
+        "sep-3",
+        "dependabot-section",
+        "sep-4",
+        "key-changes-section",
+        "sep-5",
+        "stats-section",
+        "sep-6",
+        "link-section"
+      ]
+    },
+    "repos-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo1-stack",
+        "repo2-stack"
+      ]
+    },
+    "repo1-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-name",
+        "repo1-badge"
+      ]
+    },
+    "repo1-name": {
+      "type": "Text",
+      "props": {
+        "text": "aaronjmars/MiroShark",
+        "variant": "lead"
+      }
+    },
+    "repo1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "1 commit by aaronjmars",
+        "variant": "default"
+      }
+    },
+    "repo2-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-name",
+        "repo2-badge"
+      ]
+    },
+    "repo2-name": {
+      "type": "Text",
+      "props": {
+        "text": "aeonfun/aeon",
+        "variant": "lead"
+      }
+    },
+    "repo2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "3 commits by Aaron Elijah Mars, YUSA",
+        "variant": "default"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "security-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "security-heading",
+        "security-text1",
+        "security-text2",
+        "security-text3"
+      ]
+    },
+    "security-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Security Sweep (CodeQL)",
+        "level": "h2"
+      }
+    },
+    "security-text1": {
+      "type": "Text",
+      "props": {
+        "text": "Closed 12+ critical and high alerts across the aeon dashboard. Rewrote URL construction (SSRF), path validation (path injection), and regex patterns (ReDoS) in github.ts, frontmatter.ts, builders.ts, competitor-monitor, and seo-audit.",
+        "variant": "body"
+      }
+    },
+    "security-text2": {
+      "type": "Text",
+      "props": {
+        "text": "Added resolve()-based containment check so no local path can escape the repo checkout.",
+        "variant": "body"
+      }
+    },
+    "security-text3": {
+      "type": "Text",
+      "props": {
+        "text": "173 lines of new tests with hostile-input benchmarks.",
+        "variant": "caption"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "skill-scanner-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "skill-scanner-heading",
+        "skill-scanner-text1",
+        "skill-scanner-text2",
+        "skill-scanner-text3"
+      ]
+    },
+    "skill-scanner-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Skill Scanner (LD_PRELOAD)",
+        "level": "h2"
+      }
+    },
+    "skill-scanner-text1": {
+      "type": "Text",
+      "props": {
+        "text": "YUSA added detection for dynamic-linker preload backdoors — writes to /etc/ld.so.preload (system-wide rootkit hook) and LD_PRELOAD assignments from staging paths (/tmp, /dev/shm, $HOME).",
+        "variant": "body"
+      }
+    },
+    "skill-scanner-text2": {
+      "type": "Text",
+      "props": {
+        "text": "System-library preloads (jemalloc, tcmalloc) grade MEDIUM instead of FAIL.",
+        "variant": "body"
+      }
+    },
+    "skill-scanner-text3": {
+      "type": "Text",
+      "props": {
+        "text": "4 new test fixtures.",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "dependabot-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "dependabot-heading",
+        "dependabot-text1",
+        "dependabot-text2"
+      ]
+    },
+    "dependabot-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dependabot Removed (MiroShark)",
+        "level": "h2"
+      }
+    },
+    "dependabot-text1": {
+      "type": "Text",
+      "props": {
+        "text": "Founder deleted the entire Dependabot config — no more automated PRs across any ecosystem.",
+        "variant": "body"
+      }
+    },
+    "dependabot-text2": {
+      "type": "Text",
+      "props": {
+        "text": "The repo that never got a human PR will now get no PRs at all.",
+        "variant": "muted"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "key-changes-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "key-changes-heading",
+        "key-change-1",
+        "key-change-2",
+        "key-change-3"
+      ]
+    },
+    "key-changes-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h3"
+      }
+    },
+    "key-change-1": {
+      "type": "Text",
+      "props": {
+        "text": "localRepoPath() with resolve+startsWith containment replaces raw join() for all local filesystem ops",
+        "variant": "body"
+      }
+    },
+    "key-change-2": {
+      "type": "Text",
+      "props": {
+        "text": "contentsUrl() with percent-encoded segments replaces string concatenation for all GitHub API calls",
+        "variant": "body"
+      }
+    },
+    "key-change-3": {
+      "type": "Text",
+      "props": {
+        "text": "Cubic script-stripping regexes replaced with bounded forward-scan functions in competitor-monitor and seo-audit",
+        "variant": "body"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stats-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-files-changed",
+        "stat-additions",
+        "stat-deletions"
+      ]
+    },
+    "stat-files-changed": {
+      "type": "Stat",
+      "props": {
+        "label": "Files changed",
+        "value": "20"
+      }
+    },
+    "stat-additions": {
+      "type": "Stat",
+      "props": {
+        "label": "Additions",
+        "value": "+576"
+      }
+    },
+    "stat-deletions": {
+      "type": "Stat",
+      "props": {
+        "label": "Deletions",
+        "value": "-154"
+      }
+    },
+    "sep-6": {
+      "type": "Separator",
+      "props": {}
+    },
+    "link-section": {
+      "type": "Link",
+      "props": {
+        "label": "Full recap on GitHub",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-10.md"
+      }
+    }
+  }
+}
