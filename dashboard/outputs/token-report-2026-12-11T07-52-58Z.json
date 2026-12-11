@@ -1,0 +1,117 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "$MIROSHARK Daily — 2026-12-11"
+      },
+      "children": [
+        "price-stat",
+        "separator-1",
+        "metrics-grid",
+        "buysells-stat",
+        "changes-grid",
+        "separator-2",
+        "narrative",
+        "chart-link"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.000000679",
+        "delta": "+1.04%",
+        "trend": "up"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "metrics-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "liquidity-stat",
+        "volume-stat"
+      ]
+    },
+    "liquidity-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity",
+        "value": "$2,457.7K"
+      }
+    },
+    "volume-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$7.80"
+      }
+    },
+    "buysells-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Buys/Sells",
+        "value": "4/2"
+      }
+    },
+    "changes-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "change-7d",
+        "change-30d"
+      ]
+    },
+    "change-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "−14.8%",
+        "trend": "down"
+      }
+    },
+    "change-30d": {
+      "type": "Stat",
+      "props": {
+        "label": "30d Change",
+        "value": "−60.1%",
+        "trend": "down"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "narrative": {
+      "type": "Text",
+      "props": {
+        "text": "Bounced off December ATL ($0.000000605, Dec 5), now +12% off floor. Volume nearly absent — four micro-buys totalling $4.16. FDV $67.9K, sub-$100K day 21; 157-day social silence.",
+        "variant": "body"
+      }
+    },
+    "chart-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GeckoTerminal Chart",
+        "href": "https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209",
+        "source": "GeckoTerminal"
+      }
+    }
+  }
+}
