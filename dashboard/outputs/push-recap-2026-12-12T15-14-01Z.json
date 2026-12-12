@@ -1,0 +1,216 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-12"
+      },
+      "children": [
+        "repo-info",
+        "separator-1",
+        "section-stack",
+        "separator-2",
+        "stats-section",
+        "separator-3",
+        "link-recap"
+      ]
+    },
+    "repo-info": {
+      "type": "Text",
+      "props": {
+        "text": "aeonfun/aeon — 3 substantive commits by 2 authors (Enclaus, YUSA)",
+        "variant": "body"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-1",
+        "section-2"
+      ]
+    },
+    "section-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-1",
+        "text-1",
+        "badge-1"
+      ]
+    },
+    "heading-1": {
+      "type": "Heading",
+      "props": {
+        "text": "Robinhood Chain & Enclaus Pack",
+        "level": "h3"
+      }
+    },
+    "text-1": {
+      "type": "Text",
+      "props": {
+        "text": "Enclaus landed two PRs adding chain ID 4663 support to sc-audit (robinhood:0x or rhc: prefix) and listing the Enclaus Pack in the community skill catalog — two skills for exploit-checking live Robinhood Chain contracts, including a sealed proof-of-exploit pattern that runs against a pinned fork of on-chain state.",
+        "variant": "body"
+      }
+    },
+    "badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Enclaus, 2 PRs",
+        "variant": "secondary"
+      }
+    },
+    "section-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-2",
+        "text-2",
+        "badge-2"
+      ]
+    },
+    "heading-2": {
+      "type": "Heading",
+      "props": {
+        "text": "Security slug reservation",
+        "level": "h3"
+      }
+    },
+    "text-2": {
+      "type": "Text",
+      "props": {
+        "text": "YUSA closed a gap where a malicious pack could plant skills/security on instances where the directory was missing, hijacking the trusted-sources.txt allowlist that controls which sources bypass the security scan. Both installers now refuse the security slug in any letter case, with tests covering the case-insensitive match.",
+        "variant": "body"
+      }
+    },
+    "badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "YUSA, security fix",
+        "variant": "outline"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-changes",
+        "changes-list",
+        "stats-grid"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h3"
+      }
+    },
+    "changes-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "change-1",
+        "change-2",
+        "change-3"
+      ]
+    },
+    "change-1": {
+      "type": "Text",
+      "props": {
+        "text": "sc-audit now supports 17 chains; Sourcify keyless fetch verified on 4663 (87-file contract)",
+        "variant": "body"
+      }
+    },
+    "change-2": {
+      "type": "Text",
+      "props": {
+        "text": "Enclaus Pack is the first single-chain-focused community pack (crypto category, read-only, no secrets)",
+        "variant": "body"
+      }
+    },
+    "change-3": {
+      "type": "Text",
+      "props": {
+        "text": "skill_slug_reserved() adds a new protection class above skill_may_replace — names that can never be installed",
+        "variant": "body"
+      }
+    },
+    "stats-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-files",
+        "stat-additions",
+        "stat-deletions"
+      ]
+    },
+    "stat-files": {
+      "type": "Stat",
+      "props": {
+        "label": "Files changed",
+        "value": "9"
+      }
+    },
+    "stat-additions": {
+      "type": "Stat",
+      "props": {
+        "label": "Additions",
+        "value": "+79"
+      }
+    },
+    "stat-deletions": {
+      "type": "Stat",
+      "props": {
+        "label": "Deletions",
+        "value": "-6"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-recap": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-12.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}

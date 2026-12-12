@@ -1,17 +1,14 @@
-*Push Recap — 2026-12-10*
-aaronjmars/MiroShark — 1 commit by aaronjmars
-aeonfun/aeon — 3 commits by Aaron Elijah Mars, YUSA
+*Push Recap — 2026-12-12*
+aeonfun/aeon — 3 substantive commits by 2 authors (Enclaus, YUSA)
 
-Security Sweep (CodeQL): Closed 12+ critical and high alerts across the aeon dashboard. Rewrote URL construction (SSRF), path validation (path injection), and regex patterns (ReDoS) in github.ts, frontmatter.ts, builders.ts, competitor-monitor, and seo-audit. Added resolve()-based containment check so no local path can escape the repo checkout. 173 lines of new tests with hostile-input benchmarks.
+Robinhood Chain & Enclaus Pack: Enclaus landed two PRs adding chain ID 4663 support to sc-audit (robinhood:0x or rhc: prefix) and listing the Enclaus Pack in the community skill catalog — two skills for exploit-checking live Robinhood Chain contracts, including a sealed proof-of-exploit pattern that runs against a pinned fork of on-chain state.
 
-Skill Scanner (LD_PRELOAD): YUSA added detection for dynamic-linker preload backdoors — writes to /etc/ld.so.preload (system-wide rootkit hook) and LD_PRELOAD assignments from staging paths (/tmp, /dev/shm, $HOME). System-library preloads (jemalloc, tcmalloc) grade MEDIUM instead of FAIL. 4 new test fixtures.
-
-Dependabot Removed (MiroShark): Founder deleted the entire Dependabot config — no more automated PRs across any ecosystem. The repo that never got a human PR will now get no PRs at all.
+Security slug reservation: YUSA closed a gap where a malicious pack could plant skills/security on instances where the directory was missing, hijacking the trusted-sources.txt allowlist that controls which sources bypass the security scan. Both installers now refuse the security slug in any letter case, with tests covering the case-insensitive match.
 
 Key changes:
-- localRepoPath() with resolve+startsWith containment replaces raw join() for all local filesystem ops
-- contentsUrl() with percent-encoded segments replaces string concatenation for all GitHub API calls
-- Cubic script-stripping regexes replaced with bounded forward-scan functions in competitor-monitor and seo-audit
+- sc-audit now supports 17 chains; Sourcify keyless fetch verified on 4663 (87-file contract)
+- Enclaus Pack is the first single-chain-focused community pack (crypto category, read-only, no secrets)
+- skill_slug_reserved() adds a new protection class above skill_may_replace — names that can never be installed
 
-Stats: 20 files changed, +576/-154 lines
-Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-10.md
+Stats: 9 files changed, +79/-6 lines
+Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-12.md
