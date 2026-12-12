@@ -1,0 +1,364 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas"
+      },
+      "children": [
+        "heading-title",
+        "text-metadata",
+        "repo-stats",
+        "sep-1",
+        "ideas-container",
+        "sep-2",
+        "link-full-details"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Repo Action Ideas",
+        "level": "h1"
+      }
+    },
+    "text-metadata": {
+      "type": "Text",
+      "props": {
+        "text": "2026-12-12 · Generated from aaronjmars/MiroShark analysis",
+        "variant": "caption"
+      }
+    },
+    "repo-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks",
+        "stat-issues",
+        "stat-prs"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,506"
+      }
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      }
+    },
+    "stat-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Issues",
+        "value": "0"
+      }
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "Open PRs",
+        "value": "0"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ideas-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "idea-1",
+        "idea-2",
+        "idea-3",
+        "idea-4",
+        "idea-5"
+      ]
+    },
+    "idea-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-1-header",
+        "idea-1-desc"
+      ]
+    },
+    "idea-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "idea-1-title",
+        "badge-dx-1",
+        "badge-small-1"
+      ]
+    },
+    "idea-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Interactive API Explorer",
+        "level": "h3"
+      }
+    },
+    "badge-dx-1": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "idea-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "/api/docs — Mount Swagger UI over the existing OpenAPI spec so developers can test endpoints in the browser without writing curl commands.",
+        "variant": "body"
+      }
+    },
+    "idea-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-2-header",
+        "idea-2-desc"
+      ]
+    },
+    "idea-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "idea-2-title",
+        "badge-dx-2",
+        "badge-small-2"
+      ]
+    },
+    "idea-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "2. First-Simulation Onboarding Wizard",
+        "level": "h3"
+      }
+    },
+    "badge-dx-2": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "idea-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Show a 3-step in-app guided flow when the gallery is empty — topic input, settings sliders with live cost estimate, one-click run — turning cloners into active users in 60 seconds.",
+        "variant": "body"
+      }
+    },
+    "idea-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-3-header",
+        "idea-3-desc"
+      ]
+    },
+    "idea-3-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "idea-3-title",
+        "badge-integration-3",
+        "badge-medium-3"
+      ]
+    },
+    "idea-3-title": {
+      "type": "Heading",
+      "props": {
+        "text": "3. MiroShark Skill Pack for aeonfun/aeon",
+        "level": "h3"
+      }
+    },
+    "badge-integration-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration/Growth",
+        "variant": "secondary"
+      }
+    },
+    "badge-medium-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "outline"
+      }
+    },
+    "idea-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Three aeon skills (miroshark-run, miroshark-digest, miroshark-forecast-tracker) packaged as an official community skill pack bridging the two repos.",
+        "variant": "body"
+      }
+    },
+    "idea-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-4-header",
+        "idea-4-desc"
+      ]
+    },
+    "idea-4-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "idea-4-title",
+        "badge-feature-4",
+        "badge-small-4"
+      ]
+    },
+    "idea-4-title": {
+      "type": "Heading",
+      "props": {
+        "text": "4. Simulation Resolution Tracker",
+        "level": "h3"
+      }
+    },
+    "badge-feature-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "idea-4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Optional outcome marking (did the event occur?) + accuracy statistics at GET /api/accuracy — turning MiroShark from a one-time forecasting tool into a longitudinal track record.",
+        "variant": "body"
+      }
+    },
+    "idea-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "idea-5-header",
+        "idea-5-desc"
+      ]
+    },
+    "idea-5-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "idea-5-title",
+        "badge-dx-5",
+        "badge-small-5"
+      ]
+    },
+    "idea-5-title": {
+      "type": "Heading",
+      "props": {
+        "text": "5. Operator Instance Stats",
+        "level": "h3"
+      }
+    },
+    "badge-dx-5": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-5": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "idea-5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "/api/admin/stats — Single JSON endpoint for self-hosters: total simulations, error rate, top topics, storage usage, average duration — a human-readable dashboard behind operator auth.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full-details": {
+      "type": "Link",
+      "props": {
+        "label": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-12.md"
+      }
+    }
+  }
+}
