@@ -1,0 +1,132 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "$MIROSHARK Daily",
+        "description": "2026-12-15"
+      },
+      "children": [
+        "metrics-stack",
+        "separator-1",
+        "analysis-text",
+        "separator-2",
+        "time-metrics",
+        "separator-3",
+        "chart-link"
+      ]
+    },
+    "metrics-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "price-stat",
+        "liquidity-active-stat",
+        "liquidity-total-stat",
+        "volume-stat",
+        "buys-sells-stat"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.000000636",
+        "delta": "-5.27%",
+        "trend": "down"
+      }
+    },
+    "liquidity-active-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity (Active)",
+        "value": "$43K"
+      }
+    },
+    "liquidity-total-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity (Total)",
+        "value": "$2.45M"
+      }
+    },
+    "volume-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$544.73"
+      }
+    },
+    "buys-sells-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Buys/Sells",
+        "value": "1/1"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "analysis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Price has drifted 30% below the Nov ATL, now establishing a new lower range. FDV at $63.6K — +57% needed to reclaim $100K before 2027, with 16 days left and single-trade volume. 161-day social silence continues.",
+        "variant": "body"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "time-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "metric-7d",
+        "metric-30d"
+      ]
+    },
+    "metric-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "−2.1%",
+        "trend": "down"
+      }
+    },
+    "metric-30d": {
+      "type": "Stat",
+      "props": {
+        "label": "30d Change",
+        "value": "−47.9%",
+        "trend": "down"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "chart-link": {
+      "type": "Link",
+      "props": {
+        "label": "View Chart on GeckoTerminal",
+        "href": "https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209"
+      }
+    }
+  }
+}
