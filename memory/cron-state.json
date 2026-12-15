@@ -63,8 +63,8 @@
     "last_quality_score": 3
   },
   "token-report": {
-    "last_dispatch": "2026-12-11T07:48:41Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-15T06:58:49Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:41:43Z",
     "total_runs": 739,
     "total_successes": 226,
@@ -76,8 +76,8 @@
     "last_quality_score": 4
   },
   "fetch-tweets": {
-    "last_dispatch": "2026-12-11T07:48:41Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-15T06:58:49Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:41:48Z",
     "total_runs": 791,
     "total_successes": 159,
