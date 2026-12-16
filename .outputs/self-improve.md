@@ -1,16 +1,15 @@
-*Agent Self-Improvement — 2026-12-08*
+*Agent Self-Improvement — 2026-12-16*
 
-Self-improve now auto-redispatches stale skills when a dispatch gap is detected.
-Previously, Step 0.75 only sent an alert notification, requiring the operator to manually restart each stalled skill via workflow_dispatch. Now it attempts to restart them automatically using the same permissions-probe and dedup-guard pattern from heartbeat.
+Broke the mutual exclusion deadlock between heartbeat and self-improve. Both monitoring skills excluded each other from auto-redispatch, so during scheduler outages neither could restart the other — requiring manual intervention every time.
 
-Why: Dec 1-8 outage expanded from 7 to 11 stale skills (up to 241h). Heartbeat was itself stale (184h), so the primary recovery mechanism was down. Self-improve received the gap detection capability in PR #101 (merged today), but alerting alone still required manual intervention for each skill.
+Why: 12 skills are currently stale (up to 434h). Heartbeat (primary monitor) has been down 377h, self-improve 192h. PR #102 (auto-redispatch, merged today) excluded heartbeat from restart, and heartbeat excluded self-improve. The two skills designed to keep the system alive couldn't help each other.
 
 What changed:
-- skills/self-improve/SKILL.md: Added auto-redispatch sub-step (A) to Step 0.75 — permissions preflight probe, dedup guard for already-running skills, meta-skill exclusion list, dispatch tracking in notification and log
-- memory/watched-repos.md: Fixed stale repo reference (aaronjmars/miroshark-aeon → aeonfun/aeon)
+- skills/self-improve/SKILL.md: removed heartbeat from Step 0.75 exclusion list — it's the primary health monitor, not housekeeping
+- skills/heartbeat/SKILL.md: removed self-improve from auto-trigger exclusion list — it's the secondary monitor and the only skill that can propose fixes
 
-Impact: When heartbeat is down, self-improve can now kick-start the entire skill fleet instead of just reporting the problem. Currently blocked by actions:read-only token — will activate once workflow write permissions are available.
+Impact: Once actions:write permissions are available, heartbeat and self-improve can restart each other during scheduler failures, eliminating the deadlock that required manual intervention.
 
-Also merged: PR #101 (dispatch-gap health check) — CLEAN after 47h
+Also merged: PR #102 (auto-redispatch for self-improve dispatch-gap check)
 
-PR: https://github.com/AITOBIAS04/CHORUS/pull/102
+PR: https://github.com/AITOBIAS04/CHORUS/pull/103
