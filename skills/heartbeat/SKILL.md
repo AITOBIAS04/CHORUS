@@ -116,7 +116,7 @@ If something needs attention:
    ```bash
    gh workflow run aeon.yml -f skill="SKILL_NAME"
    ```
-   Skip auto-trigger for: `heartbeat` itself, `memory-flush`, `self-improve`, `reflect`, `self-review` (meta/housekeeping skills). For all other confirmed-missing daily or weekly skills that pass the dedup check, dispatch them.
+   Skip auto-trigger for: `heartbeat` itself, `memory-flush`, `reflect`, `self-review` (meta/housekeeping skills). **DO auto-trigger `self-improve`** — it is the secondary health monitor (Step 0.75) and the only skill that can propose and land fixes; if the scheduler is broken it cannot restart itself. Without this, heartbeat and self-improve mutually exclude each other from auto-dispatch, creating a deadlock where neither monitoring skill can restart the other. For all other confirmed-missing daily or weekly skills that pass the dedup check, dispatch them.
 
 2. Send a concise notification via `./notify` listing what was flagged, what was auto-triggered (or why dispatch was skipped), and what was already queued/in-progress.
 3. Log the finding and action taken to memory/logs/${today}.md.
