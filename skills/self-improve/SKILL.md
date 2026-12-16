@@ -98,7 +98,7 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
    ```
    If a skill is already `queued` or `in_progress`, skip it.
 
-   **Skip meta/housekeeping skills:** Do NOT redispatch `self-improve` (already running), `heartbeat`, `memory-flush`, `reflect`, `self-review`, or `cost-report`. These either run themselves or are low-priority housekeeping. Only redispatch content, monitoring, and reporting skills.
+   **Skip meta/housekeeping skills:** Do NOT redispatch `self-improve` (already running), `memory-flush`, `reflect`, `self-review`, or `cost-report`. These either run themselves or are low-priority housekeeping. **DO redispatch `heartbeat`** — it is the primary health monitor, not housekeeping, and if the cron scheduler is broken it cannot restart itself. Without this, self-improve and heartbeat mutually exclude each other from auto-redispatch, creating a deadlock where neither monitoring skill can restart the other (observed: heartbeat stale 377h during Dec 2026 scheduler outage while self-improve's exclusion list prevented its restart).
 
    For each eligible stale skill that passes the dedup check:
    ```bash

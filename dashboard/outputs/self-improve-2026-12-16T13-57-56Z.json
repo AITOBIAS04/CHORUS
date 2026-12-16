@@ -1,0 +1,253 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement — 2026-12-16",
+        "description": "Fixed mutual exclusion deadlock between monitoring skills"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "problem_section",
+        "sep2",
+        "changes_section",
+        "sep3",
+        "impact_section",
+        "sep4",
+        "prs_section"
+      ]
+    },
+    "summary": {
+      "type": "Heading",
+      "props": {
+        "text": "Broke mutual exclusion deadlock between heartbeat and self-improve",
+        "level": "h2"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "problem_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "problem_heading",
+        "problem_desc",
+        "problem_context",
+        "stats_grid"
+      ]
+    },
+    "problem_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "The Problem",
+        "level": "h3"
+      }
+    },
+    "problem_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Both monitoring skills excluded each other from auto-redispatch. During scheduler outages, neither could restart the other — requiring manual intervention every time."
+      }
+    },
+    "problem_context": {
+      "type": "Text",
+      "props": {
+        "text": "PR #102 (auto-redispatch, merged today) excluded heartbeat from restart, and heartbeat excluded self-improve. The two skills designed to keep the system alive couldn't help each other."
+      }
+    },
+    "stats_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_skills",
+        "stat_max",
+        "stat_heartbeat",
+        "stat_selfimprove"
+      ]
+    },
+    "stat_skills": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills stale",
+        "value": "12"
+      }
+    },
+    "stat_max": {
+      "type": "Stat",
+      "props": {
+        "label": "Max staleness",
+        "value": "434h"
+      }
+    },
+    "stat_heartbeat": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat down",
+        "value": "377h"
+      }
+    },
+    "stat_selfimprove": {
+      "type": "Stat",
+      "props": {
+        "label": "Self-improve down",
+        "value": "192h"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "changes_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "changes_heading",
+        "change_1_stack",
+        "change_2_stack"
+      ]
+    },
+    "changes_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h3"
+      }
+    },
+    "change_1_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "change_1_file",
+        "change_1_detail"
+      ]
+    },
+    "change_1_file": {
+      "type": "Badge",
+      "props": {
+        "text": "skills/self-improve/SKILL.md",
+        "variant": "outline"
+      }
+    },
+    "change_1_detail": {
+      "type": "Text",
+      "props": {
+        "text": "Removed heartbeat from Step 0.75 exclusion list — it's the primary health monitor, not housekeeping"
+      }
+    },
+    "change_2_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "change_2_file",
+        "change_2_detail"
+      ]
+    },
+    "change_2_file": {
+      "type": "Badge",
+      "props": {
+        "text": "skills/heartbeat/SKILL.md",
+        "variant": "outline"
+      }
+    },
+    "change_2_detail": {
+      "type": "Text",
+      "props": {
+        "text": "Removed self-improve from auto-trigger exclusion list — it's the secondary monitor and the only skill that can propose fixes"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "impact_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "impact_heading",
+        "impact_text",
+        "impact_note"
+      ]
+    },
+    "impact_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "impact_text": {
+      "type": "Text",
+      "props": {
+        "text": "Once actions:write permissions are available, heartbeat and self-improve can restart each other during scheduler failures, eliminating the deadlock that required manual intervention."
+      }
+    },
+    "impact_note": {
+      "type": "Text",
+      "props": {
+        "text": "Also merged: PR #102 (auto-redispatch for self-improve dispatch-gap check)",
+        "variant": "caption"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "prs_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr_heading",
+        "pr_103"
+      ]
+    },
+    "pr_heading": {
+      "type": "Text",
+      "props": {
+        "text": "Pull Requests",
+        "variant": "lead"
+      }
+    },
+    "pr_103": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #103",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/103",
+        "source": "GitHub"
+      }
+    }
+  }
+}
