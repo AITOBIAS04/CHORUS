@@ -1857,3 +1857,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-11,token-report,claude-sonnet-4-6,18,10895,614298,42490
 2026-12-12,repo-actions,claude-sonnet-4-6,14,15391,592622,55120
 2026-12-15,token-report,claude-sonnet-4-6,12,10847,492309,44271
+2026-12-17,push-recap,claude-opus-4-6,13,4140,450501,28077
