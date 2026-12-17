@@ -1,0 +1,137 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "⚠️ Heartbeat",
+        "description": "2026-12-17 — 5 skills overdue"
+      },
+      "children": [
+        "alert-dispatch",
+        "text-conditions",
+        "separator-1",
+        "heading-missing",
+        "table-skills",
+        "text-action",
+        "separator-2",
+        "heading-pr",
+        "stat-pr",
+        "separator-3",
+        "heading-health",
+        "text-health"
+      ]
+    },
+    "alert-dispatch": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Dispatch Unavailable",
+        "message": "Actions write scope required. 5 skills cannot be automatically dispatched."
+      }
+    },
+    "text-conditions": {
+      "type": "Text",
+      "props": {
+        "text": "All missing skills are >2h past scheduled time, none currently running",
+        "variant": "caption"
+      }
+    },
+    "separator-1": {
+      "type": "Separator"
+    },
+    "heading-missing": {
+      "type": "Heading",
+      "props": {
+        "text": "Missing Skills",
+        "level": "h3"
+      }
+    },
+    "table-skills": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Last Ran",
+          "Gap",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "token-report",
+            "Dec 15",
+            "2d gap",
+            "also missed Dec 16"
+          ],
+          [
+            "fetch-tweets",
+            "Dec 15",
+            "2d gap",
+            "also missed Dec 16"
+          ],
+          [
+            "repo-pulse",
+            "Dec 9",
+            "8d gap",
+            "missed 8 consecutive days"
+          ],
+          [
+            "feature",
+            "Dec 9",
+            "8d gap",
+            "missed 8 consecutive days"
+          ],
+          [
+            "repo-article",
+            "Dec 5",
+            "12d gap",
+            "missed every Thu/Sun/Tue/Sat since"
+          ]
+        ]
+      }
+    },
+    "text-action": {
+      "type": "Text",
+      "props": {
+        "text": "Manual re-run needed for all 5. Dispatch requires actions: write scope.",
+        "variant": "muted"
+      }
+    },
+    "separator-2": {
+      "type": "Separator"
+    },
+    "heading-pr": {
+      "type": "Heading",
+      "props": {
+        "text": "PR Status",
+        "level": "h3"
+      }
+    },
+    "stat-pr": {
+      "type": "Stat",
+      "props": {
+        "label": "PR #103 (improve: break mutual exclusion deadlock)",
+        "value": "29h",
+        "delta": "below 72h threshold ✓"
+      }
+    },
+    "separator-3": {
+      "type": "Separator"
+    },
+    "heading-health": {
+      "type": "Heading",
+      "props": {
+        "text": "System Health",
+        "level": "h3"
+      }
+    },
+    "text-health": {
+      "type": "Text",
+      "props": {
+        "text": "All consecutive_failures = 0, no open issues.",
+        "variant": "body"
+      }
+    }
+  }
+}
