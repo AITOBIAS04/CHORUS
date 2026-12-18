@@ -1,0 +1,143 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas — 2026-12-18",
+        "description": "Generated from analysis of aaronjmars/MiroShark — these are ideas that could be autonomously built by the feature skill tomorrow."
+      },
+      "children": [
+        "separator_1",
+        "action_1_stack",
+        "separator_2",
+        "action_2_stack"
+      ]
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "action_1_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action_1_heading",
+        "action_1_badges",
+        "action_1_description"
+      ]
+    },
+    "action_1_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Continuous CodeQL / GitHub Code Scanning Workflow",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action_1_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_security",
+        "badge_small"
+      ]
+    },
+    "badge_security": {
+      "type": "Badge",
+      "props": {
+        "text": "Security",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "badge_small": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "action_1_description": {
+      "type": "Text",
+      "props": {
+        "text": "Build on this week's one-time #384 fixes with a persistent .github/workflows/codeql.yml that catches path injection, SSRF, and XSS regressions on every PR.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "action_2_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action_2_heading",
+        "action_2_badges",
+        "action_2_description"
+      ]
+    },
+    "action_2_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Topic History Timeline Endpoint",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "action_2_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_feature",
+        "badge_medium"
+      ]
+    },
+    "badge_feature": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "badge_medium": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "action_2_description": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/topics/:slug/history links all published simulations by normalized topic — turning MiroShark from a one-shot tool into a longitudinal consensus tracker with a Previous",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
