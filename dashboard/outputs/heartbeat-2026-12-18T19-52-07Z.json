@@ -1,0 +1,188 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat 2026-12-18"
+      },
+      "children": [
+        "alert-missed-run",
+        "sep-1",
+        "run-details",
+        "sep-2",
+        "alert-dispatch",
+        "sep-3",
+        "overdue-section",
+        "sep-4",
+        "pr-section"
+      ]
+    },
+    "alert-missed-run": {
+      "type": "Alert",
+      "props": {
+        "title": "Missed Scheduled Run",
+        "message": "self-improve missed today's scheduled run (13:00 UTC, day 18 — */2 schedule)",
+        "type": "warning"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "run-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-last-run",
+        "text-schedule"
+      ]
+    },
+    "text-last-run": {
+      "type": "Text",
+      "props": {
+        "text": "Last ran: Dec 16",
+        "variant": "body"
+      }
+    },
+    "text-schedule": {
+      "type": "Text",
+      "props": {
+        "text": "Schedule: */2 (every 2 days)",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "alert-dispatch": {
+      "type": "Alert",
+      "props": {
+        "title": "Dispatch Unavailable",
+        "message": "actions: read only — manual re-run needed",
+        "type": "error"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "overdue-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-overdue",
+        "badges-overdue",
+        "text-overdue-reported"
+      ]
+    },
+    "heading-overdue": {
+      "type": "Heading",
+      "props": {
+        "text": "Overdue Skills",
+        "level": "h3"
+      }
+    },
+    "badges-overdue": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-token-report",
+        "badge-fetch-tweets",
+        "badge-repo-pulse",
+        "badge-feature",
+        "badge-repo-article"
+      ]
+    },
+    "badge-token-report": {
+      "type": "Badge",
+      "props": {
+        "text": "token-report",
+        "variant": "destructive"
+      }
+    },
+    "badge-fetch-tweets": {
+      "type": "Badge",
+      "props": {
+        "text": "fetch-tweets",
+        "variant": "destructive"
+      }
+    },
+    "badge-repo-pulse": {
+      "type": "Badge",
+      "props": {
+        "text": "repo-pulse",
+        "variant": "destructive"
+      }
+    },
+    "badge-feature": {
+      "type": "Badge",
+      "props": {
+        "text": "feature",
+        "variant": "destructive"
+      }
+    },
+    "badge-repo-article": {
+      "type": "Badge",
+      "props": {
+        "text": "repo-article",
+        "variant": "destructive"
+      }
+    },
+    "text-overdue-reported": {
+      "type": "Text",
+      "props": {
+        "text": "Reported yesterday",
+        "variant": "caption"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "pr-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-pr",
+        "stat-pr-time",
+        "text-pr-threshold"
+      ]
+    },
+    "heading-pr": {
+      "type": "Heading",
+      "props": {
+        "text": "PR Status",
+        "level": "h3"
+      }
+    },
+    "stat-pr-time": {
+      "type": "Stat",
+      "props": {
+        "label": "PR #103",
+        "value": "53h"
+      }
+    },
+    "text-pr-threshold": {
+      "type": "Text",
+      "props": {
+        "text": "Below 72h auto-merge threshold",
+        "variant": "caption"
+      }
+    }
+  }
+}
