@@ -1,10 +1,10 @@
-$MIROSHARK Daily — 2026-12-15
+$MIROSHARK Daily — 2026-12-19
 
-Price: $0.000000636 (−5.27% 24h)
-Liquidity: $43K active / $2.45M total | 24h Vol: $544.73
-Buys/Sells: 1/1
-7d: −2.1% | 30d: −47.9%
+Price: $0.0000007651 (+16.55% 24h)
+Liquidity: $52.9K active / $2.46M total | 24h Vol: $4,540
+Buys/Sells: 24/6
+7d: +11.76% | FDV: $76,515 (sub-$100K day 29)
 
-Price has drifted 30% below the Nov ATL, now establishing a new lower range. FDV at $63.6K — +57% needed to reclaim $100K before 2027, with 16 days left and single-trade volume. 161-day social silence continues.
+3-day recovery off Dec 16 low ($0.000000572) — up 33.8%. Buy clusters this morning suggest continued accumulation. $100K FDV hyperstition: needs +30.7% in 12 days.
 
 Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
