@@ -1,0 +1,227 @@
+{
+  "root": "card-recap",
+  "state": {},
+  "elements": {
+    "card-recap": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-20"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "subtitle",
+        "sep1",
+        "section1",
+        "sep2",
+        "section2",
+        "sep3",
+        "section3",
+        "sep4",
+        "heading-changes",
+        "stack-changes",
+        "sep5",
+        "heading-stats",
+        "grid-stats",
+        "sep6",
+        "storylink"
+      ]
+    },
+    "subtitle": {
+      "type": "Text",
+      "props": {
+        "text": "aeonfun/aeon — 3 substantive commits by 3 authors",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h1",
+        "t1"
+      ]
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "twitterapi.io Shutdown Response",
+        "level": "h2"
+      }
+    },
+    "t1": {
+      "type": "Text",
+      "props": {
+        "text": "The API returned HTTP 410 on Dec 19 and every X-reading skill was dead. PR #1497 rewired all five — fetch-tweets, mention-radar, reply-maker, shiplog, write-tweet — to xAI Grok x_search as the sole X data source. The idle pre-check script and its 342-line test suite were deleted. Net result: −871 lines, XAI_API_KEY now mandatory for any X functionality."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h2",
+        "t2"
+      ]
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "Community Ecosystem — Keldrin Pack",
+        "level": "h2"
+      }
+    },
+    "t2": {
+      "type": "Text",
+      "props": {
+        "text": "New community skill pack from danbuildss adds tokenized stock monitoring on Base chain. Five skills covering asset checks, dividends with SEC filings, NAV staleness, DEX-NAV gaps, and new listings. Free, keyless, read-only."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h3",
+        "t3"
+      ]
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "Security Tooling — Egress Baselines",
+        "level": "h2"
+      }
+    },
+    "t3": {
+      "type": "Text",
+      "props": {
+        "text": "verify-secret-egress.py gains a reviewed-baseline ratchet. Pack authors record accepted findings in .egress-baseline.json; only new lines break --strict. Keys on SHA-256 of full source line so edits void the waiver but code reordering stays valid."
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes:",
+        "level": "h3"
+      }
+    },
+    "stack-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "change1",
+        "change2",
+        "change3"
+      ]
+    },
+    "change1": {
+      "type": "Text",
+      "props": {
+        "text": "5 X skills migrated from twitterapi.io to Grok x_search (XAI_API_KEY required)"
+      }
+    },
+    "change2": {
+      "type": "Text",
+      "props": {
+        "text": "scripts/fetch_tweets_idle.py + tests deleted (−687 lines)"
+      }
+    },
+    "change3": {
+      "type": "Text",
+      "props": {
+        "text": ".egress-baseline.json support in verify-secret-egress.py (+174 lines, 94 test lines)"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-stats": {
+      "type": "Heading",
+      "props": {
+        "text": "Stats",
+        "level": "h3"
+      }
+    },
+    "grid-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat1",
+        "stat2",
+        "stat3"
+      ]
+    },
+    "stat1": {
+      "type": "Stat",
+      "props": {
+        "label": "Files changed",
+        "value": "22"
+      }
+    },
+    "stat2": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines added",
+        "value": "+483"
+      }
+    },
+    "stat3": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines removed",
+        "value": "−993"
+      }
+    },
+    "sep6": {
+      "type": "Separator",
+      "props": {}
+    },
+    "storylink": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-20.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
