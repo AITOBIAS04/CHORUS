@@ -128,3 +128,9 @@
 ## Archived 2026-11-29
 
 - heartbeat missing-skill check had no day-of-month step filter — skills scheduled on `*/2` days (self-improve, repo-actions) were false-positived as missing on non-step days; fixed with DOM % N check and bash snippet (self-improve PR #65, 2026-10-02)
+
+## Archived 2026-12-20
+
+- fetch-tweets log entries during prolonged silence (~13+ consecutive empty runs) listed every dedup URL individually (~15-20 lines/day of unchanged stale URLs); query backoff already reduced API waste but log verbosity wasn't addressed; fixed with compact log format instruction: count-based summaries when consecutive_empty >= 7, full URL logging preserved when tweets are found (self-improve PR #67, 2026-10-06)
+- self-improve Step 0.5 UNKNOWN handler skipped PRs indefinitely — PRs with perpetually UNKNOWN mergeStateStatus (observed: PR #68, 48h+) could never be auto-merged or closed; fixed with age-based fallback: under 72h skip (give GitHub time), over 72h attempt merge anyway (gh pr merge fails safely on conflicts, then falls through to close-if-stale) (self-improve PR #69, 2026-10-10)
+- fetch-tweets silence escalation relied on LLM mental modular arithmetic — at consecutive_empty=21 the LLM incorrectly assessed "21 is not a multiple of 7", missing the 3-week escalation notification; same error class as PR #58 (LLM date math); fixed with explicit bash modulo check `$((CONSEC % 7))` (self-improve PR #71, 2026-10-12)

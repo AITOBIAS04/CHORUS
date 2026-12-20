@@ -1,0 +1,87 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Memory Flush",
+        "description": "Hyperstition Resolved — 2026-12-20"
+      },
+      "children": [
+        "question",
+        "sep1",
+        "result_stack"
+      ]
+    },
+    "question": {
+      "type": "Text",
+      "props": {
+        "text": "Will MiroShark recover from its first missed prediction and reach 1,500 GitHub stars by December 7, 2026?",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "result_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "result_heading",
+        "result_detail",
+        "stats_grid",
+        "context"
+      ]
+    },
+    "result_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Result: CLEARED ✓",
+        "level": "h3"
+      }
+    },
+    "result_detail": {
+      "type": "Text",
+      "props": {
+        "text": "1,500 stars reached on December 4 — 3 days ahead of the December 7 deadline."
+      }
+    },
+    "stats_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_current",
+        "stat_target"
+      ]
+    },
+    "stat_current": {
+      "type": "Stat",
+      "props": {
+        "label": "Current Stars",
+        "value": "1,506"
+      }
+    },
+    "stat_target": {
+      "type": "Stat",
+      "props": {
+        "label": "Target",
+        "value": "1,500"
+      }
+    },
+    "context": {
+      "type": "Text",
+      "props": {
+        "text": "First prediction outcome after the Nov 30 external PR deadline was missed.",
+        "variant": "caption"
+      }
+    }
+  }
+}
