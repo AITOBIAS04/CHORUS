@@ -1,0 +1,139 @@
+{
+  "root": "card-heartbeat",
+  "state": {},
+  "elements": {
+    "card-heartbeat": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat 2026-12-20"
+      },
+      "children": [
+        "alert-pr",
+        "sep1",
+        "heading-missing",
+        "skills-table",
+        "sep2",
+        "summary-stack"
+      ]
+    },
+    "alert-pr": {
+      "type": "Alert",
+      "props": {
+        "title": "PR #103 Stalled",
+        "message": "PR #103 stalled (101h) — 'improve: break mutual exclusion deadlock between monitoring skills' — above the 72h auto-merge window; self-improve hasn't run since Dec 16.",
+        "type": "error"
+      }
+    },
+    "sep1": {
+      "type": "Separator"
+    },
+    "heading-missing": {
+      "type": "Heading",
+      "props": {
+        "text": "Missing skills (dispatch blocked — actions: read only)",
+        "level": "h2"
+      }
+    },
+    "skills-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Schedule",
+          "Status",
+          "Last Run"
+        ],
+        "rows": [
+          [
+            "skill-leaderboard",
+            "Sunday 17:00 UTC",
+            "2h overdue",
+            "Nov 29 (21d)"
+          ],
+          [
+            "self-improve",
+            "*/2 day 20",
+            "6h overdue",
+            "Dec 16 (4d)"
+          ],
+          [
+            "repo-pulse",
+            "daily 10:00 UTC",
+            "9h overdue",
+            "Dec 9 (11d)"
+          ],
+          [
+            "feature",
+            "daily 11:00 UTC",
+            "8h overdue",
+            "Dec 9 (11d)"
+          ],
+          [
+            "repo-article",
+            "Sun 16:00 UTC",
+            "3h overdue",
+            "Dec 5 (15d)"
+          ],
+          [
+            "project-lens",
+            "Fri 16:00 UTC",
+            "scheduled yesterday",
+            "Dec 4 (16d)"
+          ],
+          [
+            "hyperstitions-ideas",
+            "Sat 10:00 UTC",
+            "scheduled yesterday",
+            "Nov 28 (22d)"
+          ],
+          [
+            "token-report",
+            "daily 06:00 UTC",
+            "13h overdue, skipped today",
+            "Dec 19"
+          ],
+          [
+            "fetch-tweets",
+            "daily 06:30 UTC",
+            "13h overdue, skipped today",
+            "Dec 19"
+          ],
+          [
+            "heartbeat",
+            "daily",
+            "missed Dec 19",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator"
+    },
+    "summary-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-status",
+        "text-memflush"
+      ]
+    },
+    "text-status": {
+      "type": "Text",
+      "props": {
+        "text": "No systemic failures. No open issues.",
+        "variant": "body"
+      }
+    },
+    "text-memflush": {
+      "type": "Text",
+      "props": {
+        "text": "memory-flush running now.",
+        "variant": "muted"
+      }
+    }
+  }
+}
