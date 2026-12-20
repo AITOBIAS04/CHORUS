@@ -1,0 +1,424 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas — 2026-12-20"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-info",
+        "sep-1",
+        "actions-container",
+        "sep-2",
+        "details"
+      ]
+    },
+    "header-info": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-generated",
+        "metrics-stack",
+        "context-stack"
+      ]
+    },
+    "text-generated": {
+      "type": "Text",
+      "props": {
+        "text": "Generated from analysis of aaronjmars/MiroShark",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "metrics-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,506"
+      },
+      "children": []
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      },
+      "children": []
+    },
+    "context-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-context-1",
+        "text-context-2",
+        "text-context-3"
+      ]
+    },
+    "text-context-1": {
+      "type": "Text",
+      "props": {
+        "text": "miroshark.app dead",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "text-context-2": {
+      "type": "Text",
+      "props": {
+        "text": "165-day silence",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "text-context-3": {
+      "type": "Text",
+      "props": {
+        "text": "Diel Cloud migrated to xAI Grok x_search today",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "actions-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-1",
+        "action-2",
+        "action-3",
+        "action-4",
+        "action-5"
+      ]
+    },
+    "action-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "act1-heading",
+        "act1-badges",
+        "act1-desc"
+      ]
+    },
+    "act1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Platform-to-Platform Influence Flow",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "act1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-feature",
+        "badge-medium-1"
+      ]
+    },
+    "badge-feature": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-medium-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "act1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Lead-lag cross-correlation across Twitter/Reddit/Polymarket rounds — which platform drove consensus first.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "act2-heading",
+        "act2-badges",
+        "act2-desc"
+      ]
+    },
+    "act2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Simulation Actual Cost Breakdown",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "act2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dx",
+        "badge-small-1"
+      ]
+    },
+    "badge-dx": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-small-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "act2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/simulation/:id/cost returns real token counts and estimated spend by round and phase, not just pre-run predictions.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "act3-heading",
+        "act3-badges",
+        "act3-desc"
+      ]
+    },
+    "act3-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Agent Faction Clustering",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "act3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-feature-3",
+        "badge-medium-3"
+      ]
+    },
+    "badge-feature-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-medium-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "act3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Groups agents into 3-5 belief factions by stance similarity and tracks faction race chart across rounds, with a polarization score.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "act4-heading",
+        "act4-badges",
+        "act4-desc"
+      ]
+    },
+    "act4-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "4. GitHub Pages Documentation Site",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "act4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-growth",
+        "badge-small-4"
+      ]
+    },
+    "badge-growth": {
+      "type": "Badge",
+      "props": {
+        "text": "Growth",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-small-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "act4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "One workflow file deploys docs/ to aeonfun.github.io/MiroShark — replaces the dead miroshark.app with a permanent indexed docs site.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "act5-heading",
+        "act5-badges",
+        "act5-desc"
+      ]
+    },
+    "act5-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "5. xAI Grok Social Context Seed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "act5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-integration",
+        "badge-medium-5"
+      ]
+    },
+    "badge-integration": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-medium-5": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "act5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Optional social_seed flag on POST /api/simulation/run injects real recent X posts (via xAI Grok x_search, same migration Diel Cloud just shipped) to ground agents in current social reality.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "details": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details: Repo Action Ideas",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-20.md",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
