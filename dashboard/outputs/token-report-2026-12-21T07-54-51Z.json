@@ -1,0 +1,107 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "MiroShark Daily — 2026-12-21"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "price-stat",
+        "liquidity-text",
+        "volume-stat",
+        "ratio-text",
+        "performance-stack",
+        "separator-1",
+        "summary-text",
+        "chart-link"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.000000806256",
+        "delta": "+6.0%",
+        "trend": "up"
+      }
+    },
+    "liquidity-text": {
+      "type": "Text",
+      "props": {
+        "text": "Liquidity: $54K active / $2.46M total"
+      }
+    },
+    "volume-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$5,601"
+      }
+    },
+    "ratio-text": {
+      "type": "Text",
+      "props": {
+        "text": "Buys/Sells: 27/12"
+      }
+    },
+    "performance-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-7d",
+        "stat-30d"
+      ]
+    },
+    "stat-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d",
+        "value": "+26.7%",
+        "trend": "up"
+      }
+    },
+    "stat-30d": {
+      "type": "Stat",
+      "props": {
+        "label": "30d",
+        "value": "-17.9%",
+        "trend": "down"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Recovery holds. Up +17.7% from Dec 12 ATL — fifth straight day of net buy pressure, all without a word from the founder. FDV $80,626 (sub-$100K day 31). 167-day silence.",
+        "variant": "body"
+      }
+    },
+    "chart-link": {
+      "type": "Link",
+      "props": {
+        "label": "View Chart on GeckoTerminal",
+        "href": "https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209"
+      }
+    }
+  }
+}
