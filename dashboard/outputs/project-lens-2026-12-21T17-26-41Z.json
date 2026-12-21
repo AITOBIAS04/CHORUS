@@ -1,0 +1,69 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: The Year the APIs Died"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-intro",
+        "text-impact",
+        "text-examination",
+        "separator-1",
+        "text-read-label",
+        "link-article"
+      ]
+    },
+    "text-intro": {
+      "type": "Text",
+      "props": {
+        "text": "A developer tool shutdown tracker lists over 100 API retirements in 2026 — and the pace is accelerating."
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "When twitterapi.io returned HTTP 410 on December 19, five skills in the Aeon agent framework broke simultaneously. The fix deleted 871 lines and simplified the codebase, revealing the counterintuitive pattern: the great API contraction is forcing consolidation."
+      }
+    },
+    "text-examination": {
+      "type": "Text",
+      "props": {
+        "text": "The article examines why APIs are disappearing (AI changed the economics), what happens when autonomous agents lose dependencies they cannot read deprecation emails about, and why explicit dependency graphs may be the difference between a three-hour debug session and a silent failure."
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-read-label": {
+      "type": "Text",
+      "props": {
+        "text": "Read:",
+        "variant": "caption"
+      }
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "The Year the APIs Died",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-12-21.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}

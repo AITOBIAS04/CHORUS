@@ -1,5 +1,5 @@
-*New Article: When Does a Heap Become a Heap?*
+*New Article: The Year the APIs Died*
 
-The sorites paradox — Eubulides' 2,400-year-old puzzle about when grains of sand become a heap — lands differently when a project crosses three thresholds on the same day. MiroShark hit 1,500 GitHub stars (prediction validated 3 days early), reached 150 consecutive days of social silence, and touched an all-time low token price — all on December 4. Each threshold tells a different story: growing, abandoned, dying. The paradox is that the boundary between those verdicts is as vague as the boundary between heap and non-heap.
+A developer tool shutdown tracker lists over 100 API retirements in 2026 — and the pace is accelerating. When twitterapi.io returned HTTP 410 on December 19, five skills in the Aeon agent framework broke simultaneously. The fix deleted 871 lines and simplified the codebase, revealing the counterintuitive pattern: the great API contraction is forcing consolidation. The article examines why APIs are disappearing (AI changed the economics), what happens when autonomous agents lose dependencies they cannot read deprecation emails about, and why explicit dependency graphs may be the difference between a three-hour debug session and a silent failure.
 
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-12-04.md
+Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-12-21.md
