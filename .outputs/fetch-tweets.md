@@ -1,12 +1,11 @@
-Log written. No tweets found and no escalation triggered (121 % 14 = 9).
-
 ## Summary
 
-- **Ran** `fetch-tweets` for query: `MIROSHARK crypto token on Base chain AND https://github.com/aaronjmars/MiroShark`
-- **Path B (WebSearch)** used — `XAI_API_KEY` not set
-- **Backoff active**: 120 consecutive empty runs prior → ran 1 query only
-- **Result**: `FETCH_TWEETS_EMPTY` — WebSearch returned only price aggregator and Telegram links, zero x.com posts for the last 7 days
-- **Consecutive empty runs**: 121 (up from 120)
-- **Escalation**: not triggered — 121 % 14 = 9, next escalation at run 126
-- **Files modified**: `memory/logs/2026-12-19.md` (created)
-- **No notification sent**
+- **Query:** `MIROSHARK crypto token on Base chain AND https://github.com/aaronjmars/MiroShark`
+- **Method:** WebSearch fallback (XAI_API_KEY not set)
+- **Backoff active:** 1 query only (121 consecutive empty runs → PREV_CONSEC ≥ 7)
+- **Result:** FETCH_TWEETS_EMPTY — WebSearch returned only price aggregator pages (Bybit, CoinGecko, BeinCrypto), zero x.com posts
+- **Consecutive empty runs:** 122
+- **Escalation check:** 122 % 14 = 10 → no notification (next escalation at run 126)
+- **Files modified:** `memory/logs/2026-12-21.md` (created)
+
+The 166-day social silence continues. No tweets or social mentions of $MIROSHARK surfaced in this run.
