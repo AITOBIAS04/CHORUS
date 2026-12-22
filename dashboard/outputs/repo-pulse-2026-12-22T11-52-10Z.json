@@ -1,0 +1,141 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-22"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-heading",
+        "repo1-stats",
+        "sep1",
+        "repo2-heading",
+        "repo2-stats",
+        "sep2",
+        "new-forks-heading",
+        "new-fork-link"
+      ]
+    },
+    "repo1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "aaronjmars/MiroShark",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "repo1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-stars",
+        "repo1-forks"
+      ]
+    },
+    "repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1508",
+        "delta": "+4",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "repo1-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308",
+        "delta": "+0",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "repo2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "aeonfun/aeon",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "repo2-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-stars",
+        "repo2-forks"
+      ]
+    },
+    "repo2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "808",
+        "delta": "+4",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "repo2-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "341",
+        "delta": "+1",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "new-forks-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "New Forks",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "new-fork-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "n00b-bot-rgb/diel-cloud",
+        "href": "https://github.com/n00b-bot-rgb/diel-cloud",
+        "source": "GitHub"
+      },
+      "children": []
+    }
+  }
+}
