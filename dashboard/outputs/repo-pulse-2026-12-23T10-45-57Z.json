@@ -1,0 +1,153 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-23"
+      },
+      "children": [
+        "stack-repos"
+      ]
+    },
+    "stack-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-section",
+        "separator1",
+        "repo2-section"
+      ]
+    },
+    "repo1-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-heading",
+        "repo1-stats",
+        "repo1-forks"
+      ]
+    },
+    "repo1-heading": {
+      "type": "Link",
+      "props": {
+        "label": "aaronjmars/MiroShark",
+        "href": "https://github.com/aaronjmars/MiroShark"
+      }
+    },
+    "repo1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars1",
+        "stat-forks1"
+      ]
+    },
+    "stat-stars1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,508",
+        "delta": "0",
+        "trend": "neutral"
+      }
+    },
+    "stat-forks1": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "309",
+        "delta": "+1",
+        "trend": "up"
+      }
+    },
+    "repo1-forks": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "forks-label",
+        "new-fork-link"
+      ]
+    },
+    "forks-label": {
+      "type": "Text",
+      "props": {
+        "text": "New forks:",
+        "variant": "muted"
+      }
+    },
+    "new-fork-link": {
+      "type": "Link",
+      "props": {
+        "label": "jamesrwatsonx-creator/MiroShark",
+        "href": "https://github.com/jamesrwatsonx-creator/MiroShark"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "repo2-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-heading",
+        "repo2-stats"
+      ]
+    },
+    "repo2-heading": {
+      "type": "Link",
+      "props": {
+        "label": "aeonfun/aeon",
+        "href": "https://github.com/aeonfun/aeon"
+      }
+    },
+    "repo2-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars2",
+        "stat-forks2"
+      ]
+    },
+    "stat-stars2": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "808",
+        "delta": "0",
+        "trend": "neutral"
+      }
+    },
+    "stat-forks2": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "341",
+        "delta": "0",
+        "trend": "neutral"
+      }
+    }
+  }
+}
