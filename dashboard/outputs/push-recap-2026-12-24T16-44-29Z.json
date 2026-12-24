@@ -1,0 +1,194 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-24",
+        "description": "aeonfun/aeon — 5 substantive commits by 2 authors"
+      },
+      "children": [
+        "section1",
+        "sep1",
+        "section2",
+        "sep2",
+        "section3",
+        "sep3",
+        "keychanges",
+        "sep4",
+        "stats",
+        "sep5",
+        "recap_link"
+      ]
+    },
+    "section1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section1_heading",
+        "section1_text"
+      ]
+    },
+    "section1_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Chain Runner YAML Overhaul",
+        "level": "h3"
+      }
+    },
+    "section1_text": {
+      "type": "Text",
+      "props": {
+        "text": "The chain-runner was silently dropping when:, consume:, and var: fields written on their own lines or in block-list form. Rewrote the step parser to use yq+jq instead of regex/awk, with upfront validation — invalid steps now stop the chain before anything dispatches. The config validator no longer counts consumed inputs as dispatch triggers.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section2_heading",
+        "section2_text"
+      ]
+    },
+    "section2_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Scheduler Hardening",
+        "level": "h3"
+      }
+    },
+    "section2_text": {
+      "type": "Text",
+      "props": {
+        "text": "Dispatch ordering was a flat two-bucket sort that misordered nested dependencies. Replaced with a topological drain loop that handles transitive deps, renamed skill keys, and cycle detection. Separately, the reactive condition evaluator was accepting partial matches of unsupported expressions — all three patterns are now fully anchored.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section3_heading",
+        "section3_text"
+      ]
+    },
+    "section3_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "secretcurl Timeout Fix",
+        "level": "h3"
+      }
+    },
+    "section3_text": {
+      "type": "Text",
+      "props": {
+        "text": "xAI search retries were outliving the Bash timeout. secretcurl now tracks elapsed time vs --max-time and skips retries that would blow the budget. Quick connect-timeouts still retry.",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "keychanges": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "keychanges_heading",
+        "keychange1",
+        "keychange2",
+        "keychange3",
+        "keychange4"
+      ]
+    },
+    "keychanges_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h3"
+      }
+    },
+    "keychange1": {
+      "type": "Text",
+      "props": {
+        "text": "• chain-runner.yml rewritten: awk/regex → yq+jq, loose settings normalized, invalid steps caught upfront",
+        "variant": "body"
+      }
+    },
+    "keychange2": {
+      "type": "Text",
+      "props": {
+        "text": "• scheduler.yml: topological dispatch ordering with cycle detection + renamed-key matching",
+        "variant": "body"
+      }
+    },
+    "keychange3": {
+      "type": "Text",
+      "props": {
+        "text": "• reactive_when.sh: anchored regexes reject partial matches and raw percentages",
+        "variant": "body"
+      }
+    },
+    "keychange4": {
+      "type": "Text",
+      "props": {
+        "text": "• secretcurl.sh: timeout-budget-aware retry logic prevents 450s wall",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats": {
+      "type": "Text",
+      "props": {
+        "text": "Stats: 16 files changed, +496/-109 lines",
+        "variant": "lead"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "recap_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-24.md"
+      }
+    }
+  }
+}
