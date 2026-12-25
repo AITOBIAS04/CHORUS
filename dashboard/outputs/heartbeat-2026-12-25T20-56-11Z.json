@@ -1,0 +1,160 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat — 2026-12-25"
+      },
+      "children": [
+        "warning-alert",
+        "sep1",
+        "skills-section",
+        "sep2",
+        "pr-section"
+      ]
+    },
+    "warning-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "⚠️ Dispatch Unavailable",
+        "message": "5 skills missed their scheduled windows — manual re-run needed (actions: read only)",
+        "type": "warning"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "skills-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "skills-heading",
+        "skills-table"
+      ]
+    },
+    "skills-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Missed Scheduled Runs",
+        "level": "h3"
+      }
+    },
+    "skills-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Last Ran",
+          "Days Overdue",
+          "Schedule"
+        ],
+        "rows": [
+          [
+            "token-report",
+            "Dec 21",
+            "4 days",
+            "daily @06:00"
+          ],
+          [
+            "fetch-tweets",
+            "Dec 21",
+            "4 days",
+            "daily @06:30"
+          ],
+          [
+            "feature",
+            "Dec 22",
+            "3 days",
+            "daily @11:00"
+          ],
+          [
+            "repo-pulse",
+            "Dec 23",
+            "2 days",
+            "daily @10:00"
+          ],
+          [
+            "repo-article",
+            "today (overdue)",
+            "5h overdue",
+            "Thu/Sat/Sun/Tue @16:00 UTC"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr-heading",
+        "pr-inner-stack"
+      ]
+    },
+    "pr-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stalled PR",
+        "level": "h3"
+      }
+    },
+    "pr-inner-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-stat",
+        "pr-title",
+        "pr-window",
+        "pr-schedule"
+      ]
+    },
+    "pr-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "PR #103 Stalled for",
+        "value": "222h (9+ days)",
+        "trend": "down"
+      }
+    },
+    "pr-title": {
+      "type": "Text",
+      "props": {
+        "text": "improve: break mutual exclusion deadlock between monitoring skills",
+        "variant": "body"
+      }
+    },
+    "pr-window": {
+      "type": "Text",
+      "props": {
+        "text": "Exceeds 72h auto-merge window",
+        "variant": "caption"
+      }
+    },
+    "pr-schedule": {
+      "type": "Text",
+      "props": {
+        "text": "self-improve not scheduled today (*/2, day 25)",
+        "variant": "muted"
+      }
+    }
+  }
+}
