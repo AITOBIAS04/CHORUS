@@ -1,17 +1,16 @@
-*Push Recap — 2026-12-24*
-aeonfun/aeon — 5 substantive commits by 2 authors
+*Push Recap — 2026-12-25*
+aeonfun/aeon — 6 substantive commits by 4 authors
 
-Chain Runner YAML Overhaul: The chain-runner was silently dropping when:, consume:, and var: fields written on their own lines or in block-list form. Rewrote the step parser to use yq+jq instead of regex/awk, with upfront validation — invalid steps now stop the chain before anything dispatches. The config validator no longer counts consumed inputs as dispatch triggers.
+Secret Egress Scanner Expansion: Four PRs from external contributor JUKI (jukitools) dramatically widened the scanner's coverage. It now detects exfiltration across Go, Rust, PowerShell, and Python http.client, plus non-HTTP channels — scp/rsync/sftp, git remotes with embedded secrets, cloud storage uploads (aws s3, gsutil, az, rclone), gh gist create, mail submission, and raw sockets (/dev/tcp, socat). DNS egress detection expanded to cover ping/traceroute/mtr.
 
-Scheduler Hardening: Dispatch ordering was a flat two-bucket sort that misordered nested dependencies. Replaced with a topological drain loop that handles transitive deps, renamed skill keys, and cycle detection. Separately, the reactive condition evaluator was accepting partial matches of unsupported expressions — all three patterns are now fully anchored.
+MCP Harness Parity: The MCP server now routes to all 11 harnesses — droid and qwen were missing from the routing table. A new parity test ensures the adapter manifest and MCP list stay in sync. Also fixed a jq scientific-notation portability issue in the Pi adapter test.
 
-secretcurl Timeout Fix: xAI search retries were outliving the Bash timeout. secretcurl now tracks elapsed time vs --max-time and skips retries that would blow the budget. Quick connect-timeouts still retry.
+Remotion 4.0.551: All Remotion packages bumped from 4.0.506 to 4.0.551 — the first release pinning the patched semver dependency.
 
 Key changes:
-- chain-runner.yml rewritten: awk/regex → yq+jq, loose settings normalized, invalid steps caught upfront
-- scheduler.yml: topological dispatch ordering with cycle detection + renamed-key matching
-- reactive_when.sh: anchored regexes reject partial matches and raw percentages
-- secretcurl.sh: timeout-budget-aware retry logic prevents 450s wall
+- scripts/verify-secret-egress.py gained a linear shell tokenizer for structured command parsing (scp, git, aws) alongside its regex engine — 7 language ecosystems now covered
+- apps/mcp-server/src/skill-executor.ts HARNESSES expanded to 11 with harness-parity.test.mjs enforcing the manifest match
+- 275 new test lines across the 4 egress PRs, each with performance regression guards (2-second bounds on pathological inputs)
 
-Stats: 16 files changed, +496/-109 lines
-Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-24.md
+Stats: 9 files changed, +1,297/-661 lines (719/638 lockfile)
+Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-25.md

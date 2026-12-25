@@ -1,0 +1,175 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-25",
+        "description": "aeonfun/aeon — 6 substantive commits by 4 authors"
+      },
+      "children": [
+        "section-1-title",
+        "separator-1",
+        "section-1-content",
+        "separator-2",
+        "section-2-title",
+        "section-2-content",
+        "separator-3",
+        "section-3-title",
+        "section-3-content",
+        "separator-4",
+        "key-changes-title",
+        "key-changes-stack",
+        "separator-5",
+        "stats-section",
+        "link-recap"
+      ]
+    },
+    "section-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Secret Egress Scanner Expansion",
+        "level": "h2"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-1-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section-1-para1",
+        "section-1-para2"
+      ]
+    },
+    "section-1-para1": {
+      "type": "Text",
+      "props": {
+        "text": "Four PRs from external contributor JUKI (jukitools) dramatically widened the scanner's coverage. It now detects exfiltration across Go, Rust, PowerShell, and Python http.client, plus non-HTTP channels — scp/rsync/sftp, git remotes with embedded secrets, cloud storage uploads (aws s3, gsutil, az, rclone), gh gist create, mail submission, and raw sockets (/dev/tcp, socat).",
+        "variant": "body"
+      }
+    },
+    "section-1-para2": {
+      "type": "Text",
+      "props": {
+        "text": "DNS egress detection expanded to cover ping/traceroute/mtr.",
+        "variant": "body"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "MCP Harness Parity",
+        "level": "h2"
+      }
+    },
+    "section-2-content": {
+      "type": "Text",
+      "props": {
+        "text": "The MCP server now routes to all 11 harnesses — droid and qwen were missing from the routing table. A new parity test ensures the adapter manifest and MCP list stay in sync. Also fixed a jq scientific-notation portability issue in the Pi adapter test.",
+        "variant": "body"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-3-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Remotion 4.0.551",
+        "level": "h2"
+      }
+    },
+    "section-3-content": {
+      "type": "Text",
+      "props": {
+        "text": "All Remotion packages bumped from 4.0.506 to 4.0.551 — the first release pinning the patched semver dependency.",
+        "variant": "body"
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "key-changes-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h3"
+      }
+    },
+    "key-changes-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "change-1",
+        "change-2",
+        "change-3"
+      ]
+    },
+    "change-1": {
+      "type": "Text",
+      "props": {
+        "text": "scripts/verify-secret-egress.py gained a linear shell tokenizer for structured command parsing (scp, git, aws) alongside its regex engine — 7 language ecosystems now covered",
+        "variant": "body"
+      }
+    },
+    "change-2": {
+      "type": "Text",
+      "props": {
+        "text": "apps/mcp-server/src/skill-executor.ts HARNESSES expanded to 11 with harness-parity.test.mjs enforcing the manifest match",
+        "variant": "body"
+      }
+    },
+    "change-3": {
+      "type": "Text",
+      "props": {
+        "text": "275 new test lines across the 4 egress PRs, each with performance regression guards (2-second bounds on pathological inputs)",
+        "variant": "body"
+      }
+    },
+    "separator-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-section": {
+      "type": "Text",
+      "props": {
+        "text": "Stats: 9 files changed, +1,297/-661 lines (719/638 lockfile)",
+        "variant": "muted"
+      }
+    },
+    "link-recap": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-25.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
