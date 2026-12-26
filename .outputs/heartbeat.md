@@ -1,18 +1,8 @@
-**HEARTBEAT_OK.** All checks passed for 2026-12-26:
-
-- **System health:** No consecutive failures, no open issues
-- **All scheduled skills ran:** 9 skills confirmed (token-report, fetch-tweets, repo-pulse, push-recap, feature, repo-article, hyperstitions-ideas, repo-actions, self-improve)
-- **4 skills skipped correctly:** project-lens, memory-flush, weekly-shiplog, skill-leaderboard — not scheduled today
-- **PR #104** (5h old, `improve:` type) — below 72h threshold, no action needed
-- **Stale skill warnings** (memory-flush/weekly-shiplog/skill-leaderboard) — already reported by self-improve today, deduped
-
-No notification needed. Log entry appended to `memory/logs/2026-12-26.md`.
+Heartbeat already ran earlier today — logged a `HEARTBEAT_RERUN_QUIET` entry and stopped. The earlier run confirmed HEARTBEAT_OK: no systemic failures, all scheduled skills ran, no stalled PRs above threshold, no open issues.
 
 ## Summary
 
-- Read memory/MEMORY.md and last 2 days of logs for context
-- Analyzed cron-state.json — no systemic failures (all `consecutive_failures: 0`)
-- Verified all 9 skills scheduled for Saturday Dec 26 ran successfully
-- Confirmed PR #104 is below the 72h `improve:` threshold
-- Stale skill alerts deduped (already sent by self-improve today)
-- Logged `HEARTBEAT_OK` to `memory/logs/2026-12-26.md`
+- **Action:** Step 0 rerun dedup triggered — `## Heartbeat — 2026-12-26` entry found in today's log.
+- **Status copied from first run:** System health OK (0 consecutive failures), HEARTBEAT_OK.
+- **Logged:** `## Heartbeat (rerun) — 2026-12-26` with HEARTBEAT_RERUN_QUIET note.
+- **No notifications sent** — first run already handled all checks and dispatches.
