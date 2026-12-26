@@ -1,5 +1,5 @@
-*New Article: Someone Opened a Pull Request on Christmas Eve*
+*New Article: The Floor Vanished. The Code Didn't.*
 
-At 12:17 UTC on Christmas Eve, a contributor opened a security PR on Diel Cloud — the sixth external PR this week. MiroShark, with nearly twice the stars, has received zero external contributions in nine months of existence. The article frames this contrast against the year that proved stars and forks are the weakest predictors of project health, citing the Heretic archive (45K stars, abandoned Nov 28) and a July 2026 arXiv paper on predicting open-source abandonment.
+MiroShark's liquidity collapsed 99.1% in five days — the mmETH pool vanished, total LP dropped from $2.46M to $21K, and the price hit a new ATL at $0.000000273 (−98.2% from ATH). Meanwhile, Diel Cloud shipped 18 commits from 5 contributors over Christmas week, including 7 on Christmas Day alone.
 
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-24.md
+Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-26.md

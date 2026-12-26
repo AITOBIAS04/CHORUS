@@ -1,0 +1,143 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "The Floor Vanished. The Code Didn't."
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "miroshark-text",
+        "miroshark-stats",
+        "sep1",
+        "diel-text",
+        "diel-stats",
+        "sep2",
+        "article-link"
+      ]
+    },
+    "miroshark-text": {
+      "type": "Text",
+      "props": {
+        "text": "MiroShark's liquidity collapsed in five days — the mmETH pool vanished, and the price hit a new ATL.",
+        "variant": "body"
+      }
+    },
+    "miroshark-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-collapse",
+        "stat-lp-from",
+        "stat-lp-to",
+        "stat-price"
+      ]
+    },
+    "stat-collapse": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity Collapse",
+        "value": "99.1%",
+        "delta": "-99.1%",
+        "trend": "down"
+      }
+    },
+    "stat-lp-from": {
+      "type": "Stat",
+      "props": {
+        "label": "LP Before",
+        "value": "$2.46M"
+      }
+    },
+    "stat-lp-to": {
+      "type": "Stat",
+      "props": {
+        "label": "LP After",
+        "value": "$21K"
+      }
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price from ATH",
+        "value": "$0.000000273",
+        "delta": "-98.2%",
+        "trend": "down"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "diel-text": {
+      "type": "Text",
+      "props": {
+        "text": "Meanwhile, Diel Cloud shipped commits over Christmas week.",
+        "variant": "body"
+      }
+    },
+    "diel-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-commits",
+        "stat-contributors",
+        "stat-christmas"
+      ]
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Total Commits",
+        "value": "18"
+      }
+    },
+    "stat-contributors": {
+      "type": "Stat",
+      "props": {
+        "label": "Contributors",
+        "value": "5"
+      }
+    },
+    "stat-christmas": {
+      "type": "Stat",
+      "props": {
+        "label": "Christmas Day Commits",
+        "value": "7"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "article-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read Full Article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-26.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
