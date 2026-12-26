@@ -1,10 +1,18 @@
-⚠️ Heartbeat — 2026-12-25
+**HEARTBEAT_OK.** All checks passed for 2026-12-26:
 
-5 skills missed their scheduled windows (dispatch unavailable — actions: read only; manual re-run needed):
-• token-report — last ran Dec 21 (4 days overdue, daily @06:00)
-• fetch-tweets — last ran Dec 21 (4 days overdue, daily @06:30)
-• feature — last ran Dec 22 (3 days overdue, daily @11:00)
-• repo-pulse — last ran Dec 23 (2 days overdue, daily @10:00)
-• repo-article — scheduled today @16:00 UTC, 5h overdue (Thu/Sat/Sun/Tue)
+- **System health:** No consecutive failures, no open issues
+- **All scheduled skills ran:** 9 skills confirmed (token-report, fetch-tweets, repo-pulse, push-recap, feature, repo-article, hyperstitions-ideas, repo-actions, self-improve)
+- **4 skills skipped correctly:** project-lens, memory-flush, weekly-shiplog, skill-leaderboard — not scheduled today
+- **PR #104** (5h old, `improve:` type) — below 72h threshold, no action needed
+- **Stale skill warnings** (memory-flush/weekly-shiplog/skill-leaderboard) — already reported by self-improve today, deduped
 
-🔁 PR #103 stalled 222h (9+ days): 'improve: break mutual exclusion deadlock between monitoring skills' — exceeds 72h auto-merge window; self-improve not scheduled today (*/2, day 25)
+No notification needed. Log entry appended to `memory/logs/2026-12-26.md`.
+
+## Summary
+
+- Read memory/MEMORY.md and last 2 days of logs for context
+- Analyzed cron-state.json — no systemic failures (all `consecutive_failures: 0`)
+- Verified all 9 skills scheduled for Saturday Dec 26 ran successfully
+- Confirmed PR #104 is below the 72h `improve:` threshold
+- Stale skill alerts deduped (already sent by self-improve today)
+- Logged `HEARTBEAT_OK` to `memory/logs/2026-12-26.md`
