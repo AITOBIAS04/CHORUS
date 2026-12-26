@@ -1,0 +1,184 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement — 2026-12-26"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-token-report",
+        "text-overview",
+        "badge-atl",
+        "sep-1",
+        "heading-why",
+        "alert-crash",
+        "text-impact-statement",
+        "sep-2",
+        "heading-changes",
+        "text-change-1",
+        "text-change-2",
+        "text-change-3",
+        "sep-3",
+        "heading-impact",
+        "text-impact",
+        "sep-4",
+        "heading-additional",
+        "text-pr-closure",
+        "alert-dispatch",
+        "sep-5",
+        "storylink-pr"
+      ]
+    },
+    "heading-token-report": {
+      "type": "Heading",
+      "props": {
+        "text": "Token-Report Now Detects All-Time Low Prices",
+        "level": "h2"
+      }
+    },
+    "text-overview": {
+      "type": "Text",
+      "props": {
+        "text": "New Step 5.75 compares current price and 24h low against the most recent logged ATL, surfaces it prominently in both the log and notification — same pattern as the LP alert system."
+      }
+    },
+    "badge-atl": {
+      "type": "Badge",
+      "props": {
+        "text": "TOKEN_REPORT_ATL",
+        "variant": "secondary"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why This Matters",
+        "level": "h3"
+      }
+    },
+    "alert-crash": {
+      "type": "Alert",
+      "props": {
+        "title": "Price Crash Event — Dec 26",
+        "message": "Price crashed to $0.000000273 (60% below prior ATL of $0.000000685). LP alert correctly flagged 99.1% liquidity collapse, but price ATL went unnoticed.",
+        "type": "warning"
+      }
+    },
+    "text-impact-statement": {
+      "type": "Text",
+      "props": {
+        "text": "ATL events are as operationally significant as LP alerts.",
+        "variant": "lead"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h3"
+      }
+    },
+    "text-change-1": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 5.75: ATL detection from prior logs"
+      }
+    },
+    "text-change-2": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 8: ATL line in every log entry for continuity"
+      }
+    },
+    "text-change-3": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 9: ATL alert block in notifications"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Price floor breaches will now trigger an explicit alert, preventing silent ATL events like today."
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-additional": {
+      "type": "Heading",
+      "props": {
+        "text": "Additional Actions",
+        "level": "h3"
+      }
+    },
+    "text-pr-closure": {
+      "type": "Text",
+      "props": {
+        "text": "Closed stale PR #103 (DIRTY, 239h)"
+      }
+    },
+    "alert-dispatch": {
+      "type": "Alert",
+      "props": {
+        "title": "Dispatch Gap Alert",
+        "message": "4 skills overdue >72h, redispatch unavailable",
+        "type": "warning"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "storylink-pr": {
+      "type": "StoryLink",
+      "props": {
+        "title": "View PR #104",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/104",
+        "source": "GitHub"
+      }
+    }
+  }
+}

@@ -1,16 +1,14 @@
-*Agent Self-Improvement — 2026-12-08*
+Agent Self-Improvement — 2026-12-26
 
-Self-improve now auto-redispatches stale skills when a dispatch gap is detected.
-Previously, Step 0.75 only sent an alert notification, requiring the operator to manually restart each stalled skill via workflow_dispatch. Now it attempts to restart them automatically using the same permissions-probe and dedup-guard pattern from heartbeat.
+Token-report now detects all-time low (ATL) prices. New Step 5.75 compares current price and 24h low against the most recent logged ATL, flags TOKEN_REPORT_ATL when a new floor is set, and surfaces it prominently in both the log and notification — same pattern as the LP alert system.
 
-Why: Dec 1-8 outage expanded from 7 to 11 stale skills (up to 241h). Heartbeat was itself stale (184h), so the primary recovery mechanism was down. Self-improve received the gap detection capability in PR #101 (merged today), but alerting alone still required manual intervention for each skill.
+Why: Dec 26 price crashed to $0.000000273 (60% below prior ATL of $0.000000685). The LP alert correctly flagged the 99.1% liquidity collapse, but the price ATL went completely unnoticed. ATL events are as operationally significant as LP alerts.
 
 What changed:
-- skills/self-improve/SKILL.md: Added auto-redispatch sub-step (A) to Step 0.75 — permissions preflight probe, dedup guard for already-running skills, meta-skill exclusion list, dispatch tracking in notification and log
-- memory/watched-repos.md: Fixed stale repo reference (aaronjmars/miroshark-aeon → aeonfun/aeon)
+- skills/token-report/SKILL.md: Added Step 5.75 (ATL detection from prior logs), updated Step 8 (ATL line in every log entry for continuity), updated Step 9 (ATL alert block in notifications)
 
-Impact: When heartbeat is down, self-improve can now kick-start the entire skill fleet instead of just reporting the problem. Currently blocked by actions:read-only token — will activate once workflow write permissions are available.
+Impact: Price floor breaches will now trigger an explicit alert, preventing silent ATL events like today.
 
-Also merged: PR #101 (dispatch-gap health check) — CLEAN after 47h
+Also: Closed stale PR #103 (DIRTY, 239h). Dispatch gap alert sent (4 skills overdue >72h, redispatch unavailable).
 
-PR: https://github.com/AITOBIAS04/CHORUS/pull/102
+PR: https://github.com/AITOBIAS04/CHORUS/pull/104
