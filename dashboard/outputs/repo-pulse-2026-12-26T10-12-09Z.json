@@ -1,0 +1,118 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-26"
+      },
+      "children": [
+        "stack-repos"
+      ]
+    },
+    "stack-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-section",
+        "repo2-section"
+      ]
+    },
+    "repo1-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-title",
+        "repo1-stats"
+      ]
+    },
+    "repo1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "aaronjmars/MiroShark",
+        "level": "h3"
+      }
+    },
+    "repo1-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-stars1",
+        "stat-forks1"
+      ]
+    },
+    "stat-stars1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1511",
+        "delta": "+3",
+        "trend": "up"
+      }
+    },
+    "stat-forks1": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308",
+        "delta": "-1 deleted",
+        "trend": "down"
+      }
+    },
+    "repo2-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-title",
+        "repo2-stats"
+      ]
+    },
+    "repo2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "aeonfun/diel-cloud",
+        "level": "h3"
+      }
+    },
+    "repo2-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-stars2",
+        "stat-forks2"
+      ]
+    },
+    "stat-stars2": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "807",
+        "delta": "-1",
+        "trend": "down"
+      }
+    },
+    "stat-forks2": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "341"
+      }
+    }
+  }
+}

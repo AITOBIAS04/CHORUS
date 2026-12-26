@@ -1,12 +1,9 @@
-*Repo Pulse — 2026-12-23*
+*Repo Pulse — 2026-12-26*
 
 [aaronjmars/MiroShark]
-Stars: 1,508 total (0 net)
-Forks: 309 total (+1 new)
+Stars: 1511 total (+3 net)
+Forks: 308 total (−1 deleted)
 
-New forks:
-github.com/jamesrwatsonx-creator/MiroShark
-
-[aeonfun/aeon]
-Stars: 808 total (0 net)
-Forks: 341 total (no change)
+[aeonfun/diel-cloud]
+Stars: 807 total (−1 net ⚠️)
+Forks: 341 total
