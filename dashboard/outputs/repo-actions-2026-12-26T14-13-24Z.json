@@ -1,0 +1,328 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas — 2026-12-26"
+      },
+      "children": [
+        "text-context",
+        "sep-intro",
+        "item-1",
+        "sep-2",
+        "item-2",
+        "sep-3",
+        "item-3",
+        "sep-4",
+        "item-4",
+        "sep-5",
+        "item-5",
+        "sep-details",
+        "link-details"
+      ]
+    },
+    "text-context": {
+      "type": "Text",
+      "props": {
+        "text": "Generated from analysis of aaronjmars/MiroShark (1,511 stars · 308 forks · CodeQL hardening Dec 15 · Dependabot removed Dec 9 · LP collapsed 99.1% · FDV ATL $27K · diel-cloud Christmas Day security sprint)",
+        "variant": "muted"
+      }
+    },
+    "sep-intro": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-1",
+        "badges-1",
+        "text-1"
+      ]
+    },
+    "heading-1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Automated Dependency CVE Scanning Workflow",
+        "level": "h3"
+      }
+    },
+    "badges-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-sec-1",
+        "badge-small-1"
+      ]
+    },
+    "badge-sec-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Security",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "text-1": {
+      "type": "Text",
+      "props": {
+        "text": "Closes the security gap left by Dependabot removal on Dec 9 — pip-audit + npm audit in CI auto-files a GitHub issue on critical/high CVEs"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-2",
+        "badges-2",
+        "text-2"
+      ]
+    },
+    "heading-2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Public API Rate Limiting",
+        "level": "h3"
+      }
+    },
+    "badges-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-sec-2",
+        "badge-small-2"
+      ]
+    },
+    "badge-sec-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Security",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "text-2": {
+      "type": "Text",
+      "props": {
+        "text": "Token-bucket rate limiting on all public endpoints with Retry-After headers — 60/min for GETs, 10/min for simulation start"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-3",
+        "badges-3",
+        "text-3"
+      ]
+    },
+    "heading-3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. LLM API Circuit Breaker with Suspend/Resume",
+        "level": "h3"
+      }
+    },
+    "badges-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dx-3",
+        "badge-med-3"
+      ]
+    },
+    "badge-dx-3": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "secondary"
+      }
+    },
+    "badge-med-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "outline"
+      }
+    },
+    "text-3": {
+      "type": "Text",
+      "props": {
+        "text": "Suspends (not crashes) a simulation after 3 consecutive LLM errors, writes SUSPENDED state to run-status.json, and resumes from the last completed round when the API recovers"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-4",
+        "badges-4",
+        "text-4"
+      ]
+    },
+    "heading-4": {
+      "type": "Heading",
+      "props": {
+        "text": "4. Scenario Template Library",
+        "level": "h3"
+      }
+    },
+    "badges-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-comm-4",
+        "badge-small-4"
+      ]
+    },
+    "badge-comm-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Community",
+        "variant": "secondary"
+      }
+    },
+    "badge-small-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "text-4": {
+      "type": "Text",
+      "props": {
+        "text": "10 curated YAML scenarios in scenarios/ — each runnable via ./miroshark --scenario, lowering activation energy for 308 fork owners"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-5",
+        "badges-5",
+        "text-5"
+      ]
+    },
+    "heading-5": {
+      "type": "Heading",
+      "props": {
+        "text": "5. MiroShark Skill for diel-cloud",
+        "level": "h3"
+      }
+    },
+    "badges-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-int-5",
+        "badge-med-5"
+      ]
+    },
+    "badge-int-5": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration",
+        "variant": "secondary"
+      }
+    },
+    "badge-med-5": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "outline"
+      }
+    },
+    "text-5": {
+      "type": "Text",
+      "props": {
+        "text": "A runnable SKILL.md that lets any diel-cloud agent trigger a MiroShark simulation and return direction/confidence in its notification"
+      }
+    },
+    "sep-details": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-details": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details: Repo Action Ideas — 2026-12-26",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-26.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
