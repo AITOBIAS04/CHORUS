@@ -1,17 +1,8 @@
-⚠ LP ALERT — $MiroShark
+**TOKEN_REPORT_RERUN_QUIET** — a token-report with `Notification sent: yes` already exists in today's log (2026-12-26). Stopping here per Step 0 dedup logic. No data was re-fetched, no article was overwritten, no notification was sent.
 
-mmETH pool LP absent from API (was ~$2.41M on Dec 21)
-Total LP collapsed: $2,464,476 → $21,106 (−99.1%)
-May indicate pool migration, LP exit, or data failure — verify on-chain.
+## Summary
 
----
-*$MiroShark Daily — 2026-12-26*
-
-Price: $0.000000273 (−62.0% 24h)
-Liquidity: $21.1K (ALERT) | 24h Vol: $29,434
-Buys/Sells: 109/47
-7d: −65.5% | 30d: −70.8%
-
-Single-hour sell cascade (~18:00 UTC Dec 25) crashed price from $0.000000720. mmETH pool now absent. FDV $27,328 — new ATL.
-
-Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
+- **Action:** Dedup check triggered at Step 0
+- **Finding:** `memory/logs/2026-12-26.md` already contains a completed token-report entry (price $0.000000273282, LP ALERT flagged, notification sent)
+- **Result:** `TOKEN_REPORT_RERUN_QUIET` logged; skill exited without re-running
+- **Files modified:** `memory/logs/2026-12-26.md` (appended rerun note)
