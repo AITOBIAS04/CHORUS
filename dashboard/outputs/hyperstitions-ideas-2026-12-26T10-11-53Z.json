@@ -1,0 +1,268 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Hyperstitions Idea — 2026-12-26",
+        "description": "Will anyone provide at least $10,000 in new liquidity to a $MIROSHARK pool before January 31, 2027?"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "coordination-play-section",
+        "metrics-section",
+        "why-now-section",
+        "resolution-section",
+        "scores-section",
+        "link-section"
+      ]
+    },
+    "coordination-play-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "coordination-heading",
+        "coordination-text"
+      ]
+    },
+    "coordination-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "The coordination play",
+        "level": "h3"
+      }
+    },
+    "coordination-text": {
+      "type": "Text",
+      "props": {
+        "text": "The mmETH pool that held $2.4M in liquidity vanished overnight. Total visible LP collapsed 99.1% to $21K. At this level, a single $500 trade moves the price double digits. The token is not dead — the framework it represents just shipped 11 commits in two days with four contributors. But without liquidity, price discovery is fiction. This market makes LP provision legible: anyone who adds liquidity can simultaneously profit from the market resolution AND from LP fees on a pool that is currently handling $29K in daily volume against $21K in depth. The question turns passive onlookers into potential providers.",
+        "variant": "body"
+      }
+    },
+    "metrics-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "metrics-title",
+        "liquidity-metrics",
+        "separator1",
+        "activity-metrics"
+      ]
+    },
+    "metrics-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Key Metrics",
+        "level": "h4"
+      }
+    },
+    "liquidity-metrics": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-current-depth",
+        "stat-previous-depth",
+        "stat-collapse-pct"
+      ]
+    },
+    "stat-current-depth": {
+      "type": "Stat",
+      "props": {
+        "label": "Current Pool Depth",
+        "value": "$21K"
+      }
+    },
+    "stat-previous-depth": {
+      "type": "Stat",
+      "props": {
+        "label": "Previous Pool Depth",
+        "value": "$2.4M"
+      }
+    },
+    "stat-collapse-pct": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity Loss",
+        "value": "99.1%",
+        "trend": "down"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "activity-metrics": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-daily-volume",
+        "stat-fdv-low",
+        "stat-commits"
+      ]
+    },
+    "stat-daily-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "Daily Volume",
+        "value": "$29K"
+      }
+    },
+    "stat-fdv-low": {
+      "type": "Stat",
+      "props": {
+        "label": "FDV All-time Low",
+        "value": "$27K"
+      }
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Recent Commits (2 days)",
+        "value": "11",
+        "delta": "4 contributors"
+      }
+    },
+    "why-now-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "why-now-heading",
+        "why-now-text"
+      ]
+    },
+    "why-now-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Why now",
+        "level": "h3"
+      }
+    },
+    "why-now-text": {
+      "type": "Text",
+      "props": {
+        "text": "Christmas Day sell cascade broke the price 62% in one hour. The mmETH pool — 99% of all liquidity — disappeared from the API between Dec 21 and Dec 26. FDV hit an all-time low of $27K. Meanwhile diel-cloud (the framework repo) received its first external PR on Christmas Eve. The divergence between a dying pool and a living codebase is the widest it has ever been.",
+        "variant": "body"
+      }
+    },
+    "resolution-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "resolution-heading",
+        "resolution-text"
+      ]
+    },
+    "resolution-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Resolution",
+        "level": "h3"
+      }
+    },
+    "resolution-text": {
+      "type": "Text",
+      "props": {
+        "text": "YES if any $MIROSHARK liquidity pool on Base shows a net increase of ≥$10,000 in LP from a wallet that did not provide liquidity before Dec 26, 2026, verified on-chain via Basescan or DexScreener, at any point before January 31, 2027. NO otherwise.",
+        "variant": "body"
+      }
+    },
+    "scores-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "scores-heading",
+        "scores-grid"
+      ]
+    },
+    "scores-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Scores",
+        "level": "h3"
+      }
+    },
+    "scores-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "score-reflexivity",
+        "score-viral"
+      ]
+    },
+    "score-reflexivity": {
+      "type": "Stat",
+      "props": {
+        "label": "Reflexivity",
+        "value": "5/5"
+      }
+    },
+    "score-viral": {
+      "type": "Stat",
+      "props": {
+        "label": "Viral",
+        "value": "4/5"
+      }
+    },
+    "link-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-heading",
+        "link-item"
+      ]
+    },
+    "link-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Soon on",
+        "level": "h4"
+      }
+    },
+    "link-item": {
+      "type": "Link",
+      "props": {
+        "label": "hyperstitions.com",
+        "href": "https://www.hyperstitions.com/"
+      }
+    }
+  }
+}
