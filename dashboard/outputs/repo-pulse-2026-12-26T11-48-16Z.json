@@ -1,0 +1,131 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-26"
+      },
+      "children": [
+        "repos-stack"
+      ]
+    },
+    "repos-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-block",
+        "separator1",
+        "repo2-block"
+      ]
+    },
+    "repo1-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo1-link",
+        "repo1-metrics"
+      ]
+    },
+    "repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aaronjmars/MiroShark",
+        "href": "https://github.com/aaronjmars/MiroShark"
+      }
+    },
+    "repo1-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-stars",
+        "repo1-forks"
+      ]
+    },
+    "repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1511",
+        "delta": "+3",
+        "trend": "up"
+      }
+    },
+    "repo1-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "repo2-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo2-link",
+        "repo2-warning",
+        "repo2-metrics"
+      ]
+    },
+    "repo2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeonfun/diel-cloud",
+        "href": "https://github.com/aeonfun/diel-cloud"
+      }
+    },
+    "repo2-warning": {
+      "type": "Badge",
+      "props": {
+        "text": "Star loss ⚠️",
+        "variant": "destructive"
+      }
+    },
+    "repo2-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo2-stars",
+        "repo2-forks"
+      ]
+    },
+    "repo2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "807",
+        "delta": "−1",
+        "trend": "down"
+      }
+    },
+    "repo2-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "341"
+      }
+    }
+  }
+}
