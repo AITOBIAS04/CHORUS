@@ -1,12 +1,9 @@
-*Repo Pulse — 2026-12-27*
+## Summary
 
-[aaronjmars/MiroShark]
-Stars: 1,511 total (0 net)
-Forks: 308 total (0 new)
+Repo Pulse (rerun) — 2026-12-27
 
-[aeonfun/diel-cloud]
-Stars: 807 total (0 net)
-Forks: 342 total (+1 new)
+Today's log already contained a `## Repo Pulse` entry with `Notification sent: yes` from an earlier run. Per the dedup rule (Step 5), no re-fetch or re-notification was performed.
 
-New forks:
-github.com/flopx-xyz/diel-cloud
+Logged `REPO_PULSE_RERUN_QUIET` with updated counts to `memory/logs/2026-12-27.md`:
+- **aaronjmars/MiroShark**: 1,512 stars (+1 since earlier run) / 308 forks
+- **aeonfun/diel-cloud**: 807 stars / 342 forks
