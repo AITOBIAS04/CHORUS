@@ -1,0 +1,133 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-27",
+        "description": "aeonfun/aeon"
+      },
+      "children": [
+        "stat-commits",
+        "heading-token-movers",
+        "text-token-movers",
+        "separator-1",
+        "heading-cron-config",
+        "text-cron-config",
+        "separator-2",
+        "heading-key-changes",
+        "text-key-changes-1",
+        "text-key-changes-2",
+        "text-key-changes-3",
+        "separator-3",
+        "stat-files",
+        "text-lines",
+        "link-full"
+      ]
+    },
+    "stat-commits": {
+      "type": "Stat",
+      "props": {
+        "value": "3",
+        "label": "substantive commits by 2 authors"
+      }
+    },
+    "heading-token-movers": {
+      "type": "Heading",
+      "props": {
+        "text": "Token-Movers Trend Intelligence",
+        "level": "h3"
+      }
+    },
+    "text-token-movers": {
+      "type": "Text",
+      "props": {
+        "text": "The founder rewrote the daily candle parser so it outputs dated rows, 7-day average volume, and high/low closes with worst-fall computation. Added strict enforcement: \"uptrend\" can only appear when uptrend_ok is true (no close >15% below an earlier one). Eliminates hallucinated trend language and ~30 manual unix-to-date conversions per run.",
+        "variant": "body"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-cron-config": {
+      "type": "Heading",
+      "props": {
+        "text": "Cron & Config Parsing Hardening",
+        "level": "h3"
+      }
+    },
+    "text-cron-config": {
+      "type": "Text",
+      "props": {
+        "text": "Napoleon fixed two edge cases — cron-due.sh was silently dropping everything after a newline in schedule strings, and validate-config.js was parsing schedules with raw regex instead of the proper YAML entry parser (commas in cron expressions got cut short, schedule text inside variables escaped validation). 83 lines of new regression tests.",
+        "variant": "body"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-key-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h4"
+      }
+    },
+    "text-key-changes-1": {
+      "type": "Text",
+      "props": {
+        "text": "• skills/token-movers/SKILL.md: one-shot jq call replaces manual date conversion; uptrend_ok boolean gates all trend language",
+        "variant": "body"
+      }
+    },
+    "text-key-changes-2": {
+      "type": "Text",
+      "props": {
+        "text": "• scripts/cron-due.sh: multiline schedule rejection before field splitting",
+        "variant": "body"
+      }
+    },
+    "text-key-changes-3": {
+      "type": "Text",
+      "props": {
+        "text": "• scripts/validate-config.js: collectEntries() generalized for skills + chains; handles YAML anchors, tags, quoted keys, indentation scoping",
+        "variant": "body"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stat-files": {
+      "type": "Stat",
+      "props": {
+        "value": "5",
+        "label": "files changed"
+      }
+    },
+    "text-lines": {
+      "type": "Text",
+      "props": {
+        "text": "+126 / −23 lines",
+        "variant": "caption"
+      }
+    },
+    "link-full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-27.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
