@@ -1,0 +1,181 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Token Report — $MIROSHARK",
+        "description": "2026-12-27"
+      },
+      "children": [
+        "alert-lp",
+        "sep-1",
+        "metrics-section",
+        "sep-2",
+        "performance-section",
+        "sep-3",
+        "details-section",
+        "sep-4",
+        "chart-link"
+      ]
+    },
+    "alert-lp": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "LP ALERT",
+        "message": "Total LP still ~$20.2K (below $50K floor since Dec 26). mmETH pool remains absent; no new liquidity deployed."
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "metrics-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "price-stat",
+        "liquidity-stat",
+        "volume-stat",
+        "buys-sells-stat"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.000000264",
+        "delta": "-3.25%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "liquidity-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity",
+        "value": "~$20.2K"
+      },
+      "children": []
+    },
+    "volume-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$1.2K"
+      },
+      "children": []
+    },
+    "buys-sells-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Buys/Sells",
+        "value": "21/13"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "performance-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "perf-7d",
+        "perf-30d"
+      ]
+    },
+    "perf-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7-day change",
+        "value": "-65.4%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "perf-30d": {
+      "type": "Stat",
+      "props": {
+        "label": "30-day change",
+        "value": "-72.6%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "details-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "context-text",
+        "fdv-stat",
+        "social-stat"
+      ]
+    },
+    "context-text": {
+      "type": "Text",
+      "props": {
+        "text": "Tight sideways after Dec 26 ATL crash",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "fdv-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "FDV",
+        "value": "$26.4K"
+      },
+      "children": []
+    },
+    "social-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Social silence",
+        "value": "173 days"
+      },
+      "children": []
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "chart-link": {
+      "type": "Link",
+      "props": {
+        "label": "GeckoTerminal Chart",
+        "href": "https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209"
+      },
+      "children": []
+    }
+  }
+}
