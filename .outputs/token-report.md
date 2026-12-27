@@ -1,17 +1,8 @@
-⚠ LP ALERT — $MIROSHARK
+`TOKEN_REPORT_RERUN_QUIET` — the token-report already ran and sent a notification today (price $0.000000264421, −3.25% 24h, FDV $26,442, LP alert active). Logged the dedup marker and stopped — no re-fetch, no duplicate notification.
 
-Total LP still ~$20.2K (below $50K floor since Dec 26)
-mmETH pool remains absent; no new liquidity deployed.
+## Summary
 
----
-
-*$MIROSHARK Daily — 2026-12-27*
-
-Price: $0.000000264 (−3.25% 24h)
-Liquidity: ~$20.2K | 24h Vol: $1.2K
-Buys/Sells: 21/13
-7d: −65.4% | 30d: −72.6%
-
-Tight sideways after Dec 26 ATL crash; FDV $26.4K, 173-day social silence.
-
-Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
+- **Action:** Step 0 same-day rerun dedup triggered
+- **Reason:** `memory/logs/2026-12-27.md` already contained a completed token-report entry with `Notification sent: yes`
+- **Result:** Logged `TOKEN_REPORT_RERUN_QUIET` to today's log; no data re-fetched, no notification sent
+- **Today's earlier report:** $0.000000264421 (−3.25% 24h), FDV $26,442, LP alert persistent (sub-$50K floor, mmETH pool still absent)
