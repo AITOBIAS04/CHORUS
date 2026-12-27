@@ -1,8 +1,13 @@
-Heartbeat already ran earlier today — logged a `HEARTBEAT_RERUN_QUIET` entry and stopped. The earlier run confirmed HEARTBEAT_OK: no systemic failures, all scheduled skills ran, no stalled PRs above threshold, no open issues.
+⚠️ Heartbeat — 2026-12-27 19:10 UTC
 
-## Summary
+Missing skill: hyperstitions-ideas (scheduled Saturday 10:00 UTC, 9h+ past due — not in today's runs)
 
-- **Action:** Step 0 rerun dedup triggered — `## Heartbeat — 2026-12-26` entry found in today's log.
-- **Status copied from first run:** System health OK (0 consecutive failures), HEARTBEAT_OK.
-- **Logged:** `## Heartbeat (rerun) — 2026-12-26` with HEARTBEAT_RERUN_QUIET note.
-- **No notifications sent** — first run already handled all checks and dispatches.
+Dispatch unavailable (actions: read only; manual re-run needed: gh workflow run aeon.yml -f skill="hyperstitions-ideas")
+
+All other expected skills ran:
+  token-report ✅  fetch-tweets ✅  repo-pulse ✅
+  feature ✅  push-recap ✅  repo-article ✅
+  skill-leaderboard ✅  memory-flush ✅
+
+System health: 0 consecutive failures across all 14 skills.
+PR #104 (improve: ATL detection) is 29h old — auto-merge at 72h.

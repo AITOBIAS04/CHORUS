@@ -1,0 +1,164 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "⚠️ Heartbeat",
+        "description": "2026-12-27 19:10 UTC"
+      },
+      "children": [
+        "alert_missing",
+        "text_missing_details",
+        "text_dispatch_note",
+        "text_command",
+        "separator_1",
+        "text_skills_heading",
+        "grid_skills",
+        "separator_2",
+        "stat_health",
+        "separator_3",
+        "text_pr_status"
+      ]
+    },
+    "alert_missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Missing skill: hyperstitions-ideas",
+        "type": "warning"
+      }
+    },
+    "text_missing_details": {
+      "type": "Text",
+      "props": {
+        "text": "Scheduled Saturday 10:00 UTC, 9h+ past due — not in today's runs"
+      }
+    },
+    "text_dispatch_note": {
+      "type": "Text",
+      "props": {
+        "text": "Dispatch unavailable (actions: read only; manual re-run needed):",
+        "variant": "muted"
+      }
+    },
+    "text_command": {
+      "type": "Text",
+      "props": {
+        "text": "gh workflow run aeon.yml -f skill=\"hyperstitions-ideas\"",
+        "variant": "caption"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text_skills_heading": {
+      "type": "Text",
+      "props": {
+        "text": "All other expected skills ran:",
+        "variant": "lead"
+      }
+    },
+    "grid_skills": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "badge_token",
+        "badge_tweets",
+        "badge_pulse",
+        "badge_feature",
+        "badge_push",
+        "badge_article",
+        "badge_leaderboard",
+        "badge_memory"
+      ]
+    },
+    "badge_token": {
+      "type": "Badge",
+      "props": {
+        "text": "token-report ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_tweets": {
+      "type": "Badge",
+      "props": {
+        "text": "fetch-tweets ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_pulse": {
+      "type": "Badge",
+      "props": {
+        "text": "repo-pulse ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_feature": {
+      "type": "Badge",
+      "props": {
+        "text": "feature ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_push": {
+      "type": "Badge",
+      "props": {
+        "text": "push-recap ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_article": {
+      "type": "Badge",
+      "props": {
+        "text": "repo-article ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_leaderboard": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-leaderboard ✅",
+        "variant": "secondary"
+      }
+    },
+    "badge_memory": {
+      "type": "Badge",
+      "props": {
+        "text": "memory-flush ✅",
+        "variant": "secondary"
+      }
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stat_health": {
+      "type": "Stat",
+      "props": {
+        "label": "Consecutive failures (14 skills)",
+        "value": "0"
+      }
+    },
+    "separator_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text_pr_status": {
+      "type": "Text",
+      "props": {
+        "text": "PR #104 (improve: ATL detection) is 29h old — auto-merge at 72h"
+      }
+    }
+  }
+}
