@@ -1,0 +1,271 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Leaderboard — 2026-12-27"
+      },
+      "children": [
+        "fleet-info",
+        "sep1",
+        "heading-top",
+        "table-top",
+        "sep2",
+        "heading-consensus",
+        "consensus-stack",
+        "sep3",
+        "heading-gaps",
+        "gaps-alert",
+        "sep4",
+        "heading-changes",
+        "changes-stack",
+        "sep5",
+        "leaderboard-link"
+      ]
+    },
+    "fleet-info": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-forks",
+        "stat-consensus"
+      ]
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Active Forks",
+        "value": "65"
+      }
+    },
+    "stat-consensus": {
+      "type": "Stat",
+      "props": {
+        "label": "Consensus Leader Adoption",
+        "value": "95.4%",
+        "trend": "up"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-top": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Skills (aeonfun/aeon fleet)",
+        "level": "h2"
+      }
+    },
+    "table-top": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Skill",
+          "Forks",
+          "Adoption %",
+          "Status"
+        ],
+        "rows": [
+          [
+            "1",
+            "heartbeat",
+            "62",
+            "95.4%",
+            "Consensus"
+          ],
+          [
+            "2",
+            "aeon-update",
+            "5",
+            "7.7%",
+            ""
+          ],
+          [
+            "2",
+            "skill-health",
+            "5",
+            "7.7%",
+            ""
+          ],
+          [
+            "4",
+            "aeon-doctor",
+            "4",
+            "6.2%",
+            "↑8"
+          ],
+          [
+            "4",
+            "autoresearch",
+            "4",
+            "6.2%",
+            "↑new"
+          ],
+          [
+            "4",
+            "create-skill",
+            "4",
+            "6.2%",
+            "↑new"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-consensus": {
+      "type": "Heading",
+      "props": {
+        "text": "Consensus",
+        "level": "h3"
+      }
+    },
+    "consensus-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "consensus-text",
+        "consensus-badge"
+      ]
+    },
+    "consensus-text": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat is the dominant skill across the fleet",
+        "variant": "body"
+      }
+    },
+    "consensus-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "95.4% adoption",
+        "variant": "default"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-gaps": {
+      "type": "Heading",
+      "props": {
+        "text": "Adoption Gaps",
+        "level": "h3"
+      }
+    },
+    "gaps-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "ICP Cluster & Legacy Names",
+        "message": "ICP cluster skills (canister-audit, canister-status, icp-deploy-check, sns-digest) have zero adopters. Diel cloud skills (diel-cloud-doctor, diel-cloud-update) are unknown to forks; legacy names should be used instead.",
+        "type": "warning"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable Changes",
+        "level": "h3"
+      }
+    },
+    "changes-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "rising-box",
+        "fallen-box"
+      ]
+    },
+    "rising-box": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "rising-label",
+        "rising-skills"
+      ]
+    },
+    "rising-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "secondary"
+      }
+    },
+    "rising-skills": {
+      "type": "Text",
+      "props": {
+        "text": "aeon-doctor ↑8, autoresearch, create-skill, github-trending, fleet-control, self-improve, spawn-instance (all new to top 20)",
+        "variant": "body"
+      }
+    },
+    "fallen-box": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fallen-label",
+        "fallen-skills"
+      ]
+    },
+    "fallen-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Fallen",
+        "variant": "outline"
+      }
+    },
+    "fallen-skills": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker ↓7 (holiday lull), defi-overview, base-mcp",
+        "variant": "body"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "leaderboard-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Leaderboard Report",
+        "href": "articles/skill-leaderboard-2026-12-27.md",
+        "source": "skill-leaderboard"
+      }
+    }
+  }
+}
