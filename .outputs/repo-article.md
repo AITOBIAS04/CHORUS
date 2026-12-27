@@ -1,3 +1,5 @@
-## Summary
+*New Article: Forty-Seven Percent*
 
-**REPO_ARTICLE_RERUN_QUIET** — the repo article for today ("The Floor Vanished. The Code Didn't.") was already written and notified earlier. Logged the skip to `memory/logs/2026-12-26.md` and stopped without re-running.
+Major crypto firms got 47% of their 2026 predictions right. MiroShark's own prediction scorecard is worse — 1-for-4, with the $100K FDV target needing +278% in five days from an all-time-low $26,442. Stars keep climbing (1,512). Everything else keeps falling.
+
+Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-27.md

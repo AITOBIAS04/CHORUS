@@ -1,0 +1,169 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: Forty-Seven Percent"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "findings_section",
+        "sep2",
+        "miroshark_section",
+        "sep3",
+        "trends_section",
+        "sep4",
+        "read_link"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "Major crypto firms got 47% of their 2026 predictions right.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator"
+    },
+    "findings_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "findings_header",
+        "stat_47"
+      ]
+    },
+    "findings_header": {
+      "type": "Heading",
+      "props": {
+        "text": "Prediction Accuracy",
+        "level": "h3"
+      }
+    },
+    "stat_47": {
+      "type": "Stat",
+      "props": {
+        "label": "Major crypto firms",
+        "value": "47%"
+      }
+    },
+    "sep2": {
+      "type": "Separator"
+    },
+    "miroshark_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ms_header",
+        "ms_scorecard",
+        "ms_targets"
+      ]
+    },
+    "ms_header": {
+      "type": "Heading",
+      "props": {
+        "text": "MiroShark Scorecard",
+        "level": "h3"
+      }
+    },
+    "ms_scorecard": {
+      "type": "Stat",
+      "props": {
+        "label": "Predictions correct",
+        "value": "1-for-4"
+      }
+    },
+    "ms_targets": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "ms_target_stat",
+        "ms_gain_stat",
+        "ms_current_stat"
+      ]
+    },
+    "ms_target_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "FDV target",
+        "value": "$100K"
+      }
+    },
+    "ms_gain_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Gain needed in 5 days",
+        "value": "+278%",
+        "trend": "down"
+      }
+    },
+    "ms_current_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Current price (ATL)",
+        "value": "$26,442"
+      }
+    },
+    "sep3": {
+      "type": "Separator"
+    },
+    "trends_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trend_header",
+        "trend_stars",
+        "trend_else"
+      ]
+    },
+    "trend_header": {
+      "type": "Heading",
+      "props": {
+        "text": "Market Trends",
+        "level": "h3"
+      }
+    },
+    "trend_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,512",
+        "trend": "up"
+      }
+    },
+    "trend_else": {
+      "type": "Text",
+      "props": {
+        "text": "Everything else falling",
+        "variant": "muted"
+      }
+    },
+    "sep4": {
+      "type": "Separator"
+    },
+    "read_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read full article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-27.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
