@@ -1902,3 +1902,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-27,skill-leaderboard,claude-sonnet-4-6,32,27108,1689748,69060
 2026-12-27,repo-article,claude-opus-4-6,7,1528,218178,25615
 2026-12-27,memory-flush,claude-sonnet-4-6,26,19891,1361772,44348
+2026-12-27,skill-leaderboard,claude-sonnet-4-6,8,1130,231876,18407
