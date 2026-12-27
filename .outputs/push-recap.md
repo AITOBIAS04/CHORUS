@@ -1,14 +1,3 @@
-*Push Recap — 2026-12-27*
-aeonfun/aeon — 3 substantive commits by 2 authors
+## Summary
 
-Token-Movers Trend Intelligence: The founder rewrote the daily candle parser so it outputs dated rows, 7-day average volume, and high/low closes with worst-fall computation. Added strict enforcement: "uptrend" can only appear when uptrend_ok is true (no close >15% below an earlier one). Eliminates hallucinated trend language and ~30 manual unix-to-date conversions per run.
-
-Cron & Config Parsing Hardening: Napoleon fixed two edge cases — cron-due.sh was silently dropping everything after a newline in schedule strings, and validate-config.js was parsing schedules with raw regex instead of the proper YAML entry parser (commas in cron expressions got cut short, schedule text inside variables escaped validation). 83 lines of new regression tests.
-
-Key changes:
-- skills/token-movers/SKILL.md: one-shot jq call replaces manual date conversion; uptrend_ok boolean gates all trend language
-- scripts/cron-due.sh: multiline schedule rejection before field splitting
-- scripts/validate-config.js: collectEntries() generalized for skills + chains; handles YAML anchors, tags, quoted keys, indentation scoping
-
-Stats: 5 files changed, +126/-23 lines
-Full recap: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-27.md
+**Push Recap (rerun)** — no new commits since the earlier report. Both repos returned the same data: MiroShark with 0 commits and aeonfun/aeon with the same 3 SHAs (`25c9b8d`, `5164be2`, `61b6066`) already covered in `articles/push-recap-2026-12-27.md`. Logged `PUSH_RECAP_RERUN_QUIET` to today's log. No notification sent, no article overwritten.
