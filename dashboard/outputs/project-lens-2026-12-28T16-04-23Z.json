@@ -1,0 +1,77 @@
+{
+  "root": "card-article",
+  "state": {},
+  "elements": {
+    "card-article": {
+      "type": "Card",
+      "props": {
+        "title": "Perfectly Maintained. Perfectly Still.",
+        "description": "New Article on autonomous agent maintenance"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-body",
+        "stats-section",
+        "link-article"
+      ]
+    },
+    "text-body": {
+      "type": "Text",
+      "props": {
+        "text": "The open source maintainer crisis has a popular solution: let AI agents handle the boring maintenance work. But 174 days of autonomous agent maintenance on MiroShark — plus a longitudinal study of 182 repos showing agentic code needs 46% more corrective fixes — suggest a different conclusion. When agents maintain code without human direction, the project doesn't get freed up for innovation. It freezes. The bugs get fixed, the monitors stay green, and nothing evolves.",
+        "variant": "body"
+      }
+    },
+    "stats-section": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-days",
+        "stat-repos",
+        "stat-fixes"
+      ]
+    },
+    "stat-days": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark Maintenance",
+        "value": "174 days"
+      }
+    },
+    "stat-repos": {
+      "type": "Stat",
+      "props": {
+        "label": "Repos in Study",
+        "value": "182"
+      }
+    },
+    "stat-fixes": {
+      "type": "Stat",
+      "props": {
+        "label": "More Corrective Fixes Needed",
+        "value": "46%",
+        "trend": "down"
+      }
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read the full article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-12-28.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
