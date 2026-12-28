@@ -87,6 +87,18 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
 
    **If not flagged:** No action needed — proceed normally.
 
+5.75. **ATL (all-time low) detection** — After collecting price data (steps 1–3), compare the current price and 24h low against the most recent logged ATL from `memory/logs/`. Grep the last 30 days of logs for the ATL line (look for patterns like `ATL: $`, `ATL price: $`, `all-time low`). Extract the most recent ATL price value.
+
+   **If no prior ATL is found in logs:** Use the current price as the initial ATL baseline. Log it in step 8 but do NOT flag an alert — the first run establishes the floor.
+
+   **If prior ATL IS found:** Compare the **lower of** (current spot price, 24h low from OHLCV if available) against the prior ATL value.
+
+   **Flag `TOKEN_REPORT_ATL` if the current price or 24h low is strictly below the prior ATL.** Compute the percentage drop: `((new_atl - prior_atl) / prior_atl) * 100`. A new ATL means the token has reached a price it has never traded at before — this is operationally significant for the holder.
+
+   **If flagged:** The ATL alert appears prominently in both the log and notification, alongside any LP alert. Include both the new ATL value and how far below the prior floor it dropped.
+
+   **If not flagged:** Log the unchanged ATL value in step 8 for continuity.
+
 6. **Compile the daily report**:
    ```markdown
    # Token Report — ${today}
@@ -128,9 +140,19 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
    ```
    - LP comparison: $PREVIOUS_TOTAL → $CURRENT_TOTAL (DELTA%)
    ```
+   Always include the ATL line so the next run can detect new lows:
+   ```
+   - **ATL:** $X.XXXXXXX (set YYYY-MM-DD)
+   ```
+   Use the new ATL value and today's date if step 5.75 flagged `TOKEN_REPORT_ATL`; otherwise carry forward the prior ATL value and date unchanged.
+
    If step 5.5 flagged an LP anomaly, also include:
    ```
    - TOKEN_REPORT_LP_ALERT: [description — e.g. "total LP dropped 95.8% ($2.52M → $105K); mmETH pool absent from API"]
+   ```
+   If step 5.75 flagged an ATL, also include:
+   ```
+   - TOKEN_REPORT_ATL: new all-time low $NEW_ATL (prior ATL $OLD_ATL set DATE, −X.X% below prior floor)
    ```
 
 9. **Send notification** via `./notify`:
@@ -145,7 +167,17 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
    ---
    ```
 
-   Then include the standard report below the alert:
+   **If `TOKEN_REPORT_ATL` was flagged in step 5.75**, prepend an ATL alert block (after any LP alert):
+   ```
+   ⚠ NEW ATL — $TOKEN
+
+   Price hit $NEW_ATL (−X.X% below prior floor of $OLD_ATL set DATE)
+   24h low: $LOW | 24h range: $LOW–$HIGH
+
+   ---
+   ```
+
+   Then include the standard report below any alert blocks:
    ```
    *$TOKEN Daily — ${today}*
 
@@ -159,6 +191,6 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
    Chart: https://www.geckoterminal.com/base/pools/POOL_ADDRESS
    ```
 
-   **If no LP alert**, send the standard format without the alert block.
+   **If no alerts**, send the standard format without any alert blocks.
 
 **Important:** If the GeckoTerminal API returns no data (token not found, API error, empty response), log "TOKEN_REPORT_NO_DATA" to memory and **do NOT send any notification**. Do not notify about failures or empty results.
