@@ -50,10 +50,10 @@
     "last_quality_score": 4
   },
   "push-recap": {
-    "last_status": "dispatched",
-    "last_success": "2026-12-27T16:47:17Z",
-    "total_runs": 964,
-    "total_successes": 280,
+    "last_status": "success",
+    "last_success": "2026-12-28T15:03:55Z",
+    "total_runs": 965,
+    "total_successes": 281,
     "total_failures": 684,
     "consecutive_failures": 0,
     "success_rate": 0.29,
