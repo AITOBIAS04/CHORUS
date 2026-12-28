@@ -64,7 +64,11 @@ Read `memory/cron-state.json`. For each skill, note `consecutive_failures` and `
   - GitHub Actions cron has ±10 min jitter and skills take 5-15 min to complete.
   - Only flag a skill as missing if its scheduled time was **2 or more hours ago** (i.e. `>=2h`, not `>2h` — skill-leaderboard at 17:00 is exactly 2h before heartbeat at 19:00 and was previously invisible at the boundary).
   - Also check `gh run list --workflow=aeon.yml --created=$(date -u +%Y-%m-%d) --json displayTitle,status` — if the skill is currently `in_progress` or `queued`, don't flag it.
-  - For day-of-week schedules (e.g. `0 20 * * 0` for Sundays), only check on the matching day.
+  - **For day-of-week schedules** (e.g. `0 10 * * 6` for Saturdays): compute today's day of week programmatically — do NOT rely on LLM date reasoning, which has been observed to miscalculate weekdays (Dec 27 2026 Sunday was misidentified as Saturday, causing a false MISSING alarm for hyperstitions-ideas). Use:
+    ```bash
+    TODAY_DOW=$(date -u +%w)
+    ```
+    This gives 0=Sunday, 1=Monday, …, 6=Saturday — matching cron's day-of-week field. If the skill's schedule has specific days in the 5th field (e.g. `1,3,5` or `6`) and `TODAY_DOW` does not match any of them, **skip that skill entirely** — do not flag it as missing. For `*` in the day-of-week field, the skill runs every day (match always).
   - **For day-of-month step schedules** (e.g. `*/2` in the day-of-month field): compute whether today's day matches the step pattern. Use:
     ```bash
     TODAY_DOM=$(date -u +%-d)
