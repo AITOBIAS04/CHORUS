@@ -1,0 +1,184 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2026-12-28"
+      },
+      "children": [
+        "heading-subtitle",
+        "section-problem",
+        "section-solution",
+        "separator-1",
+        "section-why",
+        "separator-2",
+        "section-changes",
+        "separator-3",
+        "section-impact",
+        "separator-4",
+        "pr-link"
+      ]
+    },
+    "heading-subtitle": {
+      "type": "Heading",
+      "props": {
+        "text": "Schedule-aware dispatch-gap thresholds for Step 0.75",
+        "level": "h2"
+      }
+    },
+    "section-problem": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-problem"
+      ]
+    },
+    "text-problem": {
+      "type": "Text",
+      "props": {
+        "text": "The fixed 72h threshold in dispatch-gap detection would falsely flag weekly skills as stale during normal operation. For example, skill-leaderboard (Sunday) at 92h on a Thursday check is routine, not a gap."
+      }
+    },
+    "section-solution": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-solution",
+        "text-solution"
+      ]
+    },
+    "heading-solution": {
+      "type": "Heading",
+      "props": {
+        "text": "Solution",
+        "level": "h3"
+      }
+    },
+    "text-solution": {
+      "type": "Text",
+      "props": {
+        "text": "Added a schedule_threshold() helper that computes per-skill thresholds from the cron day-of-week field."
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-why",
+        "text-why"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      }
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "Analysis of current skill gaps showed hyperstitions-ideas (51h, Saturday schedule) and skill-leaderboard (20h, Sunday schedule) would both trigger false alerts on the next off-cycle self-improve run — the same error class as the heartbeat boundary bug (PR #80) but for schedule frequency instead of exact timing."
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-changes",
+        "text-changes-file",
+        "text-changes-detail"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What changed",
+        "level": "h3"
+      }
+    },
+    "text-changes-file": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md"
+      }
+    },
+    "text-changes-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Replaced fixed 72h with per-skill thresholds (daily=72h, MWF=120h, Sun/Wed=144h, weekly=216h). Added bash helper and reference table. Updated notification/log templates."
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-impact",
+        "text-impact"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Prevents false dispatch-gap alerts for 4 weekly/MWF skills, reducing operator alert fatigue without weakening detection for daily skills."
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #106: Schedule-aware dispatch-gap thresholds",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/106",
+        "source": "GitHub"
+      }
+    }
+  }
+}
