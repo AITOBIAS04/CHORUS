@@ -1,0 +1,204 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "Weekly Shiplog — 2026-12-28",
+        "description": "Christmas week: 18 PRs from 4 contributors — the most externally-contributed week in diel-cloud history."
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_shipped",
+        "stack_shipped_items",
+        "separator_1",
+        "heading_stats",
+        "grid_stats",
+        "separator_2",
+        "heading_miroshark",
+        "grid_miroshark",
+        "separator_3",
+        "link_full_update"
+      ]
+    },
+    "heading_shipped": {
+      "type": "Heading",
+      "props": {
+        "text": "Shipped",
+        "level": "h2"
+      }
+    },
+    "stack_shipped_items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text_scanner",
+        "text_orchestration",
+        "text_mcp"
+      ]
+    },
+    "text_scanner": {
+      "type": "Text",
+      "props": {
+        "text": "Secret-egress scanner expanded to 7 language ecosystems + non-HTTP exfil channels (Go, Rust, PowerShell, Python http.client, scp/rsync/git/cloud storage/DNS) — 4 PRs from jukitools"
+      }
+    },
+    "text_orchestration": {
+      "type": "Text",
+      "props": {
+        "text": "Orchestration rebuilt: chain runner moved to structured YAML parsing, scheduler got topological dispatch ordering, reactive conditions tightened — 7 PRs from chosen-141"
+      }
+    },
+    "text_mcp": {
+      "type": "Text",
+      "props": {
+        "text": "MCP server gained droid/qwen harnesses, token-movers trend language rewritten with data-driven gates"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_stats": {
+      "type": "Heading",
+      "props": {
+        "text": "Stats",
+        "level": "h2"
+      }
+    },
+    "grid_stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat_prs",
+        "stat_commits",
+        "stat_contributors",
+        "stat_lines_added",
+        "stat_lines_removed"
+      ]
+    },
+    "stat_prs": {
+      "type": "Stat",
+      "props": {
+        "label": "PRs merged",
+        "value": "18"
+      }
+    },
+    "stat_commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Substantive commits",
+        "value": "~17"
+      }
+    },
+    "stat_contributors": {
+      "type": "Stat",
+      "props": {
+        "label": "Contributors",
+        "value": "4"
+      }
+    },
+    "stat_lines_added": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines added",
+        "value": "+1,300"
+      }
+    },
+    "stat_lines_removed": {
+      "type": "Stat",
+      "props": {
+        "label": "Lines removed",
+        "value": "-170"
+      }
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_miroshark": {
+      "type": "Heading",
+      "props": {
+        "text": "MiroShark",
+        "level": "h2"
+      }
+    },
+    "grid_miroshark": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_ms_commits",
+        "stat_ms_silence",
+        "stat_ms_price",
+        "stat_ms_lp"
+      ]
+    },
+    "stat_ms_commits": {
+      "type": "Stat",
+      "props": {
+        "label": "Commits",
+        "value": "0"
+      }
+    },
+    "stat_ms_silence": {
+      "type": "Stat",
+      "props": {
+        "label": "Days of silence",
+        "value": "174"
+      }
+    },
+    "stat_ms_price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price (ATL)",
+        "value": "$0.000000260",
+        "delta": "−99.4%",
+        "trend": "down"
+      }
+    },
+    "stat_ms_lp": {
+      "type": "Stat",
+      "props": {
+        "label": "LP",
+        "value": "−99.1%"
+      }
+    },
+    "separator_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link_full_update": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full update",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-12-28.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}

@@ -1,14 +1,12 @@
-*Weekly Shiplog — 2026-11-30*
+*Weekly Shiplog — 2026-12-28*
 
-The address changed, the prediction failed, the stars kept climbing.
+Christmas week: 18 PRs from 4 contributors — the most externally-contributed week in diel-cloud history.
 
 Shipped:
-- Repo ownership migration to aeonfun — 24 files rewritten across 4 languages, backend, frontend, Docker configs (PRs #371, #372)
-- Agent fixed its 3rd LLM arithmetic bug — consecutive counting replaced with bash grep (PR #95)
-- 3 self-improve PRs merged (#91, #92, #95); agent now at PR #98, two from #100
+- Secret-egress scanner expanded to 7 language ecosystems + non-HTTP exfil channels (Go, Rust, PowerShell, Python http.client, scp/rsync/git/cloud storage/DNS) — 4 PRs from jukitools
+- Orchestration rebuilt: chain runner moved to structured YAML parsing, scheduler got topological dispatch ordering, reactive conditions tightened — 7 PRs from chosen-141
+- MCP server gained droid/qwen harnesses, token-movers trend language rewritten with data-driven gates
 
-Failed: Nov 30 external PR hyperstition expired — 303 forks, 0 contributions.
-On track: 1,496 stars, 4 from 1,500 target (Dec 7 deadline, +7 this week).
-
-Stats: 6 substantive commits, 7 PRs merged, +205/-308 lines
-Full update: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-11-30.md
+Stats: 18 PRs merged, ~17 substantive commits, +1,300/-170 lines (excl. lockfile), 4 contributors
+MiroShark: 0 commits, 174-day silence, price ATL $0.000000260 (−99.4% ATH), LP −99.1%
+Full update: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/weekly-shiplog-2026-12-28.md
