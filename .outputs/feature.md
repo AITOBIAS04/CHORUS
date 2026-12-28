@@ -1,3 +1,3 @@
 ## Summary
 
-**FEATURE_RERUN_QUIET** — Feature skill already ran today (earlier run logged `FEATURE_SKIP: no push access to aaronjmars/MiroShark`). Same-day rerun dedup triggered; no work performed. Appended rerun log entry to `memory/logs/2026-12-27.md`.
+**FEATURE_SKIP**: No push access to `aaronjmars/MiroShark` — the `GH_GLOBAL` secret is not set, so the token lacks cross-repo push permissions. Logged to `memory/logs/2026-12-28.md` and stopped without picking a feature or sending a notification, per the skill's pre-flight check.
