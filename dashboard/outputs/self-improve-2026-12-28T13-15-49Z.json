@@ -1,0 +1,138 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement"
+      },
+      "children": [
+        "heading_date",
+        "separator_1",
+        "heading_issue",
+        "text_issue_desc",
+        "heading_root_cause",
+        "text_root_cause_desc",
+        "separator_2",
+        "heading_solution",
+        "text_solution_desc",
+        "separator_3",
+        "heading_merged",
+        "story_pr104",
+        "separator_4",
+        "heading_impact",
+        "text_impact",
+        "separator_5",
+        "story_pr105"
+      ]
+    },
+    "heading_date": {
+      "type": "Heading",
+      "props": {
+        "text": "2026-12-28",
+        "level": "h4"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading_issue": {
+      "type": "Heading",
+      "props": {
+        "text": "Heartbeat Day-of-Week False Positive Fixed",
+        "level": "h3"
+      }
+    },
+    "text_issue_desc": {
+      "type": "Text",
+      "props": {
+        "text": "On Dec 27, the heartbeat flagged hyperstitions-ideas as MISSING on Sunday, misidentifying the day as Saturday. The skill had correctly run on Saturday Dec 26.",
+        "variant": "body"
+      }
+    },
+    "heading_root_cause": {
+      "type": "Heading",
+      "props": {
+        "text": "Root Cause",
+        "level": "h4"
+      }
+    },
+    "text_root_cause_desc": {
+      "type": "Text",
+      "props": {
+        "text": "The day-of-week matching rule was text-only ('only check on the matching day') with no programmatic enforcement. The day-of-month check already used date math (date -u +%-d) but weekday matching relied on LLM date reasoning, which miscalculated. Same error class as the Oct 1 day-of-month false positive.",
+        "variant": "body"
+      }
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading_solution": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h3"
+      }
+    },
+    "text_solution_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Modified skills/heartbeat/SKILL.md to add programmatic TODAY_DOW=$(date -u +%w) check (0=Sun..6=Sat matching cron convention), with skip logic for non-matching days — parallels existing day-of-month pattern.",
+        "variant": "body"
+      }
+    },
+    "separator_3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading_merged": {
+      "type": "Heading",
+      "props": {
+        "text": "Also Merged",
+        "level": "h3"
+      }
+    },
+    "story_pr104": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #104: ATL price detection for token-report",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/104",
+        "source": "CHORUS",
+        "score": "Squash-merged after 47h, CLEAN on re-query"
+      }
+    },
+    "separator_4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading_impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "text_impact": {
+      "type": "Text",
+      "props": {
+        "text": "Eliminates false MISSING alarms for weekly skills checked on the wrong day, reducing operator noise and preventing unnecessary manual redispatch attempts.",
+        "variant": "body"
+      }
+    },
+    "separator_5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "story_pr105": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #105: Heartbeat Day-of-Week Fix",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/105",
+        "source": "CHORUS"
+      }
+    }
+  }
+}

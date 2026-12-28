@@ -1,5 +1,14 @@
-Stopping here. Today's self-improve already proposed PR #104 (ATL price tracking for token-report). A second run would create a competing PR and risk merge conflicts. The stale PR merge step (0.5) will run on the next scheduled invocation.
+*Agent Self-Improvement — 2026-12-28*
 
-## Summary
-- Logged `SELF_IMPROVE_RERUN_QUIET` to `memory/logs/2026-12-26.md` — improvement already proposed today (PR #104), skipping to avoid competing PRs.
-- No notification sent (per skill instructions).
+Heartbeat day-of-week false positive fixed. On Dec 27, the heartbeat flagged hyperstitions-ideas as MISSING on Sunday, misidentifying the day as Saturday. The skill had correctly run on Saturday Dec 26. Same error class as the Oct 1 day-of-month false positive.
+
+Why: The day-of-week matching rule was text-only ('only check on the matching day') with no programmatic enforcement. The day-of-month check already used date math (date -u +%-d) but weekday matching relied on LLM date reasoning, which miscalculated.
+
+What changed:
+- skills/heartbeat/SKILL.md: Added programmatic TODAY_DOW=$(date -u +%w) check (0=Sun..6=Sat matching cron convention), with skip logic for non-matching days — parallels existing day-of-month pattern.
+
+Also merged: PR #104 (ATL price detection for token-report) — squash-merged after 47h, was CLEAN on re-query.
+
+Impact: Eliminates false MISSING alarms for weekly skills checked on the wrong day, reducing operator noise and preventing unnecessary manual redispatch attempts.
+
+PR: https://github.com/AITOBIAS04/CHORUS/pull/105
