@@ -1,0 +1,296 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas",
+        "description": "Generated from analysis of aaronjmars/MiroShark — these are ideas that could be autonomously built by the feature skill tomorrow."
+      },
+      "children": [
+        "items-stack",
+        "separator-1",
+        "details-link"
+      ]
+    },
+    "items-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "item-1",
+        "item-2",
+        "item-3",
+        "item-4",
+        "item-5"
+      ]
+    },
+    "item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-1-title",
+        "item-1-badges",
+        "item-1-desc"
+      ]
+    },
+    "item-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Simulation Agent Dialogue Export",
+        "level": "h3"
+      }
+    },
+    "item-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-feature-1",
+        "badge-small-1"
+      ]
+    },
+    "badge-feature-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature"
+      }
+    },
+    "badge-small-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      }
+    },
+    "item-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Export all agent posts as a readable conversation transcript via GET /api/simulation/:id/transcript — JSON or Markdown, downloadable, shareable.",
+        "variant": "body"
+      }
+    },
+    "item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-2-title",
+        "item-2-badges",
+        "item-2-desc"
+      ]
+    },
+    "item-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Gallery Search Autocomplete",
+        "level": "h3"
+      }
+    },
+    "item-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dx-1",
+        "badge-small-2"
+      ]
+    },
+    "badge-dx-1": {
+      "type": "Badge",
+      "props": {
+        "text": "DX"
+      }
+    },
+    "badge-small-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      }
+    },
+    "item-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Type-ahead suggestions for the gallery search bar, surfacing existing simulation topics as the user types — reduces \"nothing found\" exits.",
+        "variant": "body"
+      }
+    },
+    "item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-3-title",
+        "item-3-badges",
+        "item-3-desc"
+      ]
+    },
+    "item-3-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Self-Hosted Health Endpoint",
+        "level": "h3"
+      }
+    },
+    "item-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dx-2",
+        "badge-small-3"
+      ]
+    },
+    "badge-dx-2": {
+      "type": "Badge",
+      "props": {
+        "text": "DX"
+      }
+    },
+    "badge-small-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      }
+    },
+    "item-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "GET /api/health returning LLM API reachability, storage status, and cache state — integrates with Uptime Robot, k8s probes, or a cron curl for the 308 fork operators running in production.",
+        "variant": "body"
+      }
+    },
+    "item-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-4-title",
+        "item-4-badges",
+        "item-4-desc"
+      ]
+    },
+    "item-4-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Per-Round Consensus Score Surface",
+        "level": "h3"
+      }
+    },
+    "item-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-feature-2",
+        "badge-small-4"
+      ]
+    },
+    "badge-feature-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature"
+      }
+    },
+    "badge-small-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "secondary"
+      }
+    },
+    "item-4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "New analytics endpoint showing what % of agents agree with the plurality stance each round, plus a consensus_trend label (converging/diverging/stable/volatile) — the complement to confidence_pct.",
+        "variant": "body"
+      }
+    },
+    "item-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-5-title",
+        "item-5-badges",
+        "item-5-desc"
+      ]
+    },
+    "item-5-title": {
+      "type": "Heading",
+      "props": {
+        "text": "JavaScript/TypeScript Client SDK",
+        "level": "h3"
+      }
+    },
+    "item-5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-integration-1",
+        "badge-medium-1"
+      ]
+    },
+    "badge-integration-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Integration"
+      }
+    },
+    "badge-medium-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Medium",
+        "variant": "secondary"
+      }
+    },
+    "item-5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "npm install miroshark-js — a typed client wrapping startSimulation, waitForCompletion, getSignal, searchSimulations, getTranscript, getConsensus — targets Node 18+, Deno, and browser.",
+        "variant": "body"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "details-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-28.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
