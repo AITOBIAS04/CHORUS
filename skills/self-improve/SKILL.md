@@ -69,12 +69,38 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
      to_entries[]
      | select(.value.last_dispatch)
      | {skill: .key, hours: (((now - (.value.last_dispatch | fromdateiso8601)) / 3600) | floor)}
-     | select(.hours > 72)
-     | "\(.skill)\t\(.hours)h"
+     | "\(.skill)\t\(.hours)"
    ' memory/cron-state.json
    ```
 
    Filter the results to only skills that are `enabled: true` in `aeon.yml` and whose `schedule` is a cron expression (not `workflow_dispatch` or `reactive`). Grep aeon.yml for each skill to confirm it's enabled.
+
+   **Schedule-aware threshold** — A fixed 72h threshold causes false positives for weekly and less-frequent skills. For example, `skill-leaderboard` (Sunday) would be flagged at 92h on a Thursday — that's normal, not stale. Compute a per-skill threshold from the day-of-week field of its cron schedule:
+
+   ```bash
+   schedule_threshold() {
+     local sched="$1"
+     local dow=$(echo "$sched" | awk '{print $5}')
+     if [ "$dow" = "*" ]; then echo 72; return; fi
+     local days=($(echo "$dow" | tr ',' '\n' | sort -n))
+     local max_gap=0 n=${#days[@]}
+     for ((i=0; i<n-1; i++)); do
+       local gap=$(( (days[i+1] - days[i]) * 24 ))
+       [ $gap -gt $max_gap ] && max_gap=$gap
+     done
+     local wrap=$(( (7 - days[n-1] + days[0]) * 24 ))
+     [ $wrap -gt $max_gap ] && max_gap=$wrap
+     echo $(( max_gap + 48 ))
+   }
+   ```
+
+   Reference thresholds for current schedules:
+   - `*` (daily / DOM-only stepping): **72h**
+   - `1,3,5` (Mon/Wed/Fri): max gap Fri→Mon = 72h → **120h**
+   - `0,3` (Sun/Wed): max gap Wed→Sun = 96h → **144h**
+   - Single day `0`, `1`, or `6` (weekly): max gap = 168h → **216h**
+
+   For each candidate skill, extract its schedule from aeon.yml, compute `schedule_threshold`, and **only flag the skill if hours > threshold**. This prevents false alerts for weekly skills (observed: `hyperstitions-ideas` at 51h on the Monday after its Saturday run would reach 99h by the next self-improve cycle and trigger a false alert under the old 72h rule).
 
    **If no gaps found:** Continue silently to Step 1.
 
@@ -111,8 +137,8 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
    ```
    ⚠ Dispatch Gap — ${today}
 
-   ${N} scheduled skill(s) haven't been dispatched in >72h:
-   - ${skill}: last dispatched ${date} (${hours}h ago)
+   ${N} scheduled skill(s) overdue (exceeding schedule-aware threshold):
+   - ${skill}: last dispatched ${date} (${hours}h ago, threshold ${threshold}h)
    - ...
 
    Heartbeat (primary monitor) is ${heartbeat_status}.
@@ -120,7 +146,7 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
    ${dispatched_list}
    ```
 
-   Log `SELF_IMPROVE_DISPATCH_GAP: ${N} skills overdue >72h: [list]. Redispatched: [dispatched_list]` to `memory/logs/${today}.md`. This alert is independent of the improvement PR flow — continue to Step 1 regardless. The alert fires on every self-improve run where gaps persist (max every 2 days) to ensure the operator is reminded until the dispatch issue is resolved.
+   Log `SELF_IMPROVE_DISPATCH_GAP: ${N} skills overdue (schedule-aware): [list with thresholds]. Redispatched: [dispatched_list]` to `memory/logs/${today}.md`. This alert is independent of the improvement PR flow — continue to Step 1 regardless. The alert fires on every self-improve run where gaps persist (max every 2 days) to ensure the operator is reminded until the dispatch issue is resolved.
 
 1. **Assess what needs improving** (in this priority order):
    a. If `${var}` is set, work on that specific improvement.
