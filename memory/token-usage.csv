@@ -1929,3 +1929,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-29,feature,claude-opus-4-6,15,3479,498283,25545
 2026-12-29,repo-pulse,claude-sonnet-4-6,9,2082,291042,32202
 2026-12-29,feature,claude-opus-4-6,5,950,114291,21058
+2026-12-29,push-recap,claude-opus-4-6,10,2678,332542,27348
