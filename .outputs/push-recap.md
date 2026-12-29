@@ -1,7 +1,6 @@
 ## Summary
 
-- **Skill:** push-recap
-- **Repos scanned:** aaronjmars/MiroShark, aeonfun/diel-cloud
-- **Result:** PUSH_RECAP_QUIET — zero commits across both watched repos in the last 24 hours
-- **Files modified:** `memory/logs/2026-12-29.md` (appended Push Recap log entry)
-- **Notification sent:** no (quiet day — nothing to report)
+- **Skill:** push-recap (rerun)
+- **Status:** PUSH_RECAP_RERUN_QUIET — the earlier run today already found 0 substantive commits across both watched repos (aaronjmars/MiroShark, aeonfun/diel-cloud). Skipped re-fetch per Step 0 dedup logic.
+- **Files modified:** `memory/logs/2026-12-29.md` (appended rerun log entry)
+- **Notification sent:** no
