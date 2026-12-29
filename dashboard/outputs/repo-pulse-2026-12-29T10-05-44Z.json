@@ -1,0 +1,137 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2026-12-29"
+      },
+      "children": [
+        "stack_repos",
+        "sep_1",
+        "heading_new_forks",
+        "link_new_fork"
+      ]
+    },
+    "stack_repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1_section",
+        "repo2_section"
+      ]
+    },
+    "repo1_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading_repo1",
+        "stats_repo1"
+      ]
+    },
+    "heading_repo1": {
+      "type": "Heading",
+      "props": {
+        "text": "aaronjmars/MiroShark",
+        "level": "h3"
+      }
+    },
+    "stats_repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat_repo1_stars",
+        "stat_repo1_forks"
+      ]
+    },
+    "stat_repo1_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,518",
+        "delta": "+2",
+        "trend": "up"
+      }
+    },
+    "stat_repo1_forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      }
+    },
+    "repo2_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading_repo2",
+        "stats_repo2"
+      ]
+    },
+    "heading_repo2": {
+      "type": "Heading",
+      "props": {
+        "text": "aeonfun/diel-cloud",
+        "level": "h3"
+      }
+    },
+    "stats_repo2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat_repo2_stars",
+        "stat_repo2_forks"
+      ]
+    },
+    "stat_repo2_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "808"
+      }
+    },
+    "stat_repo2_forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "341"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_new_forks": {
+      "type": "Heading",
+      "props": {
+        "text": "New Forks",
+        "level": "h3"
+      }
+    },
+    "link_new_fork": {
+      "type": "StoryLink",
+      "props": {
+        "title": "monlex13/diel-cloud",
+        "href": "https://github.com/monlex13/diel-cloud"
+      }
+    }
+  }
+}
