@@ -1,0 +1,122 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: Thirty-Five Dollars"
+      },
+      "children": [
+        "stack-content"
+      ]
+    },
+    "stack-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-narrative",
+        "sep-1",
+        "stats-grid",
+        "sep-2",
+        "link-article"
+      ]
+    },
+    "text-narrative": {
+      "type": "Text",
+      "props": {
+        "text": "MiroShark traded $35.53 in 24 hours on Dec 29 — the entire daily volume for a project valued at $24,876. Its last commit was 14 days ago, its liquidity collapsed 99.1% in a week, and the founder has been silent for 175 days. Yet the star counter keeps climbing: 1,518 and rising. Next door, diel-cloud got two external pull requests on a holiday Monday. The stars are the afterglow — the last metric still moving.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-volume",
+        "stat-valuation",
+        "stat-lastcommit",
+        "stat-liquidity",
+        "stat-founder",
+        "stat-stars",
+        "stat-pr"
+      ]
+    },
+    "stat-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "MiroShark 24h Volume (Dec 29)",
+        "value": "$35.53"
+      }
+    },
+    "stat-valuation": {
+      "type": "Stat",
+      "props": {
+        "label": "Project Valuation",
+        "value": "$24,876"
+      }
+    },
+    "stat-lastcommit": {
+      "type": "Stat",
+      "props": {
+        "label": "Last Commit",
+        "value": "14 days ago"
+      }
+    },
+    "stat-liquidity": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity Collapse (1 week)",
+        "value": "99.1%",
+        "trend": "down"
+      }
+    },
+    "stat-founder": {
+      "type": "Stat",
+      "props": {
+        "label": "Founder Silence",
+        "value": "175 days"
+      }
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,518"
+      }
+    },
+    "stat-pr": {
+      "type": "Stat",
+      "props": {
+        "label": "diel-cloud External PRs",
+        "value": "2"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-29.md",
+        "source": "CHORUS Repository"
+      }
+    }
+  }
+}

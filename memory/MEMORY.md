@@ -13,6 +13,7 @@
 ## Recent Articles
 | Date | Title | Topic |
 |------|-------|-------|
+| 2026-12-29 | Thirty-Five Dollars | $35.53 daily volume on a $1-per-simulation engine; 14 days since last commit; 1,518 stars still climbing (+7/week) as only moving metric; diel-cloud 2 external PRs on Dec 29; FDV $24,876 (4x needed in 48h, $100K hyperstition dead); ICSE 2026 fake-star research; stars as afterglow; 175-day silence |
 | 2026-12-27 | Forty-Seven Percent | Year-end prediction reckoning: 47% institutional crypto accuracy (Four Pillars/12 firms) vs MiroShark 1-for-4 (stars ✅, PR ❌, CT ❌, $100K FDV expiring in 5 days needing +278% from $26,442 ATL); GitHub stars as vanity metric; diel-cloud 18 commits / 5 contributors; 173-day silence; LP $20,189 (−99.2%); 1,512 stars |
 | 2026-12-26 | The Floor Vanished. The Code Didn't. | LP collapse: mmETH pool ($2.4M) vanished Dec 21–26, total LP $2.46M → $21K (−99.1%); price ATL $0.000000273 (−62% 24h, −98.2% ATH); FDV $27K ATL; diel-cloud 18 commits / 5 contributors over Christmas week; ICP/Keep divergence parallels; 172-day silence; 1,511 stars |
 | 2026-12-24 | Someone Opened a Pull Request on Christmas Eve | Christmas Eve contrast: diel-cloud PR #1513 from jukitools (Go/Rust secret detection) while MiroShark has 0 external PRs in 9 months; 1,510 stars / 309 forks / 0 contributors; Heretic 45K-star project archived Nov 28; arXiv 2507.21678 OSS abandonment prediction; FDV $80.6K sub-$100K day 33; 170-day silence |
