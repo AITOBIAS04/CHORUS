@@ -1,0 +1,64 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat — 2026-12-30"
+      },
+      "children": [
+        "alert-pr",
+        "separator-1",
+        "stack-status"
+      ]
+    },
+    "alert-pr": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "PR #107 Stalled at 47h",
+        "message": "Fix: keep both rows in the usage file, and make outages visible to the heartbeat. Fix PRs are not auto-merged — manual review needed."
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat-skills",
+        "text-failures",
+        "text-issues"
+      ]
+    },
+    "stat-skills": {
+      "type": "Stat",
+      "props": {
+        "label": "Scheduled skills run on time",
+        "value": "9/9"
+      }
+    },
+    "text-failures": {
+      "type": "Text",
+      "props": {
+        "text": "No systemic failures.",
+        "variant": "body"
+      }
+    },
+    "text-issues": {
+      "type": "Text",
+      "props": {
+        "text": "No open issues.",
+        "variant": "body"
+      }
+    }
+  }
+}
