@@ -1,0 +1,316 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas — 2026-12-30"
+      },
+      "children": [
+        "subtitle",
+        "separator-1",
+        "item-1",
+        "separator-2",
+        "item-2",
+        "separator-3",
+        "item-3",
+        "separator-4",
+        "item-4",
+        "separator-5",
+        "item-5",
+        "separator-final",
+        "details-link"
+      ]
+    },
+    "subtitle": {
+      "type": "Text",
+      "props": {
+        "text": "Generated from analysis of aaronjmars/MiroShark + aeonfun/diel-cloud — 2 days until Jan 1 hyperstition deadline; 15 days since last MiroShark commit; diel-cloud at 26 commits/14 days with new community packs and Remotion support.",
+        "variant": "muted"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-1-title",
+        "item-1-badges",
+        "item-1-desc"
+      ]
+    },
+    "item-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Year-End Simulation Retrospective Report",
+        "level": "h3"
+      }
+    },
+    "item-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "item-1-badge-1",
+        "item-1-badge-2"
+      ]
+    },
+    "item-1-badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Content",
+        "variant": "secondary"
+      }
+    },
+    "item-1-badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "item-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auto-generates a 2026 year-in-review article from gallery data — total sims, direction splits, top topics, confidence extremes — scheduled to run Dec 31 at 23:00 UTC with no human input."
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-2-title",
+        "item-2-badges",
+        "item-2-desc"
+      ]
+    },
+    "item-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Simulation Deterministic Seed",
+        "level": "h3"
+      }
+    },
+    "item-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "item-2-badge-1",
+        "item-2-badge-2"
+      ]
+    },
+    "item-2-badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "secondary"
+      }
+    },
+    "item-2-badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "item-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Adds an optional seed param to POST /api/simulation/run so identical topic+params+seed produce identical results every time, enabling academic reproducibility and citable outputs."
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-3-title",
+        "item-3-badges",
+        "item-3-desc"
+      ]
+    },
+    "item-3-title": {
+      "type": "Heading",
+      "props": {
+        "text": "3. diel-cloud: Community Skill Pack Registry",
+        "level": "h3"
+      }
+    },
+    "item-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "item-3-badge-1",
+        "item-3-badge-2"
+      ]
+    },
+    "item-3-badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Community",
+        "variant": "secondary"
+      }
+    },
+    "item-3-badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "item-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Formalizes the keldrin community pack (merged Dec 29) into a catalog.json registry with schema validation on PR, plus a catalog list/install/search CLI command for discoverability."
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "item-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-4-title",
+        "item-4-badges",
+        "item-4-desc"
+      ]
+    },
+    "item-4-title": {
+      "type": "Heading",
+      "props": {
+        "text": "4. diel-cloud: Scheduler Dry-Run Mode",
+        "level": "h3"
+      }
+    },
+    "item-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "item-4-badge-1",
+        "item-4-badge-2"
+      ]
+    },
+    "item-4-badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "DX",
+        "variant": "secondary"
+      }
+    },
+    "item-4-badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "item-4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Adds --dry-run --at flags to the scheduler so operators can verify which skills would dispatch at any cron time without actually firing them — directly addresses the 5 scheduler bug fixes from the last 14 days."
+      }
+    },
+    "separator-5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "item-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-5-title",
+        "item-5-badges",
+        "item-5-desc"
+      ]
+    },
+    "item-5-title": {
+      "type": "Heading",
+      "props": {
+        "text": "5. MiroShark Agent Demographic Presets",
+        "level": "h3"
+      }
+    },
+    "item-5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "item-5-badge-1",
+        "item-5-badge-2"
+      ]
+    },
+    "item-5-badge-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature",
+        "variant": "secondary"
+      }
+    },
+    "item-5-badge-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Small",
+        "variant": "outline"
+      }
+    },
+    "item-5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pre-built demographic configs (crypto-twitter, tradfi-portfolio, academic-research, retail-investor, general-public) selectable from a chip row in the setup UI, reducing first-simulation friction for the 308 forks with no prior guidance."
+      }
+    },
+    "separator-final": {
+      "type": "Separator",
+      "props": {}
+    },
+    "details-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2026-12-30.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
