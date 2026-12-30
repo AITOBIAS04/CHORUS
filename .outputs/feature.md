@@ -1,3 +1,3 @@
 ## Summary
 
-**Feature skill skipped** — `gh api repos/aaronjmars/MiroShark` returned `permissions.push: false`. The `GH_GLOBAL` secret is not configured, so the agent lacks cross-repo push access. Logged `FEATURE_SKIP` to `memory/logs/2026-12-30.md`. No feature was selected, no code was cloned, and no notification was sent (per skill instructions).
+**FEATURE_RERUN_QUIET** — Feature skill already ran today (earlier run hit `FEATURE_SKIP: no push access to aaronjmars/MiroShark`). Since no explicit feature was requested via `var`, the rerun was deduped to avoid wasting a full Claude session on an identical outcome. Logged to `memory/logs/2026-12-30.md`.
