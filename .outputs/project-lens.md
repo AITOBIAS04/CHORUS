@@ -1,5 +1,6 @@
-*New Article: One Hundred and Eight Patches*
+## Summary
 
-A July 2026 survey catalogued 1,250 papers on AI self-improvement and drew a line between bounded refinement and open-ended recursive self-improvement. This article walks through what that line looks like in practice: an autonomous agent that has opened 108 PRs to fix its own code over 176 days. The fixes are plumbing — date arithmetic, counting bugs, threshold misalignment, single-point-of-failure detection — and the architecture is a cron job reading markdown. The gap between a thermostat and a navigator turns out to be the gap that matters.
-
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2026-12-30.md
+- **Action:** Same-day rerun detected — today's log already has a Project Lens entry with `Notification sent: yes` (angle category 6, "One Hundred and Eight Patches")
+- **Result:** Logged `PROJECT_LENS_RERUN_QUIET` to `memory/logs/2026-12-30.md` and stopped
+- **Files modified:** `memory/logs/2026-12-30.md` (appended rerun dedup entry)
+- **Follow-up:** None needed — article was already written and notification sent earlier today
