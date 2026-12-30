@@ -1,0 +1,226 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2026-12-30"
+      },
+      "children": [
+        "heading-main",
+        "text-summary",
+        "sep1",
+        "section-why",
+        "sep2",
+        "section-changes",
+        "sep3",
+        "section-impact",
+        "sep4",
+        "link-pr"
+      ]
+    },
+    "heading-main": {
+      "type": "Heading",
+      "props": {
+        "text": "fetch-tweets WebSearch waste reduction",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "text-summary": {
+      "type": "Text",
+      "props": {
+        "text": "After 125 consecutive empty runs (4+ months of daily searches returning nothing), added an extended silence optimization that reduces WebSearch calls from daily to weekly during prolonged silence periods.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-why",
+        "stats-why",
+        "text-why"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "stats-why": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-empties",
+        "stat-silence"
+      ]
+    },
+    "stat-empties": {
+      "type": "Stat",
+      "props": {
+        "label": "Consecutive empty runs",
+        "value": "125",
+        "delta": "4+ months"
+      },
+      "children": []
+    },
+    "stat-silence": {
+      "type": "Stat",
+      "props": {
+        "label": "Social silence duration",
+        "value": "176 days",
+        "delta": "since July 7"
+      },
+      "children": []
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "fetch-tweets has found zero MIROSHARK tweets since July 7. The WebSearch backoff already reduced to 1 query/day, but even that single daily call returns identical stale results. At 125 empties, the pattern is clear — daily searching is pure waste.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-changes",
+        "text-changes-file",
+        "text-changes-detail"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What changed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-changes-file": {
+      "type": "Text",
+      "props": {
+        "text": "skills/fetch-tweets/SKILL.md",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "text-changes-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Added Step 0.5 — after 120+ consecutive empties, skip WebSearch on 6 of 7 runs (search every 7th run only). Preserves escalation notifications and auto-reverts to daily when tweets are found. XAI_API_KEY path unaffected.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-impact",
+        "stats-impact",
+        "text-impact"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "stats-impact": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-reduction",
+        "stat-weekly"
+      ]
+    },
+    "stat-reduction": {
+      "type": "Stat",
+      "props": {
+        "label": "Wasted WebSearch reduction",
+        "value": "86%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "stat-weekly": {
+      "type": "Stat",
+      "props": {
+        "label": "WebSearch calls saved",
+        "value": "6/week"
+      },
+      "children": []
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Maintains weekly coverage. Maximum detection delay increases from 1 day to 7 days — acceptable given 176-day silence.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "link-pr": {
+      "type": "Link",
+      "props": {
+        "label": "PR #108",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/108"
+      },
+      "children": []
+    }
+  }
+}

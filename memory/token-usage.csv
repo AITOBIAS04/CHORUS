@@ -1942,3 +1942,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-30,feature,claude-opus-4-6,8,1379,227102,22054
 2026-12-30,repo-pulse,claude-sonnet-4-6,9,1704,266760,24857
 2026-12-30,feature,claude-opus-4-6,5,948,114625,21266
+2026-12-30,self-improve,claude-opus-4-6,38,28307,2879648,88505
