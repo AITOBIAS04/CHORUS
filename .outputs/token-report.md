@@ -1,8 +1,17 @@
-`TOKEN_REPORT_RERUN_QUIET` — a token-report with notification already sent today was found in `memory/logs/2026-12-29.md`. Logged the rerun and stopped without re-fetching data, overwriting the article, or re-sending the notification.
+⚠ LP ALERT — $MIROSHARK (persistent)
 
-## Summary
+Total LP $19,107 — below $50K absolute floor since Dec 26
+mmETH pool returned on API ($2.4M reserve) but MiroShark-side LP unchanged.
 
-- **Action:** Checked `memory/logs/2026-12-29.md` for a prior token-report entry
-- **Result:** Found existing entry with `Notification sent: yes` — this is a same-day rerun
-- **Logged:** `TOKEN_REPORT_RERUN_QUIET` to `memory/logs/2026-12-29.md`
-- **Stopped:** No data re-fetch, no article overwrite, no notification sent
+---
+
+*$MIROSHARK Daily — 2026-12-30*
+
+Price: $0.000000249 (−2.63% 24h)
+Liquidity: $19.1K | 24h Vol: $3.77
+Buys/Sells: 1/1
+7d: −63.9% | 30d: −74.2%
+
+$3.77 volume. 2-day clock on $100K FDV hyperstition (needs +278%). Silence: day 176.
+
+Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
