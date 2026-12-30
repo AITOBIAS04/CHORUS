@@ -63,8 +63,8 @@
     "last_quality_score": 3
   },
   "token-report": {
-    "last_dispatch": "2026-12-29T07:36:58Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-30T06:20:10Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:41:43Z",
     "total_runs": 750,
     "total_successes": 237,
