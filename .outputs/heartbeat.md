@@ -1,5 +1,9 @@
-⚠️ Heartbeat — 2026-12-30
+Heartbeat already ran today. Logged rerun-quiet entry and stopped.
 
-PR #107 stalled at 47h (fix: keep both rows in the usage file, and make outages visible to the heartbeat). Fix PRs are not auto-merged — manual review needed.
+**Step 0 triggered:** `memory/logs/2026-12-30.md` contained a `## Heartbeat — 2026-12-30` entry from the earlier run (which flagged PR #107 stall and sent a notification). Re-running the full analysis would waste API calls on a state that hasn't changed. Logged `HEARTBEAT_RERUN_QUIET` and exited.
 
-All 9 scheduled skills ran on time. No systemic failures. No open issues.
+## Summary
+
+- **Action:** Detected existing Heartbeat entry in today's log — rerun dedup short-circuit applied.
+- **Files modified:** `memory/logs/2026-12-30.md` — appended `## Heartbeat (rerun) — 2026-12-30` quiet entry.
+- **System health (from prior run):** All skills `consecutive_failures=0`, no systemic issues. PR #107 stall was already reported.
