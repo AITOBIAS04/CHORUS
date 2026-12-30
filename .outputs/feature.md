@@ -1,5 +1,3 @@
 ## Summary
 
-- **Action:** Same-day rerun dedup triggered — the feature skill already ran today (earlier result: FEATURE_SKIP due to no push access).
-- **File modified:** `memory/logs/2026-12-29.md` — appended `FEATURE_RERUN_QUIET` entry.
-- **Follow-up:** The `GH_GLOBAL` secret still needs to be set to unblock feature builds on the watched repo.
+**Feature skill skipped** — `gh api repos/aaronjmars/MiroShark` returned `permissions.push: false`. The `GH_GLOBAL` secret is not configured, so the agent lacks cross-repo push access. Logged `FEATURE_SKIP` to `memory/logs/2026-12-30.md`. No feature was selected, no code was cloned, and no notification was sent (per skill instructions).
