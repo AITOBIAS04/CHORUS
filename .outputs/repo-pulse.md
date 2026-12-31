@@ -1,12 +1,8 @@
-*Repo Pulse — 2026-12-31*
+Rerun detected — a notification was already sent today. Logged updated counts (MiroShark: 1521 stars / 308 forks, diel-cloud: 810 stars / 344 forks) and stopped per the double-dispatch dedup rule.
 
-[aaronjmars/MiroShark]
-Stars: 1521 total (0 net)
-Forks: 308 total (0 new)
+## Summary
 
-[aeonfun/diel-cloud]
-Stars: 810 total (+1 net)
-Forks: 344 total (+3 new)
-
-New forks:
-github.com/carrabre/diel-cloud | github.com/adeyholar/diel-cloud | github.com/othemostholyrosary-coder/diel-cloud
+- **Action:** Rerun dedup triggered (Step 5)
+- **Reason:** Today's log already contained `## Repo Pulse` with `Notification sent: yes` from the first run
+- **Updated:** `memory/logs/2026-12-31.md` — appended `REPO_PULSE_RERUN_QUIET` entry with current counts (unchanged from first run)
+- **No notification sent** — prevents duplicate dispatch from scheduler double-fire
