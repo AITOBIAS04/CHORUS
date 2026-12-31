@@ -1,0 +1,100 @@
+{
+  "root": "card-heartbeat",
+  "state": {},
+  "elements": {
+    "card-heartbeat": {
+      "type": "Card",
+      "props": {
+        "title": "🫀 Heartbeat — Dec 31"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-status",
+        "sep1",
+        "heading-stalled",
+        "stack-prs",
+        "text-selfimprove",
+        "sep2",
+        "link-pr107"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "type": "success",
+        "message": "All skills nominal (0 consecutive failures). All 6 expected skills ran today ✅"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-stalled": {
+      "type": "Heading",
+      "props": {
+        "text": "⚠️ Stalled improve: PRs (both DIRTY, now ≥72h)",
+        "level": "h3"
+      }
+    },
+    "stack-prs": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-pr105",
+        "link-pr106"
+      ]
+    },
+    "link-pr105": {
+      "type": "StoryLink",
+      "props": {
+        "title": "#105 (77h) — improve: add programmatic day-of-week check to heartbeat",
+        "href": "https://github.com/CHORUS/CHORUS/pull/105",
+        "source": "GitHub"
+      }
+    },
+    "link-pr106": {
+      "type": "StoryLink",
+      "props": {
+        "title": "#106 (76h) — improve: schedule-aware dispatch-gap thresholds in Step 0.75",
+        "href": "https://github.com/CHORUS/CHORUS/pull/106",
+        "source": "GitHub"
+      }
+    },
+    "text-selfimprove": {
+      "type": "Text",
+      "props": {
+        "text": "Self-improve doesn't run today (day 31, */2 schedule skips odd days). Next run ~Jan 2 — will auto-close both. No action needed unless manual review preferred.",
+        "variant": "caption"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-pr107": {
+      "type": "StoryLink",
+      "props": {
+        "title": "#107 (71h) — fix: keep both rows in usage file",
+        "href": "https://github.com/CHORUS/CHORUS/pull/107",
+        "source": "GitHub",
+        "score": "Still open, deduped from yesterday's report"
+      }
+    }
+  }
+}
