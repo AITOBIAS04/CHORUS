@@ -1,0 +1,185 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse",
+        "description": "2026-12-31"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-section",
+        "repo2-section",
+        "separator",
+        "new-forks-section"
+      ]
+    },
+    "repo1-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-link",
+        "repo1-stats"
+      ]
+    },
+    "repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aaronjmars/MiroShark",
+        "href": "https://github.com/aaronjmars/MiroShark",
+        "source": "GitHub"
+      }
+    },
+    "repo1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-stars",
+        "repo1-forks"
+      ]
+    },
+    "repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1521",
+        "delta": "0",
+        "trend": "neutral"
+      }
+    },
+    "repo1-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308",
+        "delta": "0",
+        "trend": "neutral"
+      }
+    },
+    "repo2-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-link",
+        "repo2-stats"
+      ]
+    },
+    "repo2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeonfun/diel-cloud",
+        "href": "https://github.com/aeonfun/diel-cloud",
+        "source": "GitHub"
+      }
+    },
+    "repo2-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo2-stars",
+        "repo2-forks"
+      ]
+    },
+    "repo2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "810",
+        "delta": "+1",
+        "trend": "up"
+      }
+    },
+    "repo2-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "344",
+        "delta": "+3",
+        "trend": "up"
+      }
+    },
+    "separator": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "new-forks-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "new-forks-heading",
+        "new-forks-links"
+      ]
+    },
+    "new-forks-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "New forks",
+        "level": "h3"
+      }
+    },
+    "new-forks-links": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fork1",
+        "fork2",
+        "fork3"
+      ]
+    },
+    "fork1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "carrabre/diel-cloud",
+        "href": "https://github.com/carrabre/diel-cloud",
+        "source": "GitHub"
+      }
+    },
+    "fork2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "adeyholar/diel-cloud",
+        "href": "https://github.com/adeyholar/diel-cloud",
+        "source": "GitHub"
+      }
+    },
+    "fork3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "othemostholyrosary-coder/diel-cloud",
+        "href": "https://github.com/othemostholyrosary-coder/diel-cloud",
+        "source": "GitHub"
+      }
+    }
+  }
+}
