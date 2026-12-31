@@ -1,0 +1,147 @@
+{
+  "root": "card-article",
+  "state": {},
+  "elements": {
+    "card-article": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: Midnight",
+        "description": "MiroShark's final prediction expires"
+      },
+      "children": [
+        "heading-title",
+        "text-intro",
+        "separator-1",
+        "stats-stack",
+        "separator-2",
+        "text-dielcloud",
+        "link-article"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "The Last Day",
+        "level": "h3"
+      }
+    },
+    "text-intro": {
+      "type": "Text",
+      "props": {
+        "text": "On the last day of 2026, MiroShark's final prediction expires — the $100K FDV target dies at $26,675 after 41 days below the threshold.",
+        "variant": "lead"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat-target",
+        "stat-final",
+        "stat-below-days",
+        "stat-lifetime",
+        "stat-ath",
+        "stat-silence",
+        "stat-liquidity",
+        "stat-stars",
+        "stat-contributions"
+      ]
+    },
+    "stat-target": {
+      "type": "Stat",
+      "props": {
+        "label": "Target FDV",
+        "value": "$100K"
+      }
+    },
+    "stat-final": {
+      "type": "Stat",
+      "props": {
+        "label": "Final FDV",
+        "value": "$26,675",
+        "delta": "-73.3%",
+        "trend": "down"
+      }
+    },
+    "stat-below-days": {
+      "type": "Stat",
+      "props": {
+        "label": "Days Below Threshold",
+        "value": "41"
+      }
+    },
+    "stat-lifetime": {
+      "type": "Stat",
+      "props": {
+        "label": "Days Since Creation",
+        "value": "286"
+      }
+    },
+    "stat-ath": {
+      "type": "Stat",
+      "props": {
+        "label": "Below All-Time High",
+        "value": "99.4%",
+        "trend": "down"
+      }
+    },
+    "stat-silence": {
+      "type": "Stat",
+      "props": {
+        "label": "Days of Silence",
+        "value": "177"
+      }
+    },
+    "stat-liquidity": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity",
+        "value": "$20K"
+      }
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "GitHub Stars",
+        "value": "1,521"
+      }
+    },
+    "stat-contributions": {
+      "type": "Stat",
+      "props": {
+        "label": "External Contributions",
+        "value": "0"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-dielcloud": {
+      "type": "Text",
+      "props": {
+        "text": "Next door, diel-cloud closes the year with a stranger's PR on New Year's Eve.",
+        "variant": "body"
+      }
+    },
+    "link-article": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read Full Article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2026-12-31.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
