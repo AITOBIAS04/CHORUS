@@ -1,0 +1,226 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Push Recap — 2026-12-31"
+      },
+      "children": [
+        "stack-overview",
+        "sep1",
+        "stack-commits",
+        "sep2",
+        "section-changes",
+        "sep3",
+        "section-stats",
+        "sep4",
+        "link-full"
+      ]
+    },
+    "stack-overview": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "text-repo",
+        "badge-commits"
+      ]
+    },
+    "text-repo": {
+      "type": "Text",
+      "props": {
+        "text": "aeonfun/diel-cloud",
+        "variant": "lead"
+      }
+    },
+    "badge-commits": {
+      "type": "Badge",
+      "props": {
+        "text": "3 substantive commits by 3 authors",
+        "variant": "secondary"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-commits": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "commit1",
+        "commit2",
+        "commit3"
+      ]
+    },
+    "commit1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h-commit1",
+        "p-commit1"
+      ]
+    },
+    "h-commit1": {
+      "type": "Heading",
+      "props": {
+        "text": "Egress Proxy Hardening",
+        "level": "h3"
+      }
+    },
+    "p-commit1": {
+      "type": "Text",
+      "props": {
+        "text": "On some runners api.github.com resolves to loopback, so iron-proxy silently 502'd every GitHub call. A new probe script sends a real request through the proxy after startup. Audit mode still fails open, but enforce mode now fails closed — the job stops rather than running without egress control. A new egress_error health flag surfaces refused dials in monitoring. Also fixes diel-cloud-update silently counting upstream-read failures as successes, and improves shiplog's PR counting past 100."
+      }
+    },
+    "commit2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h-commit2",
+        "p-commit2"
+      ]
+    },
+    "h-commit2": {
+      "type": "Heading",
+      "props": {
+        "text": "CLI Unicode Fix",
+        "level": "h3"
+      }
+    },
+    "p-commit2": {
+      "type": "Text",
+      "props": {
+        "text": "The truncate() function could split a UTF-16 surrogate pair at the cut point, producing garbled output for emoji or CJK characters in workflow names. Now detects and avoids orphaned surrogates."
+      }
+    },
+    "commit3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h-commit3",
+        "p-commit3"
+      ]
+    },
+    "h-commit3": {
+      "type": "Heading",
+      "props": {
+        "text": "Config Validator CRLF",
+        "level": "h3"
+      }
+    },
+    "p-commit3": {
+      "type": "Text",
+      "props": {
+        "text": "A one-character fix — split('\\n') to split(/\\r?\\n/) — so the validator works on files with Windows line endings."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h-changes",
+        "item1",
+        "item2",
+        "item3"
+      ]
+    },
+    "h-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "Key changes",
+        "level": "h3"
+      }
+    },
+    "item1": {
+      "type": "Text",
+      "props": {
+        "text": "• iron-probe.sh: 3-try reachability check through the proxy before the skill runs (+39 lines, new file)"
+      }
+    },
+    "item2": {
+      "type": "Text",
+      "props": {
+        "text": "• EGRESS_MODE=enforce now stops the job when proxy can't reach GitHub (was: ran unprotected)"
+      }
+    },
+    "item3": {
+      "type": "Text",
+      "props": {
+        "text": "• 92-line test suite covering probe, report, and fail-closed action behavior"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h-stats",
+        "stat-line"
+      ]
+    },
+    "h-stats": {
+      "type": "Heading",
+      "props": {
+        "text": "Stats",
+        "level": "h3"
+      }
+    },
+    "stat-line": {
+      "type": "Text",
+      "props": {
+        "text": "16 files changed, +325/-31 lines (1 automation commit filtered)"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full recap",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/push-recap-2026-12-31.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
