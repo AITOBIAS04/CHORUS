@@ -1,11 +1,7 @@
-🫀 Heartbeat — Dec 31
+Heartbeat already ran today. Logged `HEARTBEAT_RERUN_QUIET` and stopped — system health was clean, all expected skills ran, and the earlier run already notified about PRs #105 and #106 stalling.
 
-System: all skills nominal (0 consecutive failures). All 6 expected skills ran today ✅
+## Summary
 
-⚠️ Stalled improve: PRs (both DIRTY, now ≥72h):
-• #105 (77h) — improve: add programmatic day-of-week check to heartbeat
-• #106 (76h) — improve: schedule-aware dispatch-gap thresholds in Step 0.75
-
-Self-improve doesn't run today (day 31, */2 schedule skips odd days). Next run ~Jan 2 — will auto-close both. No action needed unless manual review preferred.
-
-PR #107 (71h, fix: keep both rows in usage file) — still open, deduped from yesterday's report.
+- **Action:** Detected existing `## Heartbeat — 2026-12-31` entry in today's log — Step 0 rerun dedup triggered.
+- **Files modified:** `memory/logs/2026-12-31.md` — appended `## Heartbeat (rerun)` quiet entry.
+- **Status:** No re-analysis performed; system was healthy per the earlier run (all skills OK, PRs #105/#106 flagged, notification sent).
