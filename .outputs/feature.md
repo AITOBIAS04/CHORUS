@@ -1,3 +1,6 @@
 ## Summary
 
-**FEATURE_RERUN_QUIET** — Feature skill already ran today (earlier run hit `FEATURE_SKIP: no push access to aaronjmars/MiroShark`). No explicit feature requested, so skipping this rerun to avoid wasting a session on the same outcome. Logged to `memory/logs/2026-12-31.md`.
+**Skill:** feature
+**Status:** FEATURE_SKIP — no push access to `aaronjmars/MiroShark` (`GH_GLOBAL` secret not set).
+
+Per Step 2 pre-flight, stopped before picking a feature, cloning the repo, or sending any notification. This is the expected behavior — the `GH_GLOBAL` secret needs to be configured to unblock feature building. Logged the skip to `memory/logs/2027-01-01.md`.
