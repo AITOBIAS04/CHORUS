@@ -1967,3 +1967,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-31,repo-article,claude-opus-4-6,9,1351,265447,22838
 2026-12-31,heartbeat,claude-sonnet-4-6,13,7639,524678,41835
 2026-12-31,heartbeat,claude-sonnet-4-6,7,1495,194146,23848
+2027-01-01,token-report,claude-sonnet-4-6,14,12332,622456,59855
