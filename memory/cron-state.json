@@ -89,8 +89,8 @@
     "last_quality_score": 4
   },
   "repo-pulse": {
-    "last_dispatch": "2027-01-01T10:12:39Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-01T11:42:53Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:41:51Z",
     "total_runs": 989,
     "total_successes": 272,
