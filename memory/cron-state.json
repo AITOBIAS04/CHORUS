@@ -76,8 +76,8 @@
     "last_quality_score": 4
   },
   "fetch-tweets": {
-    "last_dispatch": "2026-12-31T06:38:16Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-01T06:35:34Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:41:48Z",
     "total_runs": 800,
     "total_successes": 168,
