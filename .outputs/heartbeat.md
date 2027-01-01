@@ -1,7 +1,15 @@
-Heartbeat already ran today. Logged `HEARTBEAT_RERUN_QUIET` and stopped — system health was clean, all expected skills ran, and the earlier run already notified about PRs #105 and #106 stalling.
-
 ## Summary
 
-- **Action:** Detected existing `## Heartbeat — 2026-12-31` entry in today's log — Step 0 rerun dedup triggered.
-- **Files modified:** `memory/logs/2026-12-31.md` — appended `## Heartbeat (rerun)` quiet entry.
-- **Status:** No re-analysis performed; system was healthy per the earlier run (all skills OK, PRs #105/#106 flagged, notification sent).
+**Heartbeat — 2027-01-01**
+
+**System health:** All skills healthy — zero consecutive failures across all 13 tracked skills.
+
+**Scheduled skills (Friday, DOM=1):** All 6 expected ran — token-report ✅, fetch-tweets ✅, repo-pulse ✅, feature ✅, push-recap ✅, project-lens ✅. All `*/2`-day and non-Friday skills correctly absent.
+
+**Open PRs:**
+- #108 (53h, `improve:`) — below 72h threshold, OK
+- #107 (95h, `fix:`), #106 (100h, `improve:`), #105 (101h, `improve:`) — all stalled but deduped (flagged in Dec 31 heartbeat, within 48h window). Self-improve runs Jan 2 to auto-close the DIRTY ones.
+
+**Open issues:** None (issues INDEX confirmed empty).
+
+**HEARTBEAT_OK** — no notification sent, log entry written to `memory/logs/2027-01-01.md`.
