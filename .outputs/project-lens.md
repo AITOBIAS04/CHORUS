@@ -1,5 +1,5 @@
-*New Article: The Succession Problem*
+## Summary
 
-Every major software project eventually loses its founder. Bitcoin got 1,200 contributors and a distributed parliament. Vim got a committee that rebuilt governance from scratch. MiroShark — 178 days into its creator's silence — got an autonomous agent on a cron schedule. The comparison reveals what AI maintenance actually replaces and what it can't: the code keeps running, but nobody decides where it runs next.
-
-Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/project-lens-2027-01-01.md
+- **Action:** Same-day rerun dedup triggered — today's log already contained a `## Project Lens` entry with `Notification sent: yes` (article: "The Succession Problem", angle category 3 — Industry comparison).
+- **File modified:** `memory/logs/2027-01-01.md` — appended `PROJECT_LENS_RERUN_QUIET` entry.
+- **No research, article, or notification sent** — duplicate avoided per Step 0.
