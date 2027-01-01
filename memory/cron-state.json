@@ -102,8 +102,8 @@
     "last_quality_score": 4
   },
   "feature": {
-    "last_dispatch": "2027-01-01T11:10:43Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-01T12:45:48Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-09T13:57:38Z",
     "total_runs": 988,
     "total_successes": 255,
