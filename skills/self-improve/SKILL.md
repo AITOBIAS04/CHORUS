@@ -76,7 +76,37 @@ Today is ${today}. Your task is to improve **this agent repo** — the skills, w
 
    Filter the results to only skills that are `enabled: true` in `aeon.yml` and whose `schedule` is a cron expression (not `workflow_dispatch` or `reactive`). Grep aeon.yml for each skill to confirm it's enabled.
 
-   **If no gaps found:** Continue silently to Step 1.
+   **Schedule-aware threshold** — The 72h jq filter is an initial scan only. Weekly skills (e.g. `0 17 * * 0`) have a 168h natural cadence, so 72h would always false-positive mid-week. For each skill that passes the initial filter, extract its cron schedule from aeon.yml and compute a per-skill threshold based on the day-of-week (DOW) and day-of-month (DOM) fields:
+
+   ```bash
+   schedule_threshold() {
+     local cron="$1" dow dom
+     dom=$(echo "$cron" | awk '{print $3}')
+     dow=$(echo "$cron" | awk '{print $5}')
+     if [ "$dow" != "*" ]; then
+       local ndays=$(echo "$dow" | tr ',' '\n' | wc -l)
+       case $ndays in
+         1) echo 216 ;;  # weekly: 168h gap + 48h buffer
+         2) echo 144 ;;  # 2x/week: ~96h max gap + 48h
+         3) echo 120 ;;  # 3x/week: ~72h max gap + 48h
+         *) echo 96 ;;   # 4+/week: ~48h max gap + 48h
+       esac
+     elif [[ "$dom" == */2 ]]; then
+       echo 96  # every-other-day: 48h gap + 48h buffer
+     else
+       echo 72  # daily: 24h gap + 48h buffer
+     fi
+   }
+   ```
+
+   For each flagged skill, extract its schedule and compute the threshold:
+   ```bash
+   SCHED=$(grep "^  ${SKILL}:" aeon.yml | grep -oP 'schedule:\s*"\K[^"]+')
+   THRESH=$(schedule_threshold "$SCHED")
+   ```
+   Drop the skill from the flagged list if its hours since last dispatch is ≤ its threshold. Only skills exceeding their schedule-aware threshold are true dispatch gaps.
+
+   **If no gaps remain after threshold filtering:** Continue silently to Step 1.
 
    **If gaps found:**
 
