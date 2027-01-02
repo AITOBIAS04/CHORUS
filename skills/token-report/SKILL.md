@@ -85,6 +85,17 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
 
    **If flagged:** The LP alert takes priority in both the article and notification — it should appear prominently, not buried in the Volume & Liquidity section. This kind of change could indicate a rug pull, pool migration, smart contract issue, or data source failure — the operator needs to see it immediately.
 
+   **Persistent alert dedup** — If `TOKEN_REPORT_LP_ALERT` was flagged, check the last 7 days of `memory/logs/` for consecutive prior days that also contain `TOKEN_REPORT_LP_ALERT`. Count backwards from yesterday — stop counting when a day has no LP alert entry.
+
+   **If 3+ consecutive prior days had LP alerts AND the current total LP hasn't dropped ≥20% from the most recent prior logged LP value**, mark the alert as **persistent**:
+   - Still log the full `TOKEN_REPORT_LP_ALERT` line in step 8 (data continuity is critical)
+   - Set `LP_ALERT_PERSISTENT = true` with the consecutive-day count for step 9 notification handling
+
+   **Re-escalate to full alert** (keep `LP_ALERT_PERSISTENT = false`) if ANY of:
+   - Current total LP dropped ≥20% from the most recent prior logged LP value
+   - A pool that was present yesterday is now absent from the API response
+   - The consecutive LP alert streak is <3 days (condition is still new)
+
    **If not flagged:** No action needed — proceed normally.
 
 5.75. **ATL (all-time low) detection** — After collecting price data (steps 1–3), compare the current price and 24h low against the most recent logged ATL from `memory/logs/`. Grep the last 30 days of logs for the ATL line (look for patterns like `ATL: $`, `ATL price: $`, `all-time low`). Extract the most recent ATL price value.
@@ -150,6 +161,10 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
    ```
    - TOKEN_REPORT_LP_ALERT: [description — e.g. "total LP dropped 95.8% ($2.52M → $105K); mmETH pool absent from API"]
    ```
+   If the alert was marked persistent, also include:
+   ```
+   - TOKEN_REPORT_LP_PERSISTENT: sub-$50K floor day N (condition unchanged — condensed notification)
+   ```
    If step 5.75 flagged an ATL, also include:
    ```
    - TOKEN_REPORT_ATL: new all-time low $NEW_ATL (prior ATL $OLD_ATL set DATE, −X.X% below prior floor)
@@ -157,7 +172,7 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
 
 9. **Send notification** via `./notify`:
 
-   **If `TOKEN_REPORT_LP_ALERT` was flagged in step 5.5**, prepend an alert block to the notification:
+   **If `TOKEN_REPORT_LP_ALERT` was flagged in step 5.5 AND `LP_ALERT_PERSISTENT` is false**, prepend the full alert block to the notification:
    ```
    ⚠ LP ALERT — $TOKEN
 
@@ -166,6 +181,12 @@ All GeckoTerminal API calls use `curl` against a public API (no auth). In the Gi
 
    ---
    ```
+
+   **If `TOKEN_REPORT_LP_ALERT` was flagged BUT `LP_ALERT_PERSISTENT` is true**, do NOT prepend the full alert block. Instead, add a one-line status note in the standard report section (after the Buys/Sells line):
+   ```
+   LP alert: $X.XK (sub-$50K floor, day N — unchanged)
+   ```
+   This prevents alert fatigue from repeated identical alerts while keeping the operator informed.
 
    **If `TOKEN_REPORT_ATL` was flagged in step 5.75**, prepend an ATL alert block (after any LP alert):
    ```
