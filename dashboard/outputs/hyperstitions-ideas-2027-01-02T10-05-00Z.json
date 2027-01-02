@@ -1,0 +1,256 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Hyperstitions Idea — 2027-01-02"
+      },
+      "children": [
+        "heading-q",
+        "sep1",
+        "stats-grid",
+        "sep2",
+        "section-play",
+        "sep3",
+        "section-why",
+        "sep4",
+        "section-resolution",
+        "sep5",
+        "section-scores",
+        "sep6",
+        "footer-link"
+      ]
+    },
+    "heading-q": {
+      "type": "Heading",
+      "props": {
+        "text": "Will the aaronjmars/MiroShark repo receive its first-ever external pull request before March 31, 2027?",
+        "level": "h2"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-grid": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-stars",
+        "stat-forks",
+        "stat-prs"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1,522"
+      }
+    },
+    "stat-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      }
+    },
+    "stat-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "External PRs (all-time)",
+        "value": "0"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-play": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-play",
+        "text-play-1",
+        "text-play-2"
+      ]
+    },
+    "heading-play": {
+      "type": "Heading",
+      "props": {
+        "text": "The coordination play",
+        "level": "h3"
+      }
+    },
+    "text-play-1": {
+      "type": "Text",
+      "props": {
+        "text": "308 developers have forked the repo. Not one has contributed back. The market frames this as a race — who will be the first?"
+      }
+    },
+    "text-play-2": {
+      "type": "Text",
+      "props": {
+        "text": "It incentivizes forkers to review the code, find something to improve, and open a PR. This is exactly what the AI agent cannot do (blocked by missing push access for 80+ consecutive runs). Sharing the stat — 1,522 stars, 308 forks, zero PRs, ever — makes developers want to break the streak."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-why",
+        "text-why-1",
+        "text-why-2"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why now",
+        "level": "h3"
+      }
+    },
+    "text-why-1": {
+      "type": "Text",
+      "props": {
+        "text": "2027 starts with a broken scorecard. Three of four hyperstitions failed — every prediction requiring active human coordination (social mentions, FDV recovery, contributions) failed. Only stars, the most passive metric, succeeded."
+      }
+    },
+    "text-why-2": {
+      "type": "Text",
+      "props": {
+        "text": "Meanwhile diel-cloud got 5 new forks in 3 days and ships code from real contributors. The gap between passive attention and active contribution has never been sharper. First day of a new year, first PR of a repo that has never had one."
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-resolution": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-resolution",
+        "text-resolution"
+      ]
+    },
+    "heading-resolution": {
+      "type": "Heading",
+      "props": {
+        "text": "Resolution",
+        "level": "h3"
+      }
+    },
+    "text-resolution": {
+      "type": "Text",
+      "props": {
+        "text": "YES if any pull request is opened on github.com/aaronjmars/MiroShark by a GitHub account other than aaronjmars before March 31, 2027 00:00 UTC. Must be a genuine contribution (code, docs, or config), not spam. Verified via GitHub API."
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-scores",
+        "scores-grid"
+      ]
+    },
+    "heading-scores": {
+      "type": "Heading",
+      "props": {
+        "text": "Scores",
+        "level": "h3"
+      }
+    },
+    "scores-grid": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-reflexivity",
+        "stat-viral"
+      ]
+    },
+    "stat-reflexivity": {
+      "type": "Stat",
+      "props": {
+        "label": "Reflexivity",
+        "value": "5/5"
+      }
+    },
+    "stat-viral": {
+      "type": "Stat",
+      "props": {
+        "label": "Viral",
+        "value": "5/5"
+      }
+    },
+    "sep6": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-link": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-footer",
+        "link-hyperstitions"
+      ]
+    },
+    "text-footer": {
+      "type": "Text",
+      "props": {
+        "text": "Soon on hyperstitions.com"
+      }
+    },
+    "link-hyperstitions": {
+      "type": "Link",
+      "props": {
+        "label": "https://www.hyperstitions.com/",
+        "href": "https://www.hyperstitions.com/"
+      }
+    }
+  }
+}
