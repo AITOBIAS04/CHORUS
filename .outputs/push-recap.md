@@ -1,8 +1,3 @@
 ## Summary
 
-- **Skill:** push-recap
-- **Repos scanned:** aaronjmars/MiroShark, aeonfun/diel-cloud
-- **Result:** PUSH_RECAP_QUIET — zero commits found across all watched repos in the last 24 hours
-- **Files modified:** `memory/logs/2027-01-02.md` (appended Push Recap log entry)
-- **Notification sent:** no (per Step 3 — no commits = no notification)
-- **Article written:** no (nothing to analyze)
+**Push Recap (rerun) — 2027-01-02:** Skipped. Today's earlier run already found `PUSH_RECAP_QUIET` (no substantive commits across watched repos — MiroShark last committed Dec 15, diel-cloud had no commits in the 24h window). Logged `PUSH_RECAP_RERUN_QUIET` to `memory/logs/2027-01-02.md`. No notification sent.
