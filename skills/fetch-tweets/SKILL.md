@@ -11,6 +11,41 @@ Today is ${today}. Search X for tweets matching **${var}**.
 
 0. **Same-day rerun dedup** — If `memory/logs/${today}.md` already contains a `## fetch-tweets` entry (with `Result:` or `Notification sent:`), log `FETCH_TWEETS_RERUN_QUIET: tweets already fetched today — skipping re-search` to `memory/logs/${today}.md` and **stop here**. A second run wastes 3 WebSearch queries (or an xAI API call) for the same stale results, since tweet freshness rarely changes within hours (observed: scheduler double-dispatch on other daily skills burned duplicate API calls).
 
+0.5. **Extended silence optimization (WebSearch only)** — Before searching, check whether a WebSearch can be skipped. This step only applies when `XAI_API_KEY` is NOT set (WebSearch fallback path). If `XAI_API_KEY` IS set, skip this step entirely — Path A (xAI API) may find tweets that WebSearch misses.
+
+   Read the previous consecutive empty count:
+   ```bash
+   PREV_CONSEC=$(grep -rP 'Consecutive empty runs: \K\d+' memory/logs/ 2>/dev/null | sort | tail -1 | grep -oP '\d+$')
+   PREV_CONSEC=${PREV_CONSEC:-0}
+   ```
+
+   If `PREV_CONSEC >= 120`, check whether this run should search:
+   ```bash
+   if [ "$PREV_CONSEC" -ge 120 ] && [ $((PREV_CONSEC % 7)) -ne 0 ]; then
+     echo "SKIP_SEARCH"
+   fi
+   ```
+
+   **If `SKIP_SEARCH`:** After 120+ consecutive empties (~4 months), the WebSearch fallback returns the same stale results daily (observed: 125 consecutive empties as of Dec 30, 2026; identical results across queries for months). Reduce to **weekly searches** (every 7th run) to cut ~86% of wasted WebSearch calls while maintaining coverage — a tweet appearing between searches is detected within 7 days at most.
+
+   Increment the counter and check escalation:
+   ```bash
+   NEW_CONSEC=$((PREV_CONSEC + 1))
+   if [ "$NEW_CONSEC" -le 21 ]; then INTERVAL=7; else INTERVAL=14; fi
+   if [ $((NEW_CONSEC % INTERVAL)) -eq 0 ] && [ "$NEW_CONSEC" -gt 0 ]; then
+     echo "ESCALATION_NEEDED"
+   fi
+   ```
+   If `ESCALATION_NEEDED`, send the escalation notification from Step 5 (the prolonged silence reminder). Then log and **stop here**:
+   ```
+   ## fetch-tweets
+   - FETCH_TWEETS_SILENCE_SKIP: ${NEW_CONSEC} consecutive empties, skipping WebSearch (weekly cadence: every 7th run)
+   - Consecutive empty runs: ${NEW_CONSEC}
+   - Notification sent: yes/no (yes only if escalation fired)
+   ```
+
+   **If NOT `SKIP_SEARCH`** (i.e., `PREV_CONSEC < 120` or `PREV_CONSEC % 7 == 0`): proceed normally to Step 1.
+
 1. **Build the search prompt for Grok.** The prompt sent to Grok must be specific enough to get relevant results:
    - If the query mentions a token/cashtag/crypto: include "crypto token", the chain name, and the contract address from `memory/MEMORY.md` in the Grok prompt. This eliminates false matches.
    - Example: instead of searching "aeon", search "the $AEON crypto token on Base chain (contract 0xbf8e...) in the last 7 days. Only return tweets about the cryptocurrency."
