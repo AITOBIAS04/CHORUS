@@ -64,15 +64,15 @@
   },
   "token-report": {
     "last_dispatch": "2027-01-02T07:45:46Z",
-    "last_status": "dispatched",
+    "last_status": "success",
     "last_failed": "2026-11-09T13:41:43Z",
-    "total_runs": 757,
-    "total_successes": 244,
+    "total_runs": 758,
+    "total_successes": 245,
     "total_failures": 513,
     "consecutive_failures": 0,
     "success_rate": 0.32,
     "last_error": "wned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num",
-    "last_success": "2027-01-02T06:15:30Z",
+    "last_success": "2027-01-02T07:47:13Z",
     "last_quality_score": 4
   },
   "fetch-tweets": {
