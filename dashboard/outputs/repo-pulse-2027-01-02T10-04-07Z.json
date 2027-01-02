@@ -1,0 +1,124 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2027-01-02"
+      },
+      "children": [
+        "repo1_section",
+        "separator1",
+        "repo2_section"
+      ]
+    },
+    "repo1_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1_title",
+        "repo1_stats"
+      ]
+    },
+    "repo1_title": {
+      "type": "Heading",
+      "props": {
+        "text": "aaronjmars/MiroShark",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "repo1_stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "repo1_stars",
+        "repo1_forks"
+      ]
+    },
+    "repo1_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1523",
+        "delta": "+1",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "repo1_forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308",
+        "delta": "+0",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "repo2_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2_title",
+        "repo2_stats"
+      ]
+    },
+    "repo2_title": {
+      "type": "Heading",
+      "props": {
+        "text": "aeonfun/diel-cloud",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "repo2_stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "repo2_stars",
+        "repo2_forks"
+      ]
+    },
+    "repo2_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "810",
+        "delta": "+0",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "repo2_forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "346",
+        "delta": "+0",
+        "trend": "neutral"
+      },
+      "children": []
+    }
+  }
+}
