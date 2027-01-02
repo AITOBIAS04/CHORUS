@@ -1,0 +1,43 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "New Article: Three Pull Requests"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "body",
+        "link"
+      ]
+    },
+    "body": {
+      "type": "Text",
+      "props": {
+        "text": "diel-cloud opens 2027 with three PRs from three ecosystem partners (Mint, SAYLI, Autonomo) in 72 hours. MiroShark — nearly twice the stars, 308 forks — has received zero external PRs in 288 days. The framework is attracting the participation the product never could.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Read full article",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2027-01-02.md",
+        "source": "repo-article"
+      },
+      "children": []
+    }
+  }
+}

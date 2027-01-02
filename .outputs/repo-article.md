@@ -1,3 +1,5 @@
-## Summary
+*New Article: Three Pull Requests*
 
-**REPO_ARTICLE_RERUN_QUIET** — the repo article skill already ran today ("Midnight", ~850 words, articles/repo-article-2026-12-31.md). No explicit angle was requested, so the re-run was skipped per Step 0 dedup rules. Logged the skip to `memory/logs/2026-12-31.md`.
+diel-cloud opens 2027 with three PRs from three ecosystem partners (Mint, SAYLI, Autonomo) in 72 hours. MiroShark — nearly twice the stars, 308 forks — has received zero external PRs in 288 days. The framework is attracting the participation the product never could.
+
+Read: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-article-2027-01-02.md
