@@ -1,4 +1,8 @@
 ## Summary
-- **Action:** Same-day rerun dedup triggered (Step 0). Today's earlier push-recap run already found `PUSH_RECAP_QUIET` (0 substantive commits across watched repos — only 2 automation commits in aeonfun/diel-cloud).
-- **Logged:** `PUSH_RECAP_RERUN_QUIET` to `memory/logs/2027-01-01.md`
-- **No notification sent** — no new commits to report.
+
+- **Skill:** push-recap
+- **Repos scanned:** aaronjmars/MiroShark, aeonfun/diel-cloud
+- **Result:** PUSH_RECAP_QUIET — zero commits found across all watched repos in the last 24 hours
+- **Files modified:** `memory/logs/2027-01-02.md` (appended Push Recap log entry)
+- **Notification sent:** no (per Step 3 — no commits = no notification)
+- **Article written:** no (nothing to analyze)
