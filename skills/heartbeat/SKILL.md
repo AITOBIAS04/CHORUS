@@ -28,6 +28,11 @@ Check the following:
 Read `memory/cron-state.json`. For each skill, note `consecutive_failures` and `last_error`.
 - If **>80% of skills** have `consecutive_failures >= 10` with similar `last_error` signatures (e.g. all contain "Not logged in" or all show 0 tokens): this is a **systemic failure** (auth, infra, or config). Classify it as such — don't list individual skill failures. Report the root cause, when it started (`last_success` dates), and the remediation (e.g. "renew ANTHROPIC_API_KEY in repo secrets").
 - If **this heartbeat succeeds after a systemic failure**: you're in **recovery mode**. Note how long the outage lasted, check `memory/issues/` for open issues matching this pattern, and update them. Log a RECOVERY event.
+- `consecutive_failures` goes back to 0 at the next success, so an outage that ended before this run leaves no trace there. List the failed runs of the last 24 hours as well:
+  ```bash
+  gh api "repos/{owner}/{repo}/actions/workflows/aeon.yml/runs?status=failure&per_page=100" --jq '.workflow_runs[] | select((.created_at | fromdateiso8601) > now - 86400) | [.created_at, .display_title] | @tsv'
+  ```
+  If **three or more different skills** failed in the last 24 hours, report the outage even when everything is healthy now: when it started and ended, how many runs failed, and the cause from the matching `last_error`. If the cause is `usage_limit_reached`, say so plainly: the skills share one Claude allowance with this heartbeat, so during such an outage no heartbeat can run. Never write "no systemic issues" for a day with such an outage.
 - If only **individual skills** are failing (1-3 skills, different errors): report them individually with their specific error.
 - Check `memory/issues/INDEX.md` — if an open issue matches what you're seeing, update its status rather than filing a duplicate.
 

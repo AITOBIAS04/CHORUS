@@ -347,7 +347,11 @@ jobs:
             --output-format json 2>&1); then
             echo "::error::Claude CLI failed. Output: $CLAUDE_OUTPUT"
             # Save error signature for quality tracking (cron-state step reads this)
-            echo "$CLAUDE_OUTPUT" | tail -c 500 | tr '\n' ' ' | cut -c1-200 > /tmp/skill-error.txt
+            # The JSON result names the cause (e.g. "usage_limit_reached: You've hit your weekly limit");
+            # fall back to the tail when the output isn't JSON.
+            ERROR_TEXT=$(echo "$CLAUDE_OUTPUT" | jq -r '[.api_error, .result] | map(select(type == "string" and . != "")) | join(": ")' 2>/dev/null) || ERROR_TEXT=""
+            [ -n "$ERROR_TEXT" ] || ERROR_TEXT=$(echo "$CLAUDE_OUTPUT" | tail -c 500)
+            echo "$ERROR_TEXT" | tr '\n' ' ' | cut -c1-200 > /tmp/skill-error.txt
             exit 1
           fi
 
@@ -643,7 +647,7 @@ jobs:
                 CONFLICTED=$(git diff --name-only --diff-filter=U) || true
                 [ -z "$CONFLICTED" ] && break
                 for f in $CONFLICTED; do
-                  if [[ "$f" == memory/logs/* ]] || [[ "$f" == memory/topics/* ]] || [[ "$f" == memory/MEMORY.md ]] || [[ "$f" == memory/skill-health/* ]] || [[ "$f" == dashboard/outputs/* ]] || [[ "$f" == .outputs/* ]]; then
+                  if [[ "$f" == memory/logs/* ]] || [[ "$f" == memory/topics/* ]] || [[ "$f" == memory/MEMORY.md ]] || [[ "$f" == memory/skill-health/* ]] || [[ "$f" == memory/token-usage.csv ]] || [[ "$f" == dashboard/outputs/* ]] || [[ "$f" == .outputs/* ]]; then
                     sed -i '/^<<<<<<< /d; /^=======/d; /^>>>>>>> /d' "$f"
                     git add "$f"
                   else
