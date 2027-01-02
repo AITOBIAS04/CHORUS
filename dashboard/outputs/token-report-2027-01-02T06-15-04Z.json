@@ -1,0 +1,201 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "$MIROSHARK Daily — 2027-01-02",
+        "description": "Token metrics and liquidity alert"
+      },
+      "children": [
+        "alert-lp",
+        "sep-1",
+        "stats-container",
+        "sep-2",
+        "performance-section",
+        "sep-3",
+        "footer-container"
+      ]
+    },
+    "alert-lp": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "LP ALERT — $MIROSHARK",
+        "message": "MiroShark/WETH pool LP below $50K absolute floor (persistent since Dec 26 mmETH collapse). Total LP: $19,419.05. mmETH pool shows $2.41M reserve (mmETH tokens only — MiroShark-side LP unchanged since Dec 26)."
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stats-container": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-price",
+        "stat-liquidity",
+        "stat-volume",
+        "stat-buys-sells"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.0000002512",
+        "delta": "−7.06%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "stat-liquidity": {
+      "type": "Stat",
+      "props": {
+        "label": "Liquidity",
+        "value": "$19.4K"
+      },
+      "children": []
+    },
+    "stat-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$60.74"
+      },
+      "children": []
+    },
+    "stat-buys-sells": {
+      "type": "Stat",
+      "props": {
+        "label": "Buys/Sells",
+        "value": "4/2"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "performance-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-performance",
+        "perf-grid",
+        "status-stack"
+      ]
+    },
+    "heading-performance": {
+      "type": "Heading",
+      "props": {
+        "text": "Performance & Status",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "perf-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-7d",
+        "stat-30d",
+        "stat-fdv",
+        "stat-social"
+      ]
+    },
+    "stat-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7 Day",
+        "value": "−3.34%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "stat-30d": {
+      "type": "Stat",
+      "props": {
+        "label": "30 Day",
+        "value": "−68.5%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "stat-fdv": {
+      "type": "Stat",
+      "props": {
+        "label": "FDV",
+        "value": "$25,124"
+      },
+      "children": []
+    },
+    "stat-social": {
+      "type": "Text",
+      "props": {
+        "text": "179-day social silence",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "status-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-hyperstition",
+        "text-milestone"
+      ]
+    },
+    "text-hyperstition": {
+      "type": "Text",
+      "props": {
+        "text": "$100K hyperstition expired yesterday at 26.5% of target",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "text-milestone": {
+      "type": "Text",
+      "props": {
+        "text": "Sub-$100K day 43",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "footer-container": {
+      "type": "Link",
+      "props": {
+        "label": "View Chart on GeckoTerminal",
+        "href": "https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209"
+      },
+      "children": []
+    }
+  }
+}
