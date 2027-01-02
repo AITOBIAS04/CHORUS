@@ -1,0 +1,111 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Pulse — 2027-01-02"
+      },
+      "children": [
+        "repo1-section",
+        "sep1",
+        "repo2-section"
+      ]
+    },
+    "repo1-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo1-link",
+        "repo1-stats"
+      ]
+    },
+    "repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aaronjmars/MiroShark",
+        "href": "https://github.com/aaronjmars/MiroShark"
+      }
+    },
+    "repo1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo1-stars",
+        "repo1-forks"
+      ]
+    },
+    "repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "1523",
+        "delta": "+1",
+        "trend": "up"
+      }
+    },
+    "repo1-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "308"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "repo2-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "repo2-link",
+        "repo2-stats"
+      ]
+    },
+    "repo2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeonfun/diel-cloud",
+        "href": "https://github.com/aeonfun/diel-cloud"
+      }
+    },
+    "repo2-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "repo2-stars",
+        "repo2-forks"
+      ]
+    },
+    "repo2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "810"
+      }
+    },
+    "repo2-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "346"
+      }
+    }
+  }
+}
