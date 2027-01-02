@@ -1,0 +1,313 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Repo Action Ideas",
+        "description": "Generated from analysis of aaronjmars/MiroShark — 2027-01-02"
+      },
+      "children": [
+        "main_stack"
+      ]
+    },
+    "main_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "idea1",
+        "sep1",
+        "idea2",
+        "sep2",
+        "idea3",
+        "sep3",
+        "idea4",
+        "sep4",
+        "idea5",
+        "sep5",
+        "link_full"
+      ]
+    },
+    "idea1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading1",
+        "tags1",
+        "text1"
+      ]
+    },
+    "heading1": {
+      "type": "Heading",
+      "props": {
+        "text": "Embeddable Signal Badge",
+        "level": "h3"
+      }
+    },
+    "tags1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge1a",
+        "badge1b"
+      ]
+    },
+    "badge1a": {
+      "type": "Badge",
+      "props": {
+        "text": "Growth"
+      }
+    },
+    "badge1b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small"
+      }
+    },
+    "text1": {
+      "type": "Text",
+      "props": {
+        "text": "Shields.io-compatible badge endpoint per simulation for GitHub README and blog embeds — live direction + confidence without any sharing action from the operator."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "idea2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading2",
+        "tags2",
+        "text2"
+      ]
+    },
+    "heading2": {
+      "type": "Heading",
+      "props": {
+        "text": "Agent Cohort Analytics",
+        "level": "h3"
+      }
+    },
+    "tags2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge2a",
+        "badge2b"
+      ]
+    },
+    "badge2a": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature"
+      }
+    },
+    "badge2b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small"
+      }
+    },
+    "text2": {
+      "type": "Text",
+      "props": {
+        "text": "Per-demographic archetype stance breakdown within a simulation — groups agents by archetype (DeFi researcher, institutional manager, retail trader) instead of platform, surfacing the cohort-level signal."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "idea3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading3",
+        "tags3",
+        "text3"
+      ]
+    },
+    "heading3": {
+      "type": "Heading",
+      "props": {
+        "text": "Bulk Simulation Export",
+        "level": "h3"
+      }
+    },
+    "tags3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge3a",
+        "badge3b"
+      ]
+    },
+    "badge3a": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature"
+      }
+    },
+    "badge3b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small"
+      }
+    },
+    "text3": {
+      "type": "Text",
+      "props": {
+        "text": "ZIP archive download of multiple simulation outputs via one API call — for research teams running 20+ simulations who need to collect results without scripting 20 separate curl commands."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "idea4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading4",
+        "tags4",
+        "text4"
+      ]
+    },
+    "heading4": {
+      "type": "Heading",
+      "props": {
+        "text": "Simulation Topic Time-Series",
+        "level": "h3"
+      }
+    },
+    "tags4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge4a",
+        "badge4b"
+      ]
+    },
+    "badge4a": {
+      "type": "Badge",
+      "props": {
+        "text": "Feature"
+      }
+    },
+    "badge4b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small"
+      }
+    },
+    "text4": {
+      "type": "Text",
+      "props": {
+        "text": "Aggregates all existing completed simulations sharing the same topic slug into a chronological trend dataset — turns repeated runs on the same topic into a measurable sentiment drift chart."
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "idea5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading5",
+        "tags5",
+        "text5"
+      ]
+    },
+    "heading5": {
+      "type": "Heading",
+      "props": {
+        "text": "Tweet Thread Draft Generator",
+        "level": "h3"
+      }
+    },
+    "tags5": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge5a",
+        "badge5b"
+      ]
+    },
+    "badge5a": {
+      "type": "Badge",
+      "props": {
+        "text": "Content"
+      }
+    },
+    "badge5b": {
+      "type": "Badge",
+      "props": {
+        "text": "Small"
+      }
+    },
+    "text5": {
+      "type": "Text",
+      "props": {
+        "text": "API endpoint that drafts a 4-tweet thread from a simulation's output (setup, result, top agent quote, gallery link) — converts every completed simulation into copy-paste-ready shareable content."
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link_full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full details",
+        "href": "https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2027-01-02.md"
+      }
+    }
+  }
+}

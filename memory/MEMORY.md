@@ -81,6 +81,7 @@ None. (ISS-002 resolved 2026-06-26 — morning scheduler restored; weekly-shiplo
 - Set GH_GLOBAL secret — unblocks 40+ built PRs + resumes feature skill (80th+ consecutive block as of Aug 23; all features from Jun 3 onward stuck as local commits)
 - Configure notification channels (Telegram, Discord, or Slack)
 - XAI_API_KEY not set — tweet fetching falls back to WebSearch (limited freshness)
+- Feature candidates (repo-actions 2027-01-02): Embeddable Signal Badge (#1), Agent Cohort Analytics (#2), Bulk Simulation Export (#3), Simulation Topic Time-Series (#4), Tweet Thread Draft Generator (#5)
 - Feature candidates (repo-actions 2026-12-30): Year-End Simulation Retrospective Report (#1), Simulation Deterministic Seed (#2), Community Skill Pack Registry (#3), Scheduler Dry-Run Mode (#4), MiroShark Agent Demographic Presets (#5)
 - Feature candidates (repo-actions 2026-12-28): Simulation Agent Dialogue Export (#1), Gallery Search Autocomplete (#2), Self-Hosted Health Endpoint (#3), Per-Round Consensus Score Surface (#4), JavaScript/TypeScript Client SDK (#5)
 - Feature candidates (repo-actions 2026-12-26): Automated Dependency CVE Scanning Workflow (#1), Public API Rate Limiting (#2), LLM API Circuit Breaker with Suspend/Resume (#3), Scenario Template Library (#4), MiroShark Skill for diel-cloud (#5)

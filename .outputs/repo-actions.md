@@ -1,7 +1,19 @@
-`REPO_ACTIONS_RERUN_QUIET`: repo-actions already ran today with `Notification sent: yes` — logged the rerun quiet status and stopped. No new ideas generated or notification sent.
+*Repo Action Ideas — 2027-01-02*
+Generated from analysis of aaronjmars/MiroShark — these are ideas that could be autonomously built by the feature skill tomorrow.
 
-## Summary
+1. Embeddable Signal Badge (Growth, Small)
+   Shields.io-compatible badge endpoint per simulation for GitHub README and blog embeds — live direction + confidence without any sharing action from the operator.
 
-- **Action:** Detected same-day rerun via Step 0 dedup check
-- **Log entry:** Appended `REPO_ACTIONS_RERUN_QUIET` to `memory/logs/2026-12-30.md`
-- **No further action taken** — ideas were already generated and notified in the earlier run today
+2. Agent Cohort Analytics (Feature, Small)
+   Per-demographic archetype stance breakdown within a simulation — groups agents by archetype (DeFi researcher, institutional manager, retail trader) instead of platform, surfacing the cohort-level signal.
+
+3. Bulk Simulation Export (Feature, Small)
+   ZIP archive download of multiple simulation outputs via one API call — for research teams running 20+ simulations who need to collect results without scripting 20 separate curl commands.
+
+4. Simulation Topic Time-Series (Feature, Small)
+   Aggregates all existing completed simulations sharing the same topic slug into a chronological trend dataset — turns repeated runs on the same topic into a measurable sentiment drift chart.
+
+5. Tweet Thread Draft Generator (Content, Small)
+   API endpoint that drafts a 4-tweet thread from a simulation's output (setup, result, top agent quote, gallery link) — converts every completed simulation into copy-paste-ready shareable content.
+
+Full details: https://github.com/AITOBIAS04/CHORUS/blob/main/articles/repo-actions-2027-01-02.md
