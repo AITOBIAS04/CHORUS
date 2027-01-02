@@ -1,0 +1,233 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement",
+        "description": "2027-01-02"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section-problem",
+        "sep-1",
+        "section-solution",
+        "sep-2",
+        "section-why",
+        "sep-3",
+        "section-changes",
+        "sep-4",
+        "section-impact",
+        "sep-5",
+        "section-pr"
+      ]
+    },
+    "section-problem": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-problem",
+        "text-problem"
+      ]
+    },
+    "heading-problem": {
+      "type": "Heading",
+      "props": {
+        "text": "Problem",
+        "level": "h2"
+      }
+    },
+    "text-problem": {
+      "type": "Text",
+      "props": {
+        "text": "Token-report LP alert dedup: after 7+ consecutive days of the same sub-$50K LP floor alert since Dec 26, each daily notification has included an identical full alert block. This creates alert fatigue — the operator stops reading alerts that never change."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-solution": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-solution",
+        "text-solution"
+      ]
+    },
+    "heading-solution": {
+      "type": "Heading",
+      "props": {
+        "text": "Solution",
+        "level": "h2"
+      }
+    },
+    "text-solution": {
+      "type": "Text",
+      "props": {
+        "text": "Added persistent-alert dedup to Step 5.5: after 3+ consecutive days of the same LP condition with <20% change, the notification condenses from a full ⚠ LP ALERT block to a one-line status note. Full data still logged for trend analysis."
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-why": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-why",
+        "text-why"
+      ]
+    },
+    "heading-why": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h2"
+      }
+    },
+    "text-why": {
+      "type": "Text",
+      "props": {
+        "text": "Token-report logs from Dec 26–Jan 2 show 7+ identical TOKEN_REPORT_LP_ALERT entries, each generating the same full alert notification. The condition (sub-$50K floor, ~$19-20K LP) has been stable — no new information each day."
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-changes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-changes",
+        "text-changes-intro",
+        "change-1",
+        "change-2",
+        "change-3"
+      ]
+    },
+    "heading-changes": {
+      "type": "Heading",
+      "props": {
+        "text": "What Changed",
+        "level": "h2"
+      }
+    },
+    "text-changes-intro": {
+      "type": "Text",
+      "props": {
+        "text": "skills/token-report/SKILL.md:"
+      }
+    },
+    "change-1": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 5.5: Added persistent alert dedup (checks 7d log history for consecutive LP alerts)"
+      }
+    },
+    "change-2": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 8: Persistent marker in logging"
+      }
+    },
+    "change-3": {
+      "type": "Text",
+      "props": {
+        "text": "• Step 9: Condensed notification format"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-impact": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-impact",
+        "text-impact"
+      ]
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h2"
+      }
+    },
+    "text-impact": {
+      "type": "Text",
+      "props": {
+        "text": "Reduces daily notification noise while preserving alerting for new/worsening LP conditions. Re-escalates to full alert on ≥20% LP drop, pool disappearance, or when the streak resets."
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-pr": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-pr",
+        "link-pr"
+      ]
+    },
+    "heading-pr": {
+      "type": "Heading",
+      "props": {
+        "text": "Pull Request",
+        "level": "h3"
+      }
+    },
+    "link-pr": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #110: Token-report LP alert dedup",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/110",
+        "source": "GitHub"
+      }
+    }
+  }
+}
