@@ -1,13 +1,13 @@
 {
   "heartbeat": {
     "last_dispatch": "2027-01-02T19:08:36Z",
-    "last_status": "dispatched",
-    "last_success": "2027-01-01T20:40:32Z",
-    "total_runs": 1106,
-    "total_successes": 304,
+    "last_status": "success",
+    "last_success": "2027-01-02T19:10:33Z",
+    "total_runs": 1107,
+    "total_successes": 305,
     "total_failures": 802,
     "consecutive_failures": 0,
-    "success_rate": 0.27,
+    "success_rate": 0.28,
     "last_failed": "2026-10-26T12:12:11Z",
     "last_error": "wned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num"
   },
