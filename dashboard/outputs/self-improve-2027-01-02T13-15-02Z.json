@@ -1,0 +1,141 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Agent Self-Improvement — 2027-01-02",
+        "description": "Schedule-aware dispatch-gap thresholds for Step 0.75"
+      },
+      "children": [
+        "main-description",
+        "sep-1",
+        "why-block",
+        "sep-2",
+        "what-block",
+        "sep-3",
+        "impact-block",
+        "sep-4",
+        "other-prs",
+        "pr-link"
+      ]
+    },
+    "main-description": {
+      "type": "Text",
+      "props": {
+        "text": "Replaced the fixed 72h dispatch-gap threshold with per-skill thresholds computed from each skill's cron schedule. Weekly skills like skill-leaderboard (Sunday) and weekly-shiplog (Monday) were being falsely flagged as stale on every mid-week self-improve run — 138h and 118h respectively today, both well within their normal 168h cadence."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "why-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "why-heading",
+        "why-text"
+      ]
+    },
+    "why-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Why",
+        "level": "h3"
+      }
+    },
+    "why-text": {
+      "type": "Text",
+      "props": {
+        "text": "Every self-improve run since the Dec 6 dispatch-gap check was added (PR #101) has flagged weekly skills as >72h stale. PR #106 fixed this but conflicted after newer improvements landed and was closed today. Re-proposed against current main."
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "what-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "what-heading",
+        "what-text"
+      ]
+    },
+    "what-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "What changed",
+        "level": "h3"
+      }
+    },
+    "what-text": {
+      "type": "Text",
+      "props": {
+        "text": "skills/self-improve/SKILL.md: Added schedule_threshold() helper after the initial 72h jq scan. Parses cron DOW/DOM fields to compute thresholds: daily 72h, */2 96h, 3x/week 120h, 2x/week 144h, weekly 216h. Skills within their expected cadence are dropped before alerting."
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "impact-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "impact-heading",
+        "impact-text"
+      ]
+    },
+    "impact-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "impact-text": {
+      "type": "Text",
+      "props": {
+        "text": "Eliminates false positive dispatch-gap alerts for weekly skills, making the alert signal reliable — real gaps will stand out instead of being buried in noise."
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "other-prs": {
+      "type": "Text",
+      "props": {
+        "text": "Also this run: merged PR #108 (fetch-tweets silence optimization), closed PRs #105 and #106 (both DIRTY)."
+      }
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #109: Schedule-aware dispatch-gap thresholds",
+        "href": "https://github.com/AITOBIAS04/CHORUS/pull/109",
+        "source": "GitHub"
+      }
+    }
+  }
+}
