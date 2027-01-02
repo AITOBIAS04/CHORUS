@@ -1,16 +1,8 @@
-⚠ LP ALERT — $MIROSHARK
+`TOKEN_REPORT_RERUN_QUIET`: a token-report with `Notification sent: yes` was already logged earlier today (2027-01-02). Per Step 0 dedup rules, no data was re-fetched, no article was overwritten, and no notification was sent. The quiet rerun entry has been appended to `memory/logs/2027-01-02.md`.
 
-MiroShark/WETH pool LP below $50K absolute floor (persistent since Dec 26 mmETH collapse). Total LP: $19,419.05.
-Current status: mmETH pool shows $2.41M reserve (mmETH tokens only — MiroShark-side LP unchanged since Dec 26).
+## Summary
 
----
-*$MIROSHARK Daily — 2027-01-02*
-
-Price: $0.0000002512 (−7.06% 24h)
-Liquidity: $19.4K | 24h Vol: $60.74
-Buys/Sells: 4/2
-7d: −3.34% | 30d: −68.5%
-
-First day of 2027. FDV $25,124 — $100K hyperstition expired yesterday at 26.5% of target. 179-day social silence. Sub-$100K day 43.
-
-Chart: https://www.geckoterminal.com/base/pools/0x83a29b6619907f80e5a47d40f53d4af239a69980f22a08b10f43d357a9f06209
+- **Action:** Dedup gate triggered at Step 0
+- **Reason:** `memory/logs/2027-01-02.md` already contained a token-report entry with `Notification sent: yes`; no `var` override was provided
+- **Files modified:** `memory/logs/2027-01-02.md` (appended `TOKEN_REPORT_RERUN_QUIET` rerun entry)
+- **No data fetched, no article written, no notification sent**
